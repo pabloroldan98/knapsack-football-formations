@@ -324,6 +324,71 @@
         "type": "round",
         "games": [
           {
+            "id": 51642,
+            "date": 1796067000,
+            "status": "preview",
+            "home": {
+              "id": 164,
+              "name": "Real Oviedo",
+              "slug": "real-oviedo",
+              "score": null,
+              "difficulty": {
+                "rating": 32,
+                "standings": [
+                  22,
+                  35
+                ],
+                "homeAway": [
+                  54,
+                  20
+                ],
+                "form": [
+                  23,
+                  25
+                ],
+                "goalDiff": [
+                  38,
+                  20
+                ]
+              },
+              "record": {
+                "won": 6,
+                "lost": 6,
+                "tied": 3
+              }
+            },
+            "away": {
+              "id": 817,
+              "name": "Celta Fortuna",
+              "slug": "celta-fortuna",
+              "score": null,
+              "difficulty": {
+                "rating": 45,
+                "standings": [
+                  55,
+                  35
+                ],
+                "homeAway": [
+                  15,
+                  20
+                ],
+                "form": [
+                  47,
+                  25
+                ],
+                "goalDiff": [
+                  57,
+                  20
+                ]
+              },
+              "record": {
+                "won": 3,
+                "lost": 7,
+                "tied": 5
+              }
+            }
+          },
+          {
             "id": 51635,
             "date": 1795982400,
             "status": "finished",
@@ -389,71 +454,6 @@
               "name": "Ceuta",
               "slug": "ceuta",
               "score": 1
-            }
-          },
-          {
-            "id": 51642,
-            "date": 1796067000,
-            "status": "preview",
-            "home": {
-              "id": 164,
-              "name": "Real Oviedo",
-              "slug": "real-oviedo",
-              "score": null,
-              "difficulty": {
-                "rating": 32,
-                "standings": [
-                  22,
-                  35
-                ],
-                "homeAway": [
-                  54,
-                  20
-                ],
-                "form": [
-                  23,
-                  25
-                ],
-                "goalDiff": [
-                  38,
-                  20
-                ]
-              },
-              "record": {
-                "won": 6,
-                "lost": 6,
-                "tied": 3
-              }
-            },
-            "away": {
-              "id": 817,
-              "name": "Celta Fortuna",
-              "slug": "celta-fortuna",
-              "score": null,
-              "difficulty": {
-                "rating": 45,
-                "standings": [
-                  55,
-                  35
-                ],
-                "homeAway": [
-                  15,
-                  20
-                ],
-                "form": [
-                  47,
-                  25
-                ],
-                "goalDiff": [
-                  57,
-                  20
-                ]
-              },
-              "record": {
-                "won": 3,
-                "lost": 7,
-                "tied": 5
-              }
             }
           },
           {
@@ -624,8 +624,9 @@
         "price": 200000,
         "fantasyPrice": 24000000,
         "number": 26,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": 0,
+        "statusInfo": "Undetermined discomfort.",
         "fitness": [
           null,
           null,
@@ -638,7 +639,8 @@
         "playedAway": 0,
         "pointsHome": 0,
         "pointsAway": 0,
-        "pointsLastSeason": 74
+        "pointsLastSeason": 74,
+        "statusChange": 1796025604
       },
       "42413": {
         "id": 42413,
@@ -649,8 +651,9 @@
         "price": 3690000,
         "fantasyPrice": 23000000,
         "number": 24,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": 30000,
+        "statusInfo": "Undetermined discomfort.",
         "fitness": [
           null,
           6,
@@ -663,7 +666,8 @@
         "playedAway": 5,
         "pointsHome": 34,
         "pointsAway": 32,
-        "pointsLastSeason": null
+        "pointsLastSeason": null,
+        "statusChange": 1796029212
       },
       "1304": {
         "id": 1304,
@@ -1326,7 +1330,7 @@
         "price": 4240000,
         "fantasyPrice": 151000000,
         "number": 33,
-        "status": "ok",
+        "status": "warned",
         "priceIncrement": 10000,
         "fitness": [
           2,
@@ -1576,8 +1580,9 @@
         "price": 3250000,
         "fantasyPrice": 26000000,
         "number": 20,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": -150000,
+        "statusInfo": "Knee pain.",
         "fitness": [
           null,
           null,
@@ -1590,7 +1595,8 @@
         "playedAway": 7,
         "pointsHome": 37,
         "pointsAway": 38,
-        "pointsLastSeason": null
+        "pointsLastSeason": null,
+        "statusChange": 1796025607
       },
       "35036": {
         "id": 35036,
@@ -1726,8 +1732,9 @@
         "price": 4350000,
         "fantasyPrice": 50000000,
         "number": 4,
-        "status": "warned",
+        "status": "sanctioned",
         "priceIncrement": -10000,
+        "statusInfo": "Accumulation of yellow cards.",
         "fitness": [
           6,
           6,
@@ -1740,7 +1747,8 @@
         "playedAway": 8,
         "pointsHome": 26,
         "pointsAway": 44,
-        "pointsLastSeason": 128
+        "pointsLastSeason": 128,
+        "statusChange": 1796029206
       },
       "41444": {
         "id": 41444,
@@ -1876,21 +1884,23 @@
         "price": 790000,
         "fantasyPrice": 26000000,
         "number": 7,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": 0,
+        "statusInfo": "Muscle discomfort.",
         "fitness": [
           null,
           null,
           2,
           null,
-          null
+          0
         ],
         "points": 23,
         "playedHome": 3,
         "playedAway": 4,
         "pointsHome": 15,
         "pointsAway": 8,
-        "pointsLastSeason": 59
+        "pointsLastSeason": 59,
+        "statusChange": 1796025610
       },
       "42283": {
         "id": 42283,
@@ -2026,9 +2036,8 @@
         "price": 290000,
         "fantasyPrice": 33000000,
         "number": 11,
-        "status": "sanctioned",
+        "status": "ok",
         "priceIncrement": -10000,
-        "statusInfo": "Second yellow card.",
         "fitness": [
           "sanctioned",
           -5,
@@ -2041,8 +2050,7 @@
         "playedAway": 3,
         "pointsHome": -1,
         "pointsAway": 10,
-        "pointsLastSeason": 95,
-        "statusChange": 1795417212
+        "pointsLastSeason": 95
       },
       "22328": {
         "id": 22328,
@@ -2053,8 +2061,9 @@
         "price": 810000,
         "fantasyPrice": 31000000,
         "number": 4,
-        "status": "warned",
+        "status": "doubt",
         "priceIncrement": 0,
+        "statusInfo": "Muscle discomfort.",
         "fitness": [
           null,
           null,
@@ -2067,7 +2076,9 @@
         "playedAway": 7,
         "pointsHome": 10,
         "pointsAway": -2,
-        "pointsLastSeason": 106
+        "pointsLastSeason": 106,
+        "extraStatus": "warned",
+        "statusChange": 1796029208
       },
       "26372": {
         "id": 26372,
@@ -2253,9 +2264,8 @@
         "price": 1030000,
         "fantasyPrice": 21000000,
         "number": 5,
-        "status": "sanctioned",
+        "status": "ok",
         "priceIncrement": -10000,
-        "statusInfo": "Accumulation of yellow cards.",
         "fitness": [
           "sanctioned",
           6,
@@ -2268,8 +2278,7 @@
         "playedAway": 7,
         "pointsHome": 18,
         "pointsAway": 34,
-        "pointsLastSeason": null,
-        "statusChange": 1795417213
+        "pointsLastSeason": null
       },
       "2049": {
         "id": 2049,
@@ -2305,9 +2314,8 @@
         "price": 1740000,
         "fantasyPrice": 40000000,
         "number": 4,
-        "status": "sanctioned",
+        "status": "ok",
         "priceIncrement": -10000,
-        "statusInfo": "Accumulation of yellow cards.",
         "fitness": [
           "sanctioned",
           6,
@@ -2320,8 +2328,7 @@
         "playedAway": 7,
         "pointsHome": 25,
         "pointsAway": 26,
-        "pointsLastSeason": 58,
-        "statusChange": 1795417209
+        "pointsLastSeason": 58
       },
       "42445": {
         "id": 42445,
@@ -2638,7 +2645,7 @@
           null,
           null,
           null,
-          null,
+          "doubt",
           "doubt"
         ],
         "points": -4,
@@ -2909,7 +2916,7 @@
         "price": 1070000,
         "fantasyPrice": 31000000,
         "number": 17,
-        "status": "injured",
+        "status": "doubt",
         "priceIncrement": 0,
         "statusInfo": "Grade 3 tear of the right biceps femoris.",
         "fitness": [
@@ -2925,7 +2932,7 @@
         "pointsHome": 24,
         "pointsAway": 7,
         "pointsLastSeason": null,
-        "statusChange": 1791475217
+        "statusChange": 1796029212
       },
       "33711": {
         "id": 33711,
@@ -3140,8 +3147,9 @@
         "price": 900000,
         "fantasyPrice": 64000000,
         "number": 17,
-        "status": "ok",
+        "status": "sanctioned",
         "priceIncrement": 0,
+        "statusInfo": "Second yellow card.",
         "fitness": [
           -5,
           2,
@@ -3154,7 +3162,8 @@
         "playedAway": 4,
         "pointsHome": 3,
         "pointsAway": 8,
-        "pointsLastSeason": 148
+        "pointsLastSeason": 148,
+        "statusChange": 1796029207
       },
       "42586": {
         "id": 42586,
@@ -3192,7 +3201,7 @@
         "number": 5,
         "status": "doubt",
         "priceIncrement": -10000,
-        "statusInfo": "Undetermined discomfort.",
+        "statusInfo": "Muscle injury.",
         "fitness": [
           "doubt",
           "doubt",
@@ -3242,8 +3251,9 @@
         "price": 280000,
         "fantasyPrice": 26000000,
         "number": 26,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": 0,
+        "statusInfo": "Muscle injury.",
         "fitness": [
           null,
           null,
@@ -3256,7 +3266,8 @@
         "playedAway": 1,
         "pointsHome": 2,
         "pointsAway": 2,
-        "pointsLastSeason": 39
+        "pointsLastSeason": 39,
+        "statusChange": 1796025606
       },
       "38098": {
         "id": 38098,
@@ -3344,7 +3355,7 @@
         "number": 7,
         "status": "injured",
         "priceIncrement": 0,
-        "statusInfo": "Undetermined discomfort.",
+        "statusInfo": "Ankle injury.",
         "fitness": [
           "injured",
           "injured",
@@ -3621,9 +3632,9 @@
         "price": 6260000,
         "fantasyPrice": 82000000,
         "number": 23,
-        "status": "sanctioned",
+        "status": "doubt",
         "priceIncrement": -60000,
-        "statusInfo": "Accumulation of yellow cards.",
+        "statusInfo": "Muscle discomfort.",
         "fitness": [
           "sanctioned",
           "doubt",
@@ -3637,7 +3648,7 @@
         "pointsHome": 24,
         "pointsAway": 33,
         "pointsLastSeason": 159,
-        "statusChange": 1795417210
+        "statusChange": 1796029208
       },
       "41832": {
         "id": 41832,
@@ -3748,7 +3759,7 @@
         "price": 1190000,
         "fantasyPrice": 23000000,
         "number": 34,
-        "status": "ok",
+        "status": "warned",
         "priceIncrement": 0,
         "fitness": [
           6,
@@ -3948,9 +3959,8 @@
         "price": 610000,
         "fantasyPrice": 33000000,
         "number": 11,
-        "status": "sanctioned",
+        "status": "ok",
         "priceIncrement": 0,
-        "statusInfo": "Second yellow card.",
         "fitness": [
           "sanctioned",
           2,
@@ -3963,8 +3973,7 @@
         "playedAway": 5,
         "pointsHome": 4,
         "pointsAway": 10,
-        "pointsLastSeason": null,
-        "statusChange": 1795532412
+        "pointsLastSeason": null
       },
       "35805": {
         "id": 35805,
@@ -4000,7 +4009,7 @@
         "price": 3670000,
         "fantasyPrice": 97000000,
         "number": 10,
-        "status": "doubt",
+        "status": "injured",
         "priceIncrement": 0,
         "statusInfo": "Knee injury.",
         "fitness": [
@@ -4016,7 +4025,7 @@
         "pointsHome": 26,
         "pointsAway": 8,
         "pointsLastSeason": 261,
-        "statusChange": 1793570411
+        "statusChange": 1796029211
       },
       "42146": {
         "id": 42146,
@@ -4179,7 +4188,7 @@
         "price": 430000,
         "fantasyPrice": 35000000,
         "number": 22,
-        "status": "injured",
+        "status": "doubt",
         "priceIncrement": -10000,
         "statusInfo": "Undetermined discomfort.",
         "fitness": [
@@ -4195,7 +4204,7 @@
         "pointsHome": 8,
         "pointsAway": 4,
         "pointsLastSeason": 37,
-        "statusChange": 1795791635
+        "statusChange": 1796029211
       },
       "22315": {
         "id": 22315,
@@ -4508,8 +4517,9 @@
         "price": 150000,
         "fantasyPrice": 19000000,
         "number": 5,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": 0,
+        "statusInfo": "Undetermined discomfort.",
         "fitness": [
           null,
           null,
@@ -4522,7 +4532,8 @@
         "playedAway": 2,
         "pointsHome": -2,
         "pointsAway": 0,
-        "pointsLastSeason": null
+        "pointsLastSeason": null,
+        "statusChange": 1796029216
       },
       "42334": {
         "id": 42334,
@@ -4583,8 +4594,9 @@
         "price": 2630000,
         "fantasyPrice": 33000000,
         "number": 3,
-        "status": "warned",
+        "status": "sanctioned",
         "priceIncrement": 0,
+        "statusInfo": "Accumulation of yellow cards.",
         "fitness": [
           2,
           2,
@@ -4597,7 +4609,8 @@
         "playedAway": 8,
         "pointsHome": 22,
         "pointsAway": 28,
-        "pointsLastSeason": 42
+        "pointsLastSeason": 42,
+        "statusChange": 1796029208
       },
       "42741": {
         "id": 42741,
@@ -4658,8 +4671,9 @@
         "price": 470000,
         "fantasyPrice": 33000000,
         "number": 14,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": 0,
+        "statusInfo": "Undetermined discomfort.",
         "fitness": [
           null,
           null,
@@ -4672,7 +4686,8 @@
         "playedAway": 0,
         "pointsHome": 0,
         "pointsAway": 0,
-        "pointsLastSeason": 76
+        "pointsLastSeason": 76,
+        "statusChange": 1796029207
       },
       "6869": {
         "id": 6869,
@@ -4817,7 +4832,7 @@
           null,
           null,
           "doubt",
-          null
+          "doubt"
         ],
         "points": 0,
         "playedHome": 0,
@@ -4916,8 +4931,8 @@
           0,
           "sanctioned",
           -1,
-          null,
-          2
+          2,
+          "sanctioned"
         ],
         "points": 15,
         "playedHome": 4,
@@ -4960,20 +4975,20 @@
         "price": 4690000,
         "fantasyPrice": 29000000,
         "number": 11,
-        "status": "ok",
+        "status": "warned",
         "priceIncrement": 20000,
         "fitness": [
-          11,
+          7,
           11,
           2,
           6,
           11
         ],
-        "points": 94,
+        "points": 90,
         "playedHome": 7,
         "playedAway": 8,
         "pointsHome": 48,
-        "pointsAway": 46,
+        "pointsAway": 42,
         "pointsLastSeason": 101
       },
       "35305": {
@@ -4991,7 +5006,7 @@
           null,
           null,
           2,
-          null,
+          6,
           6
         ],
         "points": 24,
@@ -5185,7 +5200,7 @@
         "price": 1530000,
         "fantasyPrice": 20000000,
         "number": 28,
-        "status": "ok",
+        "status": "warned",
         "priceIncrement": -10000,
         "fitness": [
           2,
@@ -5335,8 +5350,9 @@
         "price": 230000,
         "fantasyPrice": 26000000,
         "number": 18,
-        "status": "ok",
+        "status": "injured",
         "priceIncrement": 0,
+        "statusInfo": "Muscle injury.",
         "fitness": [
           null,
           null,
@@ -5349,7 +5365,8 @@
         "playedAway": 0,
         "pointsHome": 0,
         "pointsAway": 0,
-        "pointsLastSeason": 10
+        "pointsLastSeason": 10,
+        "statusChange": 1796025604
       },
       "38990": {
         "id": 38990,
@@ -5360,21 +5377,23 @@
         "price": 2120000,
         "fantasyPrice": 27000000,
         "number": 8,
-        "status": "warned",
+        "status": "sanctioned",
         "priceIncrement": -20000,
+        "statusInfo": "Accumulation of yellow cards.",
         "fitness": [
           2,
           2,
           null,
-          null,
-          2
+          2,
+          6
         ],
         "points": 48,
         "playedHome": 7,
         "playedAway": 7,
         "pointsHome": 22,
         "pointsAway": 26,
-        "pointsLastSeason": 102
+        "pointsLastSeason": 102,
+        "statusChange": 1796025610
       },
       "37859": {
         "id": 37859,
@@ -5435,8 +5454,9 @@
         "price": 320000,
         "fantasyPrice": 28000000,
         "number": 9,
-        "status": "ok",
+        "status": "injured",
         "priceIncrement": 0,
+        "statusInfo": "Knee injury.",
         "fitness": [
           null,
           null,
@@ -5449,7 +5469,8 @@
         "playedAway": 1,
         "pointsHome": 0,
         "pointsAway": 2,
-        "pointsLastSeason": 18
+        "pointsLastSeason": 18,
+        "statusChange": 1796029215
       },
       "42258": {
         "id": 42258,
@@ -5712,7 +5733,7 @@
         "price": 780000,
         "fantasyPrice": 58000000,
         "number": 5,
-        "status": "doubt",
+        "status": "injured",
         "priceIncrement": 20000,
         "statusInfo": "Knee injury.",
         "fitness": [
@@ -5728,7 +5749,7 @@
         "pointsHome": 2,
         "pointsAway": 13,
         "pointsLastSeason": 177,
-        "statusChange": 1795417209
+        "statusChange": 1796025603
       },
       "22178": {
         "id": 22178,
@@ -6016,8 +6037,9 @@
         "price": 2880000,
         "fantasyPrice": 28000000,
         "number": 10,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": -150000,
+        "statusInfo": "Muscle discomfort.",
         "fitness": [
           null,
           null,
@@ -6030,7 +6052,8 @@
         "playedAway": 7,
         "pointsHome": 34,
         "pointsAway": 38,
-        "pointsLastSeason": null
+        "pointsLastSeason": null,
+        "statusChange": 1796025611
       },
       "41475": {
         "id": 41475,
@@ -6170,8 +6193,9 @@
         "price": 390000,
         "fantasyPrice": 33000000,
         "number": 12,
-        "status": "ok",
+        "status": "injured",
         "priceIncrement": 0,
+        "statusInfo": "Ankle injury.",
         "fitness": [
           null,
           null,
@@ -6184,7 +6208,8 @@
         "playedAway": 0,
         "pointsHome": 0,
         "pointsAway": 0,
-        "pointsLastSeason": 56
+        "pointsLastSeason": 56,
+        "statusChange": 1796029208
       },
       "41717": {
         "id": 41717,
@@ -6395,7 +6420,7 @@
         "price": 440000,
         "fantasyPrice": 39000000,
         "number": 9,
-        "status": "ok",
+        "status": "warned",
         "priceIncrement": -10000,
         "fitness": [
           9,
@@ -6420,7 +6445,7 @@
         "price": 1100000,
         "fantasyPrice": 66000000,
         "number": 7,
-        "status": "ok",
+        "status": "warned",
         "priceIncrement": -10000,
         "fitness": [
           2,
@@ -6672,9 +6697,8 @@
         "price": 1280000,
         "fantasyPrice": 68000000,
         "number": 18,
-        "status": "sanctioned",
+        "status": "ok",
         "priceIncrement": -30000,
-        "statusInfo": "Second yellow card.",
         "fitness": [
           "sanctioned",
           -1,
@@ -6687,8 +6711,7 @@
         "playedAway": 5,
         "pointsHome": 24,
         "pointsAway": 21,
-        "pointsLastSeason": 201,
-        "statusChange": 1795417212
+        "pointsLastSeason": 201
       },
       "38431": {
         "id": 38431,
@@ -6724,8 +6747,9 @@
         "price": 2980000,
         "fantasyPrice": 58000000,
         "number": 8,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": -20000,
+        "statusInfo": "Undetermined discomfort.",
         "fitness": [
           2,
           6,
@@ -6738,7 +6762,8 @@
         "playedAway": 6,
         "pointsHome": 44,
         "pointsAway": 20,
-        "pointsLastSeason": 218
+        "pointsLastSeason": 218,
+        "statusChange": 1796029215
       },
       "26329": {
         "id": 26329,
@@ -6801,9 +6826,8 @@
         "price": 7180000,
         "fantasyPrice": 70000000,
         "number": 2,
-        "status": "sanctioned",
+        "status": "ok",
         "priceIncrement": -50000,
-        "statusInfo": "Accumulation of yellow cards.",
         "fitness": [
           "sanctioned",
           6,
@@ -6816,8 +6840,7 @@
         "playedAway": 7,
         "pointsHome": 66,
         "pointsAway": 35,
-        "pointsLastSeason": 231,
-        "statusChange": 1795417211
+        "pointsLastSeason": 231
       },
       "41426": {
         "id": 41426,
@@ -6828,8 +6851,9 @@
         "price": 960000,
         "fantasyPrice": 25000000,
         "number": 18,
-        "status": "ok",
+        "status": "injured",
         "priceIncrement": -20000,
+        "statusInfo": "Knee injury.",
         "fitness": [
           null,
           null,
@@ -6842,7 +6866,8 @@
         "playedAway": 4,
         "pointsHome": 20,
         "pointsAway": 20,
-        "pointsLastSeason": null
+        "pointsLastSeason": null,
+        "statusChange": 1796025613
       },
       "41430": {
         "id": 41430,
@@ -7030,9 +7055,8 @@
         "price": 750000,
         "fantasyPrice": 21000000,
         "number": 6,
-        "status": "sanctioned",
+        "status": "warned",
         "priceIncrement": 0,
-        "statusInfo": "Straight red card.",
         "fitness": [
           "sanctioned",
           -8,
@@ -7045,8 +7069,7 @@
         "playedAway": 5,
         "pointsHome": 2,
         "pointsAway": 26,
-        "pointsLastSeason": null,
-        "statusChange": 1795417213
+        "pointsLastSeason": null
       },
       "16013": {
         "id": 16013,
@@ -7057,8 +7080,9 @@
         "price": 220000,
         "fantasyPrice": 30000000,
         "number": 3,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": -10000,
+        "statusInfo": "Muscle injury.",
         "fitness": [
           null,
           null,
@@ -7071,7 +7095,8 @@
         "playedAway": 1,
         "pointsHome": 0,
         "pointsAway": 2,
-        "pointsLastSeason": 79
+        "pointsLastSeason": 79,
+        "statusChange": 1796029214
       },
       "26381": {
         "id": 26381,
@@ -7082,8 +7107,9 @@
         "price": 1030000,
         "fantasyPrice": 43000000,
         "number": 3,
-        "status": "ok",
+        "status": "sanctioned",
         "priceIncrement": -30000,
+        "statusInfo": "Straight red card.",
         "fitness": [
           -8,
           2,
@@ -7096,7 +7122,8 @@
         "playedAway": 7,
         "pointsHome": 24,
         "pointsAway": 4,
-        "pointsLastSeason": 70
+        "pointsLastSeason": 70,
+        "statusChange": 1796029215
       },
       "39321": {
         "id": 39321,
@@ -7432,9 +7459,9 @@
         "price": 610000,
         "fantasyPrice": 23000000,
         "number": 22,
-        "status": "sanctioned",
+        "status": "doubt",
         "priceIncrement": 0,
-        "statusInfo": "Accumulation of yellow cards.",
+        "statusInfo": "Ankle pain.",
         "fitness": [
           "sanctioned",
           -2,
@@ -7448,7 +7475,7 @@
         "pointsHome": 10,
         "pointsAway": 21,
         "pointsLastSeason": null,
-        "statusChange": 1795417212
+        "statusChange": 1796029214
       },
       "34225": {
         "id": 34225,
@@ -7761,9 +7788,8 @@
         "price": 4290000,
         "fantasyPrice": 30000000,
         "number": 24,
-        "status": "sanctioned",
+        "status": "ok",
         "priceIncrement": 30000,
-        "statusInfo": "Accumulation of yellow cards.",
         "fitness": [
           "sanctioned",
           6,
@@ -7776,8 +7802,7 @@
         "playedAway": 6,
         "pointsHome": 48,
         "pointsAway": 28,
-        "pointsLastSeason": 84,
-        "statusChange": 1795417211
+        "pointsLastSeason": 84
       },
       "42477": {
         "id": 42477,
@@ -7913,8 +7938,9 @@
         "price": 150000,
         "fantasyPrice": 19000000,
         "number": 29,
-        "status": "ok",
+        "status": "injured",
         "priceIncrement": 0,
+        "statusInfo": "Tear of the anterior cruciate ligament in the knee.",
         "fitness": [
           null,
           null,
@@ -7927,7 +7953,8 @@
         "playedAway": 0,
         "pointsHome": 0,
         "pointsAway": 0,
-        "pointsLastSeason": null
+        "pointsLastSeason": null,
+        "statusChange": 1796029211
       },
       "3765": {
         "id": 3765,
@@ -7988,8 +8015,9 @@
         "price": 200000,
         "fantasyPrice": 21000000,
         "number": 28,
-        "status": "ok",
+        "status": "injured",
         "priceIncrement": 0,
+        "statusInfo": "Muscle injury.",
         "fitness": [
           null,
           null,
@@ -8002,7 +8030,8 @@
         "playedAway": 0,
         "pointsHome": 0,
         "pointsAway": 0,
-        "pointsLastSeason": 12
+        "pointsLastSeason": 12,
+        "statusChange": 1796029207
       },
       "27054": {
         "id": 27054,
@@ -8140,9 +8169,9 @@
         "price": 280000,
         "fantasyPrice": 25000000,
         "number": 5,
-        "status": "doubt",
+        "status": "injured",
         "priceIncrement": -10000,
-        "statusInfo": "Undetermined discomfort.",
+        "statusInfo": "Knee injury.",
         "fitness": [
           "doubt",
           "doubt",
@@ -8156,7 +8185,7 @@
         "pointsHome": 2,
         "pointsAway": 12,
         "pointsLastSeason": 62,
-        "statusChange": 1789898400
+        "statusChange": 1796025605
       },
       "9940": {
         "id": 9940,
@@ -8419,7 +8448,7 @@
         "price": 3660000,
         "fantasyPrice": 47000000,
         "number": 10,
-        "status": "ok",
+        "status": "warned",
         "priceIncrement": -70000,
         "fitness": [
           6,
@@ -8469,9 +8498,9 @@
         "price": 590000,
         "fantasyPrice": 26000000,
         "number": 17,
-        "status": "doubt",
+        "status": "sanctioned",
         "priceIncrement": -10000,
-        "statusInfo": "Shoulder discomfort.",
+        "statusInfo": "Accumulation of yellow cards. Shoulder injury.",
         "fitness": [
           "doubt",
           "doubt",
@@ -8485,8 +8514,8 @@
         "pointsHome": 27,
         "pointsAway": 20,
         "pointsLastSeason": null,
-        "extraStatus": "warned",
-        "statusChange": 1794837623
+        "extraStatus": "injured",
+        "statusChange": 1796025612
       },
       "28088": {
         "id": 28088,
@@ -8499,13 +8528,13 @@
         "number": 25,
         "status": "sanctioned",
         "priceIncrement": 0,
-        "statusInfo": "Suspended for 12 matches (matches 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, and 23).",
+        "statusInfo": "Suspended for 12 games (matches 13, 14, 15, 16, 17, 18, 19, 20, 21, and 22).",
         "fitness": [
           "sanctioned",
           "sanctioned",
           "sanctioned",
-          "sanctioned",
-          -8
+          -8,
+          2
         ],
         "points": 14,
         "playedHome": 3,
@@ -8776,9 +8805,8 @@
         "price": 2380000,
         "fantasyPrice": 81000000,
         "number": 7,
-        "status": "injured",
+        "status": "ok",
         "priceIncrement": -40000,
-        "statusInfo": "Ruptured hamstrings.",
         "fitness": [
           "injured",
           "injured",
@@ -8791,8 +8819,7 @@
         "playedAway": 4,
         "pointsHome": 21,
         "pointsAway": 18,
-        "pointsLastSeason": null,
-        "statusChange": 1793602831
+        "pointsLastSeason": null
       },
       "24735": {
         "id": 24735,
@@ -8860,7 +8887,7 @@
           null,
           2,
           null,
-          null
+          9
         ],
         "points": 71,
         "playedHome": 5,
@@ -8880,7 +8907,7 @@
         "number": 9,
         "status": "injured",
         "priceIncrement": -30000,
-        "statusInfo": "Knee injury.",
+        "statusInfo": "Tear of the anterior cruciate ligament in the left knee.",
         "fitness": [
           "injured",
           2,
@@ -9257,7 +9284,7 @@
         "number": 24,
         "status": "doubt",
         "priceIncrement": -20000,
-        "statusInfo": "Muscle discomfort.",
+        "statusInfo": "Muscle injury.",
         "fitness": [
           "doubt",
           "doubt",
@@ -9414,7 +9441,7 @@
           2,
           null,
           null,
-          null
+          2
         ],
         "points": 4,
         "playedHome": 3,
@@ -9564,7 +9591,7 @@
           2,
           null,
           null,
-          null
+          2
         ],
         "points": 10,
         "playedHome": 6,
@@ -9709,8 +9736,9 @@
         "price": 540000,
         "fantasyPrice": 38000000,
         "number": 22,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": -20000,
+        "statusInfo": "Undetermined discomfort.",
         "fitness": [
           null,
           null,
@@ -9723,7 +9751,8 @@
         "playedAway": 3,
         "pointsHome": 12,
         "pointsAway": 14,
-        "pointsLastSeason": 122
+        "pointsLastSeason": 122,
+        "statusChange": 1796029216
       },
       "18489": {
         "id": 18489,
@@ -10015,8 +10044,8 @@
           2,
           2,
           "sanctioned",
-          "sanctioned",
-          2
+          2,
+          9
         ],
         "points": 32,
         "playedHome": 5,
@@ -10115,8 +10144,8 @@
           null,
           2,
           null,
-          null,
-          2
+          2,
+          6
         ],
         "points": 22,
         "playedHome": 5,
@@ -10611,8 +10640,9 @@
         "price": 570000,
         "fantasyPrice": 27000000,
         "number": 8,
-        "status": "ok",
+        "status": "injured",
         "priceIncrement": 0,
+        "statusInfo": "Shoulder dislocation.",
         "fitness": [
           null,
           null,
@@ -10625,7 +10655,8 @@
         "playedAway": 3,
         "pointsHome": 20,
         "pointsAway": 6,
-        "pointsLastSeason": 84
+        "pointsLastSeason": 84,
+        "statusChange": 1796029212
       },
       "18703": {
         "id": 18703,
@@ -10718,7 +10749,7 @@
           -2,
           2,
           null,
-          null
+          2
         ],
         "points": 24,
         "playedHome": 6,
@@ -10742,8 +10773,8 @@
           2,
           -2,
           6,
-          null,
-          6
+          6,
+          "sanctioned"
         ],
         "points": 56,
         "playedHome": 6,
@@ -10936,8 +10967,9 @@
         "price": 1020000,
         "fantasyPrice": 24000000,
         "number": 9,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": -30000,
+        "statusInfo": "Undetermined discomfort.",
         "fitness": [
           null,
           2,
@@ -10950,7 +10982,8 @@
         "playedAway": 6,
         "pointsHome": 34,
         "pointsAway": 23,
-        "pointsLastSeason": null
+        "pointsLastSeason": null,
+        "statusChange": 1796025612
       },
       "29611": {
         "id": 29611,
@@ -11386,8 +11419,9 @@
         "price": 230000,
         "fantasyPrice": 24000000,
         "number": 33,
-        "status": "ok",
+        "status": "injured",
         "priceIncrement": 0,
+        "statusInfo": "Tear of the anterior cruciate ligament in the left knee.",
         "fitness": [
           null,
           null,
@@ -11400,7 +11434,8 @@
         "playedAway": 0,
         "pointsHome": 0,
         "pointsAway": 0,
-        "pointsLastSeason": null
+        "pointsLastSeason": null,
+        "statusChange": 1796029212
       },
       "42509": {
         "id": 42509,
@@ -11661,7 +11696,7 @@
         "price": 6960000,
         "fantasyPrice": 172000000,
         "number": 21,
-        "status": "ok",
+        "status": "warned",
         "priceIncrement": 600000,
         "fitness": [
           6,
@@ -11692,8 +11727,8 @@
           9,
           2,
           6,
-          null,
-          2
+          2,
+          6
         ],
         "points": 52,
         "playedHome": 6,
@@ -11886,8 +11921,9 @@
         "price": 540000,
         "fantasyPrice": 53000000,
         "number": 3,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": 0,
+        "statusInfo": "Knee pain.",
         "fitness": [
           null,
           "sanctioned",
@@ -11900,7 +11936,8 @@
         "playedAway": 1,
         "pointsHome": 0,
         "pointsAway": -8,
-        "pointsLastSeason": null
+        "pointsLastSeason": null,
+        "statusChange": 1796025604
       },
       "22229": {
         "id": 22229,
@@ -12063,8 +12100,9 @@
         "price": 1040000,
         "fantasyPrice": 23000000,
         "number": 15,
-        "status": "ok",
+        "status": "sanctioned",
         "priceIncrement": -80000,
+        "statusInfo": "Straight red card.",
         "fitness": [
           -8,
           6,
@@ -12077,7 +12115,8 @@
         "playedAway": 6,
         "pointsHome": 18,
         "pointsAway": 5,
-        "pointsLastSeason": null
+        "pointsLastSeason": null,
+        "statusChange": 1796029212
       },
       "17565": {
         "id": 17565,
@@ -12088,7 +12127,7 @@
         "price": 4300000,
         "fantasyPrice": 37000000,
         "number": 15,
-        "status": "ok",
+        "status": "warned",
         "priceIncrement": -50000,
         "fitness": [
           2,
@@ -12392,8 +12431,9 @@
         "price": 2670000,
         "fantasyPrice": 42000000,
         "number": 20,
-        "status": "ok",
+        "status": "injured",
         "priceIncrement": -30000,
+        "statusInfo": "Muscle injury.",
         "fitness": [
           null,
           2,
@@ -12406,7 +12446,8 @@
         "playedAway": 7,
         "pointsHome": 18,
         "pointsAway": 36,
-        "pointsLastSeason": 120
+        "pointsLastSeason": 120,
+        "statusChange": 1796029207
       },
       "37945": {
         "id": 37945,
@@ -12517,8 +12558,9 @@
         "price": 370000,
         "fantasyPrice": 38000000,
         "number": 29,
-        "status": "ok",
+        "status": "injured",
         "priceIncrement": 0,
+        "statusInfo": "Muscle injury.",
         "fitness": [
           null,
           null,
@@ -12531,7 +12573,8 @@
         "playedAway": 0,
         "pointsHome": 0,
         "pointsAway": 0,
-        "pointsLastSeason": null
+        "pointsLastSeason": null,
+        "statusChange": 1796025607
       },
       "26164": {
         "id": 26164,
@@ -12592,8 +12635,9 @@
         "price": 270000,
         "fantasyPrice": 24000000,
         "number": 2,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": 0,
+        "statusInfo": "Muscle discomfort.",
         "fitness": [
           null,
           null,
@@ -12606,7 +12650,8 @@
         "playedAway": 1,
         "pointsHome": 2,
         "pointsAway": 2,
-        "pointsLastSeason": 63
+        "pointsLastSeason": 63,
+        "statusChange": 1796029206
       },
       "42492": {
         "id": 42492,
@@ -12623,7 +12668,7 @@
           -2,
           2,
           2,
-          null,
+          "doubt",
           "doubt"
         ],
         "points": 18,
@@ -12767,7 +12812,7 @@
         "price": 4240000,
         "fantasyPrice": 18000000,
         "number": 25,
-        "status": "ok",
+        "status": "warned",
         "priceIncrement": 20000,
         "fitness": [
           11,
@@ -13123,8 +13168,8 @@
           2,
           2,
           6,
-          null,
-          2
+          2,
+          6
         ],
         "points": 28,
         "playedHome": 5,
@@ -13269,8 +13314,9 @@
         "price": 480000,
         "fantasyPrice": 24000000,
         "number": 26,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": -10000,
+        "statusInfo": "Muscle injury.",
         "fitness": [
           null,
           null,
@@ -13283,7 +13329,8 @@
         "playedAway": 4,
         "pointsHome": 4,
         "pointsAway": 2,
-        "pointsLastSeason": null
+        "pointsLastSeason": null,
+        "statusChange": 1796029213
       },
       "41508": {
         "id": 41508,
@@ -13369,8 +13416,9 @@
         "price": 560000,
         "fantasyPrice": 39000000,
         "number": 7,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": 0,
+        "statusInfo": "Undetermined discomfort.",
         "fitness": [
           null,
           null,
@@ -13383,7 +13431,8 @@
         "playedAway": 4,
         "pointsHome": 6,
         "pointsAway": 8,
-        "pointsLastSeason": 105
+        "pointsLastSeason": 105,
+        "statusChange": 1796025607
       },
       "22561": {
         "id": 22561,
@@ -13648,8 +13697,9 @@
         "price": 190000,
         "fantasyPrice": 20000000,
         "number": 8,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": 0,
+        "statusInfo": "Undetermined discomfort.",
         "fitness": [
           null,
           null,
@@ -13662,7 +13712,8 @@
         "playedAway": 0,
         "pointsHome": 8,
         "pointsAway": 0,
-        "pointsLastSeason": null
+        "pointsLastSeason": null,
+        "statusChange": 1796029213
       },
       "32382": {
         "id": 32382,
@@ -13898,8 +13949,9 @@
         "price": 2300000,
         "fantasyPrice": 54000000,
         "number": 18,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": -30000,
+        "statusInfo": "Undetermined discomfort.",
         "fitness": [
           null,
           2,
@@ -13912,7 +13964,8 @@
         "playedAway": 8,
         "pointsHome": 24,
         "pointsAway": 28,
-        "pointsLastSeason": null
+        "pointsLastSeason": null,
+        "statusChange": 1796029207
       },
       "26237": {
         "id": 26237,
@@ -13929,8 +13982,8 @@
           null,
           null,
           2,
-          null,
-          2
+          2,
+          6
         ],
         "points": 38,
         "playedHome": 6,
@@ -13998,9 +14051,8 @@
         "price": 780000,
         "fantasyPrice": 45000000,
         "number": 8,
-        "status": "doubt",
+        "status": "ok",
         "priceIncrement": 0,
-        "statusInfo": "Meniscus injury.",
         "fitness": [
           "doubt",
           "injured",
@@ -14013,8 +14065,7 @@
         "playedAway": 2,
         "pointsHome": 2,
         "pointsAway": -2,
-        "pointsLastSeason": 108,
-        "statusChange": 1795417209
+        "pointsLastSeason": 108
       },
       "43447": {
         "id": 43447,
@@ -14075,8 +14126,9 @@
         "price": 820000,
         "fantasyPrice": 83000000,
         "number": 22,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": 0,
+        "statusInfo": "Muscle discomfort.",
         "fitness": [
           2,
           -2,
@@ -14089,7 +14141,8 @@
         "playedAway": 3,
         "pointsHome": 4,
         "pointsAway": 2,
-        "pointsLastSeason": null
+        "pointsLastSeason": null,
+        "statusChange": 1796029216
       },
       "38202": {
         "id": 38202,
@@ -14100,9 +14153,8 @@
         "price": 4060000,
         "fantasyPrice": 45000000,
         "number": 29,
-        "status": "sanctioned",
+        "status": "ok",
         "priceIncrement": -40000,
-        "statusInfo": "Accumulation of yellow cards.",
         "fitness": [
           "sanctioned",
           2,
@@ -14115,8 +14167,7 @@
         "playedAway": 7,
         "pointsHome": 30,
         "pointsAway": 22,
-        "pointsLastSeason": 152,
-        "statusChange": 1795532409
+        "pointsLastSeason": 152
       },
       "32484": {
         "id": 32484,
@@ -14252,9 +14303,9 @@
         "price": 350000,
         "fantasyPrice": 31000000,
         "number": 24,
-        "status": "doubt",
+        "status": "injured",
         "priceIncrement": 0,
-        "statusInfo": "Undetermined discomfort.",
+        "statusInfo": "Anterior cruciate ligament tear.",
         "fitness": [
           "doubt",
           "doubt",
@@ -14268,7 +14319,7 @@
         "pointsHome": 0,
         "pointsAway": 0,
         "pointsLastSeason": 90,
-        "statusChange": 1792411213
+        "statusChange": 1796025610
       },
       "34116": {
         "id": 34116,
@@ -14335,7 +14386,7 @@
           2,
           11,
           2,
-          null,
+          6,
           6
         ],
         "points": 60,
@@ -14506,9 +14557,9 @@
         "price": 150000,
         "fantasyPrice": 21000000,
         "number": 2,
-        "status": "doubt",
+        "status": "injured",
         "priceIncrement": 0,
-        "statusInfo": "Undetermined discomfort.",
+        "statusInfo": "Muscle injury.",
         "fitness": [
           "doubt",
           "doubt",
@@ -14522,7 +14573,7 @@
         "pointsHome": 8,
         "pointsAway": 0,
         "pointsLastSeason": 37,
-        "statusChange": 1794830411
+        "statusChange": 1796029214
       },
       "10855": {
         "id": 10855,
@@ -14765,7 +14816,7 @@
           2,
           2,
           "injured",
-          "injured"
+          "doubt"
         ],
         "points": 36,
         "playedHome": 6,
@@ -14808,8 +14859,9 @@
         "price": 1000000,
         "fantasyPrice": 25000000,
         "number": 14,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": -10000,
+        "statusInfo": "Sprained ankle.",
         "fitness": [
           null,
           null,
@@ -14822,7 +14874,8 @@
         "playedAway": 4,
         "pointsHome": 16,
         "pointsAway": 20,
-        "pointsLastSeason": 42
+        "pointsLastSeason": 42,
+        "statusChange": 1796025605
       },
       "42335": {
         "id": 42335,
@@ -14933,8 +14986,9 @@
         "price": 530000,
         "fantasyPrice": 17000000,
         "number": 8,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": 0,
+        "statusInfo": "Muscle discomfort.",
         "fitness": [
           null,
           null,
@@ -14947,7 +15001,8 @@
         "playedAway": 3,
         "pointsHome": 28,
         "pointsAway": 14,
-        "pointsLastSeason": 40
+        "pointsLastSeason": 40,
+        "statusChange": 1796025606
       },
       "41597": {
         "id": 41597,
@@ -15110,8 +15165,9 @@
         "price": 220000,
         "fantasyPrice": 23000000,
         "number": 30,
-        "status": "ok",
+        "status": "injured",
         "priceIncrement": 0,
+        "statusInfo": "Ankle injury.",
         "fitness": [
           null,
           null,
@@ -15124,7 +15180,8 @@
         "playedAway": 2,
         "pointsHome": 0,
         "pointsAway": 8,
-        "pointsLastSeason": 6
+        "pointsLastSeason": 6,
+        "statusChange": 1796025606
       },
       "18761": {
         "id": 18761,
@@ -15285,8 +15342,9 @@
         "price": 900000,
         "fantasyPrice": 44000000,
         "number": 22,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": 0,
+        "statusInfo": "Muscle injury.",
         "fitness": [
           null,
           null,
@@ -15299,7 +15357,8 @@
         "playedAway": 4,
         "pointsHome": 10,
         "pointsAway": 16,
-        "pointsLastSeason": 40
+        "pointsLastSeason": 40,
+        "statusChange": 1796029208
       },
       "43246": {
         "id": 43246,
@@ -15845,7 +15904,7 @@
       }
     },
     "update": 1796097610,
-    "etag": 1408201892
+    "etag": 3310843072
   },
   "meta": {
     "config": {
