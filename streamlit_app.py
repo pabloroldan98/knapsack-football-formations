@@ -1557,4 +1557,4 @@ st.markdown("---")
 # )
 st.markdown(f"{t("footer.contact")}: [calculadora.fantasy@gmail.com](mailto:calculadora.fantasy@gmail.com)")
 
-# Auto-update trigger: Fri Dec  4 03:06:13 UTC 2026
+# Auto-update trigger: Fri Dec  4 11:42:43 UTC 2026
