@@ -200,7 +200,7 @@
           "name": "Round 8 (postponed)",
           "short": "R8",
           "part": 2,
-          "status": "pending"
+          "status": "active"
         },
         {
           "id": 4914,
@@ -354,74 +354,25 @@
         "name": "Round 8 (postponed)",
         "short": "R8",
         "part": 2,
-        "status": "pending",
-        "start": 1796842800,
+        "status": "active",
         "end": 1796918400,
         "type": "round",
         "games": [
           {
             "id": 50786,
             "date": 1796842800,
-            "status": "preview",
+            "status": "finished",
             "home": {
               "id": 70,
               "name": "Rayo Vallecano",
               "slug": "rayo-vallecano",
-              "score": 0,
-              "difficulty": {
-                "rating": 53,
-                "standings": [
-                  63,
-                  35
-                ],
-                "homeAway": [
-                  42,
-                  20
-                ],
-                "form": [
-                  50,
-                  25
-                ],
-                "goalDiff": [
-                  49,
-                  20
-                ]
-              },
-              "record": {
-                "won": 5,
-                "lost": 6,
-                "tied": 3
-              }
+              "score": 0
             },
             "away": {
               "id": 1,
               "name": "Athletic",
               "slug": "athletic",
-              "score": 0,
-              "difficulty": {
-                "rating": 42,
-                "standings": [
-                  37,
-                  35
-                ],
-                "homeAway": [
-                  48,
-                  20
-                ],
-                "form": [
-                  56,
-                  25
-                ],
-                "goalDiff": [
-                  29,
-                  20
-                ]
-              },
-              "record": {
-                "won": 5,
-                "lost": 4,
-                "tied": 5
-              }
+              "score": 5
             },
             "round": {
               "id": 5202,
@@ -681,8 +632,7 @@
         ],
         "pool": {
           "id": 647688
-        },
-        "probableLineups": true
+        }
       },
       {
         "id": 4914,
@@ -833,9 +783,9 @@
               "slug": "villarreal",
               "score": null,
               "difficulty": {
-                "rating": 38,
+                "rating": 33,
                 "standings": [
-                  36,
+                  37,
                   35
                 ],
                 "homeAway": [
@@ -843,11 +793,11 @@
                   20
                 ],
                 "form": [
-                  55,
+                  40,
                   25
                 ],
                 "goalDiff": [
-                  29,
+                  22,
                   20
                 ]
               },
@@ -863,9 +813,9 @@
               "slug": "rayo-vallecano",
               "score": null,
               "difficulty": {
-                "rating": 55,
+                "rating": 56,
                 "standings": [
-                  67,
+                  63,
                   35
                 ],
                 "homeAway": [
@@ -873,17 +823,17 @@
                   20
                 ],
                 "form": [
-                  55,
+                  60,
                   25
                 ],
                 "goalDiff": [
-                  49,
+                  52,
                   20
                 ]
               },
               "record": {
                 "won": 5,
-                "lost": 6,
+                "lost": 7,
                 "tied": 3
               }
             }
@@ -1086,20 +1036,20 @@
           {
             "id": 50861,
             "date": 1797174900,
-            "status": "pending",
+            "status": "preview",
             "home": {
               "id": 6,
               "name": "Deportivo",
               "slug": "deportivo",
               "score": null,
               "difficulty": {
-                "rating": 53,
+                "rating": 59,
                 "standings": [
-                  62,
+                  71,
                   35
                 ],
                 "homeAway": [
-                  42,
+                  49,
                   20
                 ],
                 "form": [
@@ -1107,7 +1057,7 @@
                   25
                 ],
                 "goalDiff": [
-                  48,
+                  56,
                   20
                 ]
               },
@@ -1123,9 +1073,9 @@
               "slug": "athletic",
               "score": null,
               "difficulty": {
-                "rating": 42,
+                "rating": 40,
                 "standings": [
-                  41,
+                  39,
                   35
                 ],
                 "homeAway": [
@@ -1137,12 +1087,12 @@
                   25
                 ],
                 "goalDiff": [
-                  31,
+                  28,
                   20
                 ]
               },
               "record": {
-                "won": 5,
+                "won": 6,
                 "lost": 4,
                 "tied": 5
               }
@@ -1151,7 +1101,7 @@
           {
             "id": 50867,
             "date": 1797183000,
-            "status": "pending",
+            "status": "preview",
             "home": {
               "id": 13,
               "name": "Real Sociedad",
@@ -1160,7 +1110,7 @@
               "difficulty": {
                 "rating": 21,
                 "standings": [
-                  18,
+                  19,
                   35
                 ],
                 "homeAway": [
@@ -1188,9 +1138,9 @@
               "slug": "getafe",
               "score": null,
               "difficulty": {
-                "rating": 46,
+                "rating": 45,
                 "standings": [
-                  76,
+                  72,
                   35
                 ],
                 "homeAway": [
@@ -1216,7 +1166,7 @@
           {
             "id": 50866,
             "date": 1797192000,
-            "status": "pending",
+            "status": "preview",
             "home": {
               "id": 15,
               "name": "Real Madrid",
@@ -1344,6 +1294,9 @@
             }
           }
         ],
+        "pool": {
+          "id": 648176
+        },
         "probableLineups": true
       }
     ],
@@ -1379,11 +1332,11 @@
         "slug": "a-de-la-fuente",
         "teamID": 10,
         "position": 2,
-        "price": 3960000,
+        "price": 3980000,
         "fantasyPrice": 32000000,
         "number": 4,
         "status": "warned",
-        "priceIncrement": 10000,
+        "priceIncrement": 20000,
         "fitness": [
           6,
           2,
@@ -1456,7 +1409,7 @@
         "slug": "a-sorloth",
         "teamID": 2,
         "position": 4,
-        "price": 1340000,
+        "price": 1330000,
         "fantasyPrice": 69000000,
         "number": 9,
         "status": "doubt",
@@ -1509,7 +1462,7 @@
         "slug": "aaron-mayol",
         "teamID": 18,
         "position": 3,
-        "price": 580000,
+        "price": 570000,
         "fantasyPrice": 17000000,
         "number": 33,
         "status": "ok",
@@ -1569,7 +1522,7 @@
         "fantasyPrice": 24000000,
         "number": 21,
         "status": "warned",
-        "priceIncrement": -10000,
+        "priceIncrement": 0,
         "fitness": [
           2,
           6,
@@ -1645,11 +1598,11 @@
         "altPositions": [
           3
         ],
-        "price": 11330000,
+        "price": 11460000,
         "fantasyPrice": 101000000,
         "number": 10,
         "status": "ok",
-        "priceIncrement": 70000,
+        "priceIncrement": 130000,
         "iconHero": "i/p/hero/25127.png",
         "fitness": [
           16,
@@ -1696,7 +1649,7 @@
         "slug": "abiel-osorio",
         "teamID": 75,
         "position": 4,
-        "price": 400000,
+        "price": 390000,
         "fantasyPrice": 23000000,
         "number": 24,
         "status": "ok",
@@ -1724,7 +1677,7 @@
         "altPositions": [
           3
         ],
-        "price": 190000,
+        "price": 180000,
         "fantasyPrice": 17000000,
         "number": 39,
         "status": "ok",
@@ -1780,7 +1733,7 @@
         "altPositions": [
           3
         ],
-        "price": 1460000,
+        "price": 1430000,
         "fantasyPrice": 39000000,
         "number": 24,
         "status": "ok",
@@ -1805,11 +1758,11 @@
         "slug": "adeyemi",
         "teamID": 3,
         "position": 4,
-        "price": 6610000,
+        "price": 6740000,
         "fantasyPrice": 75000000,
         "number": 14,
         "status": "ok",
-        "priceIncrement": 70000,
+        "priceIncrement": 130000,
         "iconHero": "i/p/hero/42557.png",
         "fitness": [
           6,
@@ -1834,11 +1787,11 @@
         "altPositions": [
           3
         ],
-        "price": 1240000,
+        "price": 1260000,
         "fantasyPrice": 19000000,
         "number": 2,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 20000,
         "fitness": [
           2,
           6,
@@ -1859,11 +1812,11 @@
         "slug": "adrian-nino",
         "teamID": 65,
         "position": 4,
-        "price": 6420000,
+        "price": 6320000,
         "fantasyPrice": 18000000,
         "number": 21,
         "status": "ok",
-        "priceIncrement": -30000,
+        "priceIncrement": -100000,
         "iconHero": "i/p/hero/35706.png",
         "fitness": [
           2,
@@ -1938,11 +1891,11 @@
         "altPositions": [
           4
         ],
-        "price": 3180000,
+        "price": 3260000,
         "fantasyPrice": 33000000,
         "number": 10,
         "status": "ok",
-        "priceIncrement": 60000,
+        "priceIncrement": 80000,
         "iconHero": "i/p/hero/27591.png",
         "fitness": [
           14,
@@ -1964,7 +1917,7 @@
         "slug": "aissa-mandi",
         "teamID": 10,
         "position": 2,
-        "price": 1300000,
+        "price": 1290000,
         "fantasyPrice": 22000000,
         "number": 2,
         "status": "warned",
@@ -2014,23 +1967,23 @@
         "slug": "aitor-paredes",
         "teamID": 1,
         "position": 2,
-        "price": 1980000,
+        "price": 1990000,
         "fantasyPrice": 26000000,
         "number": 4,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": 10000,
         "fitness": [
           2,
           2,
+          2,
           null,
-          "injured",
-          null
+          "injured"
         ],
-        "points": 44,
+        "points": 46,
         "playedHome": 5,
-        "playedAway": 4,
+        "playedAway": 5,
         "pointsHome": 32,
-        "pointsAway": 12,
+        "pointsAway": 14,
         "pointsLastSeason": 66
       },
       "19141": {
@@ -2043,11 +1996,11 @@
           2,
           4
         ],
-        "price": 1390000,
+        "price": 1360000,
         "fantasyPrice": 26000000,
         "number": 24,
         "status": "ok",
-        "priceIncrement": -50000,
+        "priceIncrement": -30000,
         "iconHero": "i/p/hero/19141.png",
         "fitness": [
           null,
@@ -2099,11 +2052,11 @@
         "altPositions": [
           4
         ],
-        "price": 7350000,
+        "price": 7390000,
         "fantasyPrice": 81000000,
         "number": 10,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 40000,
         "iconHero": "i/p/hero/30495.png",
         "fitness": [
           10,
@@ -2125,11 +2078,11 @@
         "slug": "aleix-febas",
         "teamID": 5,
         "position": 3,
-        "price": 1170000,
+        "price": 1150000,
         "fantasyPrice": 58000000,
         "number": 14,
         "status": "ok",
-        "priceIncrement": -30000,
+        "priceIncrement": -20000,
         "fitness": [
           null,
           null,
@@ -2150,7 +2103,7 @@
         "slug": "alejandro-balde",
         "teamID": 3,
         "position": 2,
-        "price": 700000,
+        "price": 690000,
         "fantasyPrice": 44000000,
         "number": 3,
         "status": "ok",
@@ -2205,11 +2158,11 @@
           2,
           3
         ],
-        "price": 2640000,
+        "price": 2590000,
         "fantasyPrice": 20000000,
         "number": 36,
         "status": "ok",
-        "priceIncrement": -70000,
+        "priceIncrement": -50000,
         "fitness": [
           2,
           2,
@@ -2230,15 +2183,15 @@
         "slug": "alemao",
         "teamID": 70,
         "position": 4,
-        "price": 390000,
+        "price": 380000,
         "fantasyPrice": 28000000,
         "number": 9,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": -10000,
         "fitness": [
+          null,
           0,
           null,
-          2,
           2,
           2
         ],
@@ -2258,11 +2211,11 @@
         "altPositions": [
           4
         ],
-        "price": 330000,
+        "price": 320000,
         "fantasyPrice": 19000000,
         "number": 10,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": -10000,
         "fitness": [
           null,
           null,
@@ -2286,11 +2239,12 @@
         "altPositions": [
           4
         ],
-        "price": 14200000,
+        "price": 14210000,
         "fantasyPrice": 65000000,
         "number": 10,
-        "status": "warned",
-        "priceIncrement": 20000,
+        "status": "doubt",
+        "priceIncrement": 10000,
+        "statusInfo": "Undetermined discomfort.",
         "iconHero": "i/p/hero/19547.png",
         "fitness": [
           6,
@@ -2304,7 +2258,9 @@
         "playedAway": 9,
         "pointsHome": 38,
         "pointsAway": 82,
-        "pointsLastSeason": 92
+        "pointsLastSeason": 92,
+        "extraStatus": "warned",
+        "statusChange": 1796853605
       },
       "897": {
         "id": 897,
@@ -2316,24 +2272,24 @@
           2,
           3
         ],
-        "price": 7030000,
+        "price": 7090000,
         "fantasyPrice": 40000000,
         "number": 7,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 60000,
         "iconHero": "i/p/hero/897.png",
         "fitness": [
+          9,
           2,
           9,
           2,
-          6,
-          9
+          6
         ],
-        "points": 83,
+        "points": 92,
         "playedHome": 8,
-        "playedAway": 6,
+        "playedAway": 7,
         "pointsHome": 34,
-        "pointsAway": 49,
+        "pointsAway": 58,
         "pointsLastSeason": 108
       },
       "42327": {
@@ -2345,7 +2301,7 @@
         "altPositions": [
           4
         ],
-        "price": 1060000,
+        "price": 1050000,
         "fantasyPrice": 19000000,
         "number": 22,
         "status": "injured",
@@ -2376,7 +2332,7 @@
         "fantasyPrice": 19000000,
         "number": 3,
         "status": "ok",
-        "priceIncrement": -20000,
+        "priceIncrement": 0,
         "iconHero": "i/p/hero/39901.png",
         "fitness": [
           6,
@@ -2448,11 +2404,11 @@
         "slug": "alex-remiro",
         "teamID": 13,
         "position": 1,
-        "price": 2500000,
+        "price": 2480000,
         "fantasyPrice": 40000000,
         "number": 1,
         "status": "ok",
-        "priceIncrement": -30000,
+        "priceIncrement": -20000,
         "fitness": [
           2,
           2,
@@ -2473,7 +2429,7 @@
         "slug": "alexander-arnold",
         "teamID": 15,
         "position": 2,
-        "price": 950000,
+        "price": 940000,
         "fantasyPrice": 64000000,
         "number": 12,
         "status": "ok",
@@ -2529,11 +2485,11 @@
         "slug": "alfonso-herrero",
         "teamID": 65,
         "position": 1,
-        "price": 1930000,
+        "price": 1890000,
         "fantasyPrice": 21000000,
         "number": 1,
         "status": "ok",
-        "priceIncrement": -50000,
+        "priceIncrement": -40000,
         "fitness": [
           2,
           -2,
@@ -2634,7 +2590,7 @@
         "slug": "alvaro-fernandez-2",
         "teamID": 15,
         "position": 2,
-        "price": 560000,
+        "price": 550000,
         "fantasyPrice": 43000000,
         "number": 18,
         "status": "ok",
@@ -2687,23 +2643,23 @@
         "altPositions": [
           3
         ],
-        "price": 3230000,
+        "price": 3260000,
         "fantasyPrice": 32000000,
         "number": 18,
         "status": "ok",
         "priceIncrement": 30000,
         "iconHero": "i/p/hero/33.png",
         "fitness": [
+          2,
           9,
           2,
           2,
-          "injured",
-          2
+          "injured"
         ],
-        "points": 74,
-        "playedHome": 7,
+        "points": 76,
+        "playedHome": 8,
         "playedAway": 6,
-        "pointsHome": 40,
+        "pointsHome": 42,
         "pointsAway": 34,
         "pointsLastSeason": 152
       },
@@ -2743,12 +2699,12 @@
         "altPositions": [
           3
         ],
-        "price": 420000,
+        "price": 400000,
         "fantasyPrice": 24000000,
         "number": 15,
         "status": "injured",
         "priceIncrement": -20000,
-        "statusInfo": "Underwent surgery for appendicitis. Estimated return: Late December.",
+        "statusInfo": "Underwent surgery for appendicitis. Estimated return: Early January.",
         "fitness": [
           2,
           2,
@@ -2770,11 +2726,11 @@
         "slug": "alvaro-valles",
         "teamID": 87,
         "position": 1,
-        "price": 5480000,
+        "price": 5430000,
         "fantasyPrice": 35000000,
         "number": 1,
         "status": "ok",
-        "priceIncrement": -60000,
+        "priceIncrement": -50000,
         "iconHero": "i/p/hero/30487.png",
         "fitness": [
           2,
@@ -2846,23 +2802,23 @@
         "slug": "andrei-ratiu",
         "teamID": 70,
         "position": 2,
-        "price": 4140000,
+        "price": 4220000,
         "fantasyPrice": 54000000,
         "number": 2,
         "status": "ok",
-        "priceIncrement": 40000,
+        "priceIncrement": 80000,
         "iconHero": "i/p/hero/26276.png",
         "fitness": [
+          6,
           10,
           6,
           6,
-          2,
-          10
+          2
         ],
-        "points": 55,
-        "playedHome": 6,
+        "points": 61,
+        "playedHome": 7,
         "playedAway": 5,
-        "pointsHome": 41,
+        "pointsHome": 47,
         "pointsAway": 14,
         "pointsLastSeason": 162
       },
@@ -2897,11 +2853,11 @@
         "slug": "andres-castrin",
         "teamID": 17,
         "position": 2,
-        "price": 1700000,
+        "price": 1710000,
         "fantasyPrice": 21000000,
         "number": 5,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": 10000,
         "fitness": [
           6,
           2,
@@ -2925,11 +2881,11 @@
         "altPositions": [
           3
         ],
-        "price": 1810000,
+        "price": 1850000,
         "fantasyPrice": 17000000,
         "number": 21,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 40000,
         "fitness": [
           6,
           6,
@@ -2953,11 +2909,11 @@
         "altPositions": [
           3
         ],
-        "price": 1330000,
+        "price": 1320000,
         "fantasyPrice": 39000000,
         "number": 11,
         "status": "injured",
-        "priceIncrement": -20000,
+        "priceIncrement": -10000,
         "statusInfo": "Hamstring tear in the left thigh. Estimated return: Late December.",
         "fitness": [
           "injured",
@@ -3005,11 +2961,11 @@
         "slug": "angel-fortuno",
         "teamID": 7,
         "position": 1,
-        "price": 5720000,
+        "price": 5810000,
         "fantasyPrice": 15000000,
         "number": 1,
         "status": "ok",
-        "priceIncrement": 50000,
+        "priceIncrement": 90000,
         "fitness": [
           6,
           10,
@@ -3059,11 +3015,11 @@
           2,
           3
         ],
-        "price": 4120000,
+        "price": 4240000,
         "fantasyPrice": 23000000,
         "number": 7,
         "status": "ok",
-        "priceIncrement": 90000,
+        "priceIncrement": 120000,
         "fitness": [
           10,
           13,
@@ -3084,11 +3040,11 @@
         "slug": "angel-recio",
         "teamID": 65,
         "position": 2,
-        "price": 710000,
+        "price": 700000,
         "fantasyPrice": 15000000,
         "number": 15,
         "status": "ok",
-        "priceIncrement": -20000,
+        "priceIncrement": -10000,
         "fitness": [
           2,
           2,
@@ -3113,7 +3069,7 @@
         "fantasyPrice": 31000000,
         "number": 17,
         "status": "ok",
-        "priceIncrement": -10000,
+        "priceIncrement": 0,
         "fitness": [
           null,
           null,
@@ -3159,11 +3115,11 @@
         "slug": "ante-budimir",
         "teamID": 93,
         "position": 4,
-        "price": 13000000,
+        "price": 13030000,
         "fantasyPrice": 89000000,
         "number": 17,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 30000,
         "iconHero": "i/p/hero/18398.png",
         "fitness": [
           9,
@@ -3185,11 +3141,11 @@
         "slug": "anthony-gordon",
         "teamID": 3,
         "position": 4,
-        "price": 12450000,
+        "price": 12560000,
         "fantasyPrice": 110000000,
         "number": 17,
         "status": "ok",
-        "priceIncrement": 80000,
+        "priceIncrement": 110000,
         "fitness": [
           9,
           2,
@@ -3210,7 +3166,7 @@
         "slug": "antonio-blanco",
         "teamID": 91,
         "position": 3,
-        "price": 2790000,
+        "price": 2760000,
         "fantasyPrice": 37000000,
         "number": 8,
         "status": "ok",
@@ -3238,11 +3194,12 @@
         "altPositions": [
           3
         ],
-        "price": 6540000,
+        "price": 6450000,
         "fantasyPrice": 99000000,
         "number": 7,
-        "status": "ok",
-        "priceIncrement": 10000,
+        "status": "injured",
+        "priceIncrement": -90000,
+        "statusInfo": "Hamstring strain. Estimated return: Undetermined.",
         "iconHero": "i/p/hero/35770.png",
         "fitness": [
           6,
@@ -3256,7 +3213,8 @@
         "playedAway": 8,
         "pointsHome": 28,
         "pointsAway": 23,
-        "pointsLastSeason": 126
+        "pointsLastSeason": 126,
+        "statusChange": 1796842805
       },
       "31027": {
         "id": 31027,
@@ -3267,11 +3225,11 @@
         "altPositions": [
           4
         ],
-        "price": 20030000,
+        "price": 20090000,
         "fantasyPrice": 75000000,
         "number": 15,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 60000,
         "iconHero": "i/p/hero/31027.png",
         "fitness": [
           -2,
@@ -3318,11 +3276,11 @@
         "slug": "arnau-martinez",
         "teamID": 18,
         "position": 2,
-        "price": 740000,
+        "price": 790000,
         "fantasyPrice": 38000000,
         "number": 22,
         "status": "ok",
-        "priceIncrement": 40000,
+        "priceIncrement": 50000,
         "fitness": [
           6,
           2,
@@ -3371,11 +3329,11 @@
         "altPositions": [
           3
         ],
-        "price": 2020000,
+        "price": 2150000,
         "fantasyPrice": 25000000,
         "number": 7,
         "status": "ok",
-        "priceIncrement": 100000,
+        "priceIncrement": 130000,
         "fitness": [
           16,
           2,
@@ -3502,11 +3460,11 @@
         "slug": "aubameyang",
         "teamID": 6,
         "position": 4,
-        "price": 13360000,
+        "price": 13560000,
         "fantasyPrice": 33000000,
         "number": 7,
         "status": "ok",
-        "priceIncrement": 130000,
+        "priceIncrement": 200000,
         "iconHero": "i/p/hero/25769.png",
         "fitness": [
           13,
@@ -3528,11 +3486,11 @@
         "slug": "augusto-batalla",
         "teamID": 70,
         "position": 1,
-        "price": 700000,
+        "price": 690000,
         "fantasyPrice": 38000000,
         "number": 13,
         "status": "injured",
-        "priceIncrement": 0,
+        "priceIncrement": -10000,
         "statusInfo": "Tibia fracture. Estimated return: Early January.",
         "fitness": [
           "injured",
@@ -3580,11 +3538,11 @@
         "slug": "ayoze-perez",
         "teamID": 19,
         "position": 4,
-        "price": 3150000,
+        "price": 3210000,
         "fantasyPrice": 42000000,
         "number": 22,
         "status": "ok",
-        "priceIncrement": 40000,
+        "priceIncrement": 60000,
         "iconHero": "i/p/hero/2001.png",
         "fitness": [
           9,
@@ -3606,11 +3564,11 @@
         "slug": "azon",
         "teamID": 8,
         "position": 4,
-        "price": 870000,
+        "price": 860000,
         "fantasyPrice": 23000000,
         "number": 20,
         "status": "ok",
-        "priceIncrement": -20000,
+        "priceIncrement": -10000,
         "fitness": [
           0,
           2,
@@ -3631,24 +3589,26 @@
         "slug": "b-gerenabarrena",
         "teamID": 1,
         "position": 3,
-        "price": 1340000,
+        "price": 1390000,
         "fantasyPrice": 17000000,
         "number": 24,
-        "status": "warned",
-        "priceIncrement": 20000,
+        "status": "sanctioned",
+        "priceIncrement": 50000,
+        "statusInfo": "Accumulation of yellow cards.",
         "fitness": [
+          10,
           6,
           6,
-          2,
           2,
           2
         ],
-        "points": 48,
+        "points": 58,
         "playedHome": 7,
-        "playedAway": 5,
+        "playedAway": 6,
         "pointsHome": 26,
-        "pointsAway": 22,
-        "pointsLastSeason": null
+        "pointsAway": 32,
+        "pointsLastSeason": null,
+        "statusChange": 1796850003
       },
       "37715": {
         "id": 37715,
@@ -3681,7 +3641,7 @@
         "slug": "bardeli",
         "teamID": 10,
         "position": 3,
-        "price": 710000,
+        "price": 700000,
         "fantasyPrice": 20000000,
         "number": 18,
         "status": "ok",
@@ -3736,7 +3696,7 @@
         "altPositions": [
           4
         ],
-        "price": 1440000,
+        "price": 1420000,
         "fantasyPrice": 43000000,
         "number": 7,
         "status": "injured",
@@ -3838,11 +3798,11 @@
         "slug": "belocian",
         "teamID": 812,
         "position": 2,
-        "price": 2460000,
+        "price": 2560000,
         "fantasyPrice": 29000000,
         "number": 24,
         "status": "ok",
-        "priceIncrement": 80000,
+        "priceIncrement": 100000,
         "fitness": [
           6,
           6,
@@ -3869,17 +3829,17 @@
         "status": "ok",
         "priceIncrement": 0,
         "fitness": [
-          2,
+          6,
           2,
           2,
           2,
           2
         ],
-        "points": 12,
+        "points": 18,
         "playedHome": 4,
-        "playedAway": 2,
+        "playedAway": 3,
         "pointsHome": 8,
-        "pointsAway": 4,
+        "pointsAway": 10,
         "pointsLastSeason": 4
       },
       "24979": {
@@ -3913,11 +3873,11 @@
         "slug": "bernardo-silva",
         "teamID": 15,
         "position": 3,
-        "price": 4330000,
+        "price": 4270000,
         "fantasyPrice": 72000000,
         "number": 20,
         "status": "ok",
-        "priceIncrement": -110000,
+        "priceIncrement": -60000,
         "fitness": [
           null,
           0,
@@ -3963,11 +3923,11 @@
         "slug": "bil-nsongo",
         "teamID": 6,
         "position": 4,
-        "price": 3720000,
+        "price": 3700000,
         "fantasyPrice": 18000000,
         "number": 32,
         "status": "ok",
-        "priceIncrement": -40000,
+        "priceIncrement": -20000,
         "fitness": [
           2,
           6,
@@ -3988,7 +3948,7 @@
         "slug": "bordalas",
         "teamID": 8,
         "position": 5,
-        "price": 530000,
+        "price": 520000,
         "fantasyPrice": 23000000,
         "number": 0,
         "status": "ok",
@@ -4013,7 +3973,7 @@
         "slug": "borja-iglesias",
         "teamID": 5,
         "position": 4,
-        "price": 1770000,
+        "price": 1780000,
         "fantasyPrice": 55000000,
         "number": 7,
         "status": "ok",
@@ -4039,7 +3999,7 @@
         "slug": "borja-mayoral",
         "teamID": 8,
         "position": 4,
-        "price": 310000,
+        "price": 300000,
         "fantasyPrice": 28000000,
         "number": 9,
         "status": "ok",
@@ -4068,7 +4028,7 @@
         "altPositions": [
           3
         ],
-        "price": 660000,
+        "price": 650000,
         "fantasyPrice": 56000000,
         "number": 21,
         "status": "ok",
@@ -4094,11 +4054,11 @@
         "slug": "bretones",
         "teamID": 93,
         "position": 2,
-        "price": 650000,
+        "price": 640000,
         "fantasyPrice": 23000000,
         "number": 23,
         "status": "doubt",
-        "priceIncrement": 0,
+        "priceIncrement": -10000,
         "statusInfo": "Muscle injury to the soleus muscle in the left leg.",
         "fitness": [
           "doubt",
@@ -4124,7 +4084,7 @@
         "altPositions": [
           2
         ],
-        "price": 690000,
+        "price": 680000,
         "fantasyPrice": 15000000,
         "number": 4,
         "status": "ok",
@@ -4179,11 +4139,11 @@
         "altPositions": [
           3
         ],
-        "price": 1770000,
+        "price": 1740000,
         "fantasyPrice": 47000000,
         "number": 15,
         "status": "ok",
-        "priceIncrement": -50000,
+        "priceIncrement": -30000,
         "fitness": [
           null,
           6,
@@ -4207,7 +4167,7 @@
         "altPositions": [
           3
         ],
-        "price": 1540000,
+        "price": 1530000,
         "fantasyPrice": 15000000,
         "number": 2,
         "status": "ok",
@@ -4232,7 +4192,7 @@
         "slug": "buonanotte",
         "teamID": 75,
         "position": 3,
-        "price": 420000,
+        "price": 410000,
         "fantasyPrice": 23000000,
         "number": 10,
         "status": "sanctioned",
@@ -4259,11 +4219,11 @@
         "slug": "cajuste",
         "teamID": 65,
         "position": 3,
-        "price": 420000,
+        "price": 500000,
         "fantasyPrice": 23000000,
         "number": 2,
         "status": "ok",
-        "priceIncrement": 60000,
+        "priceIncrement": 80000,
         "fitness": [
           6,
           6,
@@ -4287,11 +4247,11 @@
         "altPositions": [
           4
         ],
-        "price": 4210000,
+        "price": 4280000,
         "fantasyPrice": 44000000,
         "number": 20,
         "status": "ok",
-        "priceIncrement": 50000,
+        "priceIncrement": 70000,
         "fitness": [
           14,
           2,
@@ -4312,11 +4272,11 @@
         "slug": "cancelo",
         "teamID": 3,
         "position": 2,
-        "price": 4160000,
+        "price": 4130000,
         "fantasyPrice": 85000000,
         "number": 2,
         "status": "ok",
-        "priceIncrement": -70000,
+        "priceIncrement": -30000,
         "fitness": [
           2,
           2,
@@ -4337,7 +4297,7 @@
         "slug": "carl-starfelt",
         "teamID": 5,
         "position": 2,
-        "price": 620000,
+        "price": 610000,
         "fantasyPrice": 24000000,
         "number": 2,
         "status": "ok",
@@ -4390,7 +4350,7 @@
         "slug": "carlos-dotor",
         "teamID": 65,
         "position": 3,
-        "price": 1330000,
+        "price": 1270000,
         "fantasyPrice": 18000000,
         "number": 8,
         "status": "injured",
@@ -4417,7 +4377,7 @@
         "slug": "carlos-espi",
         "teamID": 15,
         "position": 4,
-        "price": 1530000,
+        "price": 1520000,
         "fantasyPrice": 50000000,
         "number": 19,
         "status": "ok",
@@ -4468,11 +4428,11 @@
         "slug": "carlos-macia",
         "teamID": 19,
         "position": 3,
-        "price": 750000,
+        "price": 760000,
         "fantasyPrice": 16000000,
         "number": 16,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": 10000,
         "fitness": [
           6,
           2,
@@ -4496,7 +4456,7 @@
         "altPositions": [
           3
         ],
-        "price": 1040000,
+        "price": 1020000,
         "fantasyPrice": 18000000,
         "number": 3,
         "status": "warned",
@@ -4524,11 +4484,11 @@
         "altPositions": [
           3
         ],
-        "price": 3150000,
+        "price": 3220000,
         "fantasyPrice": 63000000,
         "number": 20,
         "status": "ok",
-        "priceIncrement": 50000,
+        "priceIncrement": 70000,
         "iconHero": "i/p/hero/26566.png",
         "fitness": [
           15,
@@ -4550,11 +4510,11 @@
         "slug": "carlos-soler",
         "teamID": 13,
         "position": 3,
-        "price": 4260000,
+        "price": 4200000,
         "fantasyPrice": 48000000,
         "number": 18,
         "status": "ok",
-        "priceIncrement": -100000,
+        "priceIncrement": -60000,
         "fitness": [
           null,
           2,
@@ -4575,11 +4535,11 @@
         "slug": "carvajal",
         "teamID": 8,
         "position": 2,
-        "price": 1440000,
+        "price": 1420000,
         "fantasyPrice": 32000000,
         "number": 14,
         "status": "injured",
-        "priceIncrement": -30000,
+        "priceIncrement": -20000,
         "statusInfo": "Muscle injury in his left leg. Estimated return: Mid-December.",
         "fitness": [
           "injured",
@@ -4602,7 +4562,7 @@
         "slug": "cesar-tarrega",
         "teamID": 18,
         "position": 2,
-        "price": 2440000,
+        "price": 2520000,
         "fantasyPrice": 26000000,
         "number": 5,
         "status": "ok",
@@ -4634,7 +4594,7 @@
         "fantasyPrice": 36000000,
         "number": 18,
         "status": "injured",
-        "priceIncrement": -10000,
+        "priceIncrement": 0,
         "statusInfo": "Severe injury to the right knee. Estimated return: Mid-June.",
         "iconHero": "i/p/hero/33516.png",
         "fitness": [
@@ -4658,12 +4618,12 @@
         "slug": "christensen",
         "teamID": 3,
         "position": 2,
-        "price": 860000,
+        "price": 850000,
         "fantasyPrice": 22000000,
         "number": 15,
-        "status": "doubt",
+        "status": "injured",
         "priceIncrement": -10000,
-        "statusInfo": "Muscle discomfort.",
+        "statusInfo": "Undefined muscle injury. Estimated return: Undetermined.",
         "fitness": [
           "doubt",
           2,
@@ -4677,7 +4637,7 @@
         "pointsHome": -2,
         "pointsAway": 12,
         "pointsLastSeason": 30,
-        "statusChange": 1796504403
+        "statusChange": 1796896810
       },
       "41420": {
         "id": 41420,
@@ -4685,7 +4645,7 @@
         "slug": "chupe",
         "teamID": 65,
         "position": 4,
-        "price": 1260000,
+        "price": 1240000,
         "fantasyPrice": 33000000,
         "number": 9,
         "status": "warned",
@@ -4710,11 +4670,11 @@
         "slug": "chust",
         "teamID": 75,
         "position": 2,
-        "price": 3950000,
+        "price": 4010000,
         "fantasyPrice": 24000000,
         "number": 23,
         "status": "ok",
-        "priceIncrement": 40000,
+        "priceIncrement": 60000,
         "fitness": [
           6,
           6,
@@ -4735,7 +4695,7 @@
         "slug": "claudio-giraldez",
         "teamID": 5,
         "position": 5,
-        "price": 560000,
+        "price": 550000,
         "fantasyPrice": 21000000,
         "number": 0,
         "status": "ok",
@@ -4760,11 +4720,11 @@
         "slug": "clemens-riedel",
         "teamID": 7,
         "position": 2,
-        "price": 740000,
+        "price": 810000,
         "fantasyPrice": 20000000,
         "number": 5,
         "status": "ok",
-        "priceIncrement": 60000,
+        "priceIncrement": 70000,
         "fitness": [
           11,
           "sanctioned",
@@ -4785,11 +4745,11 @@
         "slug": "copete",
         "teamID": 18,
         "position": 2,
-        "price": 2520000,
+        "price": 2680000,
         "fantasyPrice": 19000000,
         "number": 3,
         "status": "ok",
-        "priceIncrement": 150000,
+        "priceIncrement": 160000,
         "fitness": [
           6,
           6,
@@ -4835,11 +4795,11 @@
         "slug": "cristian-romero",
         "teamID": 2,
         "position": 2,
-        "price": 5580000,
+        "price": 5620000,
         "fantasyPrice": 66000000,
         "number": 21,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 40000,
         "fitness": [
           "doubt",
           "injured",
@@ -4860,11 +4820,11 @@
         "slug": "cucho",
         "teamID": 87,
         "position": 4,
-        "price": 5340000,
+        "price": 5420000,
         "fantasyPrice": 70000000,
         "number": 9,
         "status": "ok",
-        "priceIncrement": 40000,
+        "priceIncrement": 80000,
         "fitness": [
           9,
           2,
@@ -4960,11 +4920,12 @@
         "slug": "dani-ceballos",
         "teamID": 87,
         "position": 3,
-        "price": 2640000,
+        "price": 2680000,
         "fantasyPrice": 15000000,
         "number": 25,
-        "status": "ok",
+        "status": "injured",
         "priceIncrement": 40000,
+        "statusInfo": "Muscle soreness. Estimated return: Mid-December.",
         "fitness": [
           6,
           "doubt",
@@ -4977,7 +4938,8 @@
         "playedAway": 5,
         "pointsHome": 4,
         "pointsAway": 22,
-        "pointsLastSeason": 28
+        "pointsLastSeason": 28,
+        "statusChange": 1796853606
       },
       "8503": {
         "id": 8503,
@@ -4985,11 +4947,11 @@
         "slug": "dani-diaz",
         "teamID": 13,
         "position": 3,
-        "price": 510000,
+        "price": 500000,
         "fantasyPrice": 19000000,
         "number": 30,
         "status": "ok",
-        "priceIncrement": -20000,
+        "priceIncrement": -10000,
         "fitness": [
           0,
           null,
@@ -5008,11 +4970,11 @@
         "slug": "dani-lorenzo",
         "teamID": 65,
         "position": 3,
-        "price": 1420000,
+        "price": 1400000,
         "fantasyPrice": 19000000,
         "number": 22,
         "status": "ok",
-        "priceIncrement": -30000,
+        "priceIncrement": -20000,
         "fitness": [
           2,
           -2,
@@ -5061,11 +5023,11 @@
         "altPositions": [
           4
         ],
-        "price": 11310000,
+        "price": 11480000,
         "fantasyPrice": 89000000,
         "number": 20,
         "status": "ok",
-        "priceIncrement": 100000,
+        "priceIncrement": 170000,
         "iconHero": "i/p/hero/34527.png",
         "fitness": [
           6,
@@ -5087,11 +5049,11 @@
         "slug": "dani-requena",
         "teamID": 10,
         "position": 3,
-        "price": 2940000,
+        "price": 2910000,
         "fantasyPrice": 17000000,
         "number": 6,
         "status": "warned",
-        "priceIncrement": -60000,
+        "priceIncrement": -30000,
         "fitness": [
           2,
           2,
@@ -5112,19 +5074,19 @@
         "slug": "dani-vivian",
         "teamID": 1,
         "position": 2,
-        "price": 2940000,
+        "price": 2920000,
         "fantasyPrice": 36000000,
         "number": 3,
         "status": "doubt",
-        "priceIncrement": -40000,
+        "priceIncrement": -20000,
         "statusInfo": "Moderate injury to the soleus muscle in his left leg.",
         "iconHero": "i/p/hero/12400.png",
         "fitness": [
           "doubt",
           "doubt",
+          "doubt",
           "injured",
-          6,
-          10
+          6
         ],
         "points": 22,
         "playedHome": 2,
@@ -5143,11 +5105,11 @@
         "altPositions": [
           3
         ],
-        "price": 2150000,
+        "price": 2110000,
         "fantasyPrice": 30000000,
         "number": 10,
         "status": "warned",
-        "priceIncrement": -50000,
+        "priceIncrement": -40000,
         "fitness": [
           -2,
           2,
@@ -5172,7 +5134,7 @@
           2,
           3
         ],
-        "price": 580000,
+        "price": 610000,
         "fantasyPrice": 28000000,
         "number": 11,
         "status": "ok",
@@ -5200,7 +5162,7 @@
         "altPositions": [
           3
         ],
-        "price": 1720000,
+        "price": 1610000,
         "fantasyPrice": 15000000,
         "number": 27,
         "status": "ok",
@@ -5225,11 +5187,11 @@
         "slug": "david-soria",
         "teamID": 8,
         "position": 1,
-        "price": 4270000,
+        "price": 4260000,
         "fantasyPrice": 48000000,
         "number": 13,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": -10000,
         "fitness": [
           2,
           10,
@@ -5278,11 +5240,11 @@
         "slug": "dean-huijsen",
         "teamID": 15,
         "position": 2,
-        "price": 8440000,
+        "price": 8550000,
         "fantasyPrice": 72000000,
         "number": 4,
         "status": "ok",
-        "priceIncrement": 60000,
+        "priceIncrement": 110000,
         "fitness": [
           11,
           6,
@@ -5328,7 +5290,7 @@
         "slug": "denzel-dumfries",
         "teamID": 15,
         "position": 2,
-        "price": 1260000,
+        "price": 1250000,
         "fantasyPrice": 51000000,
         "number": 24,
         "status": "ok",
@@ -5410,7 +5372,7 @@
         "fantasyPrice": 30000000,
         "number": 3,
         "status": "ok",
-        "priceIncrement": -10000,
+        "priceIncrement": 0,
         "fitness": [
           null,
           null,
@@ -5462,11 +5424,11 @@
         "slug": "diego-murillo",
         "teamID": 65,
         "position": 2,
-        "price": 1030000,
+        "price": 960000,
         "fantasyPrice": 16000000,
         "number": 16,
         "status": "ok",
-        "priceIncrement": -30000,
+        "priceIncrement": -70000,
         "fitness": [
           -2,
           2,
@@ -5487,7 +5449,7 @@
         "slug": "diego-rico",
         "teamID": 93,
         "position": 2,
-        "price": 700000,
+        "price": 730000,
         "fantasyPrice": 16000000,
         "number": 15,
         "status": "ok",
@@ -5512,7 +5474,7 @@
         "slug": "diego-villares",
         "teamID": 6,
         "position": 3,
-        "price": 630000,
+        "price": 620000,
         "fantasyPrice": 17000000,
         "number": 8,
         "status": "ok",
@@ -5546,8 +5508,8 @@
           null,
           null,
           null,
-          "doubt",
-          null
+          null,
+          "doubt"
         ],
         "points": 2,
         "playedHome": 0,
@@ -5565,7 +5527,7 @@
         "altPositions": [
           3
         ],
-        "price": 750000,
+        "price": 740000,
         "fantasyPrice": 23000000,
         "number": 2,
         "status": "doubt",
@@ -5593,7 +5555,7 @@
         "slug": "dmitrovic",
         "teamID": 7,
         "position": 1,
-        "price": 1110000,
+        "price": 1100000,
         "fantasyPrice": 32000000,
         "number": 13,
         "status": "ok",
@@ -5622,11 +5584,11 @@
           2,
           3
         ],
-        "price": 1260000,
+        "price": 1250000,
         "fantasyPrice": 31000000,
         "number": 24,
         "status": "ok",
-        "priceIncrement": -20000,
+        "priceIncrement": -10000,
         "fitness": [
           2,
           6,
@@ -5675,11 +5637,11 @@
         "slug": "e-camavinga",
         "teamID": 15,
         "position": 3,
-        "price": 3030000,
+        "price": 3180000,
         "fantasyPrice": 54000000,
         "number": 6,
         "status": "ok",
-        "priceIncrement": 190000,
+        "priceIncrement": 150000,
         "iconHero": "i/p/hero/1733.png",
         "fitness": [
           6,
@@ -5701,7 +5663,7 @@
         "slug": "eder-militao",
         "teamID": 15,
         "position": 2,
-        "price": 1920000,
+        "price": 1890000,
         "fantasyPrice": 40000000,
         "number": 3,
         "status": "ok",
@@ -5752,11 +5714,11 @@
         "slug": "edu-exposito-2",
         "teamID": 7,
         "position": 3,
-        "price": 4930000,
+        "price": 4950000,
         "fantasyPrice": 41000000,
         "number": 8,
         "status": "warned",
-        "priceIncrement": 10000,
+        "priceIncrement": 20000,
         "iconHero": "i/p/hero/19862.png",
         "fitness": [
           6,
@@ -5778,7 +5740,7 @@
         "slug": "einar-galilea",
         "teamID": 65,
         "position": 2,
-        "price": 390000,
+        "price": 380000,
         "fantasyPrice": 15000000,
         "number": 4,
         "status": "ok",
@@ -5806,11 +5768,11 @@
         "altPositions": [
           3
         ],
-        "price": 2400000,
+        "price": 2470000,
         "fantasyPrice": 26000000,
         "number": 21,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 70000,
         "fitness": [
           6,
           2,
@@ -5859,7 +5821,7 @@
         "slug": "elliott",
         "teamID": 18,
         "position": 3,
-        "price": 550000,
+        "price": 540000,
         "fantasyPrice": 43000000,
         "number": 10,
         "status": "ok",
@@ -5884,11 +5846,11 @@
         "slug": "emil-audero",
         "teamID": 70,
         "position": 1,
-        "price": 1590000,
+        "price": 1570000,
         "fantasyPrice": 59000000,
         "number": 25,
         "status": "ok",
-        "priceIncrement": -10000,
+        "priceIncrement": -20000,
         "fitness": [
           2,
           2,
@@ -5896,10 +5858,10 @@
           2,
           2
         ],
-        "points": 32,
-        "playedHome": 5,
+        "points": 34,
+        "playedHome": 6,
         "playedAway": 5,
-        "pointsHome": 14,
+        "pointsHome": 16,
         "pointsAway": 18,
         "pointsLastSeason": null
       },
@@ -5909,7 +5871,7 @@
         "slug": "endrick",
         "teamID": 15,
         "position": 4,
-        "price": 840000,
+        "price": 830000,
         "fantasyPrice": 63000000,
         "number": 9,
         "status": "ok",
@@ -5959,11 +5921,11 @@
         "slug": "enes-unal",
         "teamID": 8,
         "position": 4,
-        "price": 2090000,
+        "price": 2070000,
         "fantasyPrice": 27000000,
         "number": 19,
         "status": "warned",
-        "priceIncrement": -30000,
+        "priceIncrement": -20000,
         "fitness": [
           2,
           2,
@@ -5984,7 +5946,7 @@
         "slug": "enzo-boyomo",
         "teamID": 93,
         "position": 2,
-        "price": 1500000,
+        "price": 1480000,
         "fantasyPrice": 35000000,
         "number": 22,
         "status": "ok",
@@ -6009,11 +5971,11 @@
         "slug": "eric-garcia",
         "teamID": 3,
         "position": 2,
-        "price": 6300000,
+        "price": 6360000,
         "fantasyPrice": 77000000,
         "number": 24,
         "status": "ok",
-        "priceIncrement": 30000,
+        "priceIncrement": 60000,
         "iconHero": "i/p/hero/20.png",
         "fitness": [
           6,
@@ -6035,11 +5997,11 @@
         "slug": "etta-eyong",
         "teamID": 10,
         "position": 4,
-        "price": 1110000,
+        "price": 1140000,
         "fantasyPrice": 36000000,
         "number": 21,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 30000,
         "fitness": [
           9,
           2,
@@ -6113,7 +6075,7 @@
         "altPositions": [
           2
         ],
-        "price": 1390000,
+        "price": 1380000,
         "fantasyPrice": 17000000,
         "number": 5,
         "status": "warned",
@@ -6163,7 +6125,7 @@
         "slug": "facundo-bernal",
         "teamID": 87,
         "position": 3,
-        "price": 800000,
+        "price": 790000,
         "fantasyPrice": 20000000,
         "number": 6,
         "status": "ok",
@@ -6218,11 +6180,11 @@
         "altPositions": [
           2
         ],
-        "price": 13270000,
+        "price": 13330000,
         "fantasyPrice": 125000000,
         "number": 8,
         "status": "ok",
-        "priceIncrement": 40000,
+        "priceIncrement": 60000,
         "iconHero": "i/p/hero/9402.png",
         "fitness": [
           6,
@@ -6247,11 +6209,11 @@
         "altPositions": [
           3
         ],
-        "price": 5220000,
+        "price": 5260000,
         "fantasyPrice": 40000000,
         "number": 20,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 40000,
         "fitness": [
           6,
           9,
@@ -6300,11 +6262,11 @@
         "altPositions": [
           4
         ],
-        "price": 16310000,
+        "price": 16400000,
         "fantasyPrice": 89000000,
         "number": 7,
         "status": "warned",
-        "priceIncrement": 50000,
+        "priceIncrement": 90000,
         "iconHero": "i/p/hero/31243.png",
         "fitness": [
           6,
@@ -6326,7 +6288,7 @@
         "slug": "fernando-calero",
         "teamID": 65,
         "position": 2,
-        "price": 380000,
+        "price": 370000,
         "fantasyPrice": 20000000,
         "number": 20,
         "status": "ok",
@@ -6351,11 +6313,11 @@
         "slug": "fernando-nino",
         "teamID": 75,
         "position": 4,
-        "price": 4120000,
+        "price": 4070000,
         "fantasyPrice": 18000000,
         "number": 14,
         "status": "ok",
-        "priceIncrement": -70000,
+        "priceIncrement": -50000,
         "fitness": [
           2,
           2,
@@ -6401,11 +6363,11 @@
         "slug": "fofana",
         "teamID": 17,
         "position": 3,
-        "price": 6010000,
+        "price": 6100000,
         "fantasyPrice": 54000000,
         "number": 24,
         "status": "ok",
-        "priceIncrement": 50000,
+        "priceIncrement": 90000,
         "iconHero": "i/p/hero/43272.png",
         "fitness": [
           10,
@@ -6430,11 +6392,12 @@
         "altPositions": [
           4
         ],
-        "price": 6270000,
+        "price": 6320000,
         "fantasyPrice": 87000000,
         "number": 8,
-        "status": "ok",
-        "priceIncrement": 30000,
+        "status": "doubt",
+        "priceIncrement": 50000,
+        "statusInfo": "Muscle discomfort.",
         "iconHero": "i/p/hero/2597.png",
         "fitness": [
           6,
@@ -6448,7 +6411,8 @@
         "playedAway": 8,
         "pointsHome": 20,
         "pointsAway": 20,
-        "pointsLastSeason": 210
+        "pointsLastSeason": 210,
+        "statusChange": 1796853606
       },
       "1780": {
         "id": 1780,
@@ -6485,7 +6449,7 @@
         "fantasyPrice": 29000000,
         "number": 11,
         "status": "ok",
-        "priceIncrement": -10000,
+        "priceIncrement": 0,
         "fitness": [
           10,
           2,
@@ -6531,7 +6495,7 @@
         "slug": "francho-serrano",
         "teamID": 8,
         "position": 3,
-        "price": 440000,
+        "price": 430000,
         "fantasyPrice": 20000000,
         "number": 16,
         "status": "ok",
@@ -6566,15 +6530,15 @@
         "priceIncrement": 0,
         "fitness": [
           2,
-          null,
+          2,
           null,
           null,
           null
         ],
-        "points": 12,
-        "playedHome": 4,
+        "points": 14,
+        "playedHome": 5,
         "playedAway": 3,
-        "pointsHome": 2,
+        "pointsHome": 4,
         "pointsAway": 10,
         "pointsLastSeason": 72
       },
@@ -6587,7 +6551,7 @@
         "altPositions": [
           2
         ],
-        "price": 5010000,
+        "price": 4920000,
         "fantasyPrice": 72000000,
         "number": 21,
         "status": "injured",
@@ -6615,7 +6579,7 @@
         "slug": "funes",
         "teamID": 65,
         "position": 5,
-        "price": 260000,
+        "price": 250000,
         "fantasyPrice": 18000000,
         "number": 0,
         "status": "ok",
@@ -6668,11 +6632,11 @@
         "slug": "g-kochorashvili",
         "teamID": 17,
         "position": 3,
-        "price": 760000,
+        "price": 840000,
         "fantasyPrice": 30000000,
         "number": 8,
         "status": "ok",
-        "priceIncrement": 60000,
+        "priceIncrement": 80000,
         "fitness": [
           6,
           2,
@@ -6693,7 +6657,7 @@
         "slug": "g-lo-celso",
         "teamID": 87,
         "position": 3,
-        "price": 1270000,
+        "price": 1250000,
         "fantasyPrice": 45000000,
         "number": 20,
         "status": "injured",
@@ -6721,11 +6685,11 @@
         "slug": "g-mikautadze",
         "teamID": 19,
         "position": 4,
-        "price": 6960000,
+        "price": 7080000,
         "fantasyPrice": 86000000,
         "number": 9,
         "status": "ok",
-        "priceIncrement": 80000,
+        "priceIncrement": 120000,
         "fitness": [
           13,
           16,
@@ -6746,11 +6710,11 @@
         "slug": "g-moscardo",
         "teamID": 7,
         "position": 3,
-        "price": 260000,
+        "price": 250000,
         "fantasyPrice": 19000000,
         "number": 20,
         "status": "injured",
-        "priceIncrement": 0,
+        "priceIncrement": -10000,
         "statusInfo": "Torn anterior cruciate ligament in the right knee. Estimated return: Undetermined.",
         "fitness": [
           2,
@@ -6773,7 +6737,7 @@
         "slug": "g-quagliata",
         "teamID": 6,
         "position": 2,
-        "price": 1850000,
+        "price": 1870000,
         "fantasyPrice": 17000000,
         "number": 12,
         "status": "warned",
@@ -6798,11 +6762,11 @@
         "slug": "g-rodriguez",
         "teamID": 18,
         "position": 3,
-        "price": 2570000,
+        "price": 2620000,
         "fantasyPrice": 30000000,
         "number": 2,
         "status": "ok",
-        "priceIncrement": 30000,
+        "priceIncrement": 50000,
         "fitness": [
           "sanctioned",
           2,
@@ -6826,7 +6790,7 @@
         "altPositions": [
           4
         ],
-        "price": 9620000,
+        "price": 9690000,
         "fantasyPrice": 68000000,
         "number": 20,
         "status": "ok",
@@ -6855,7 +6819,7 @@
           2,
           3
         ],
-        "price": 1250000,
+        "price": 1230000,
         "fantasyPrice": 20000000,
         "number": 14,
         "status": "ok",
@@ -6864,13 +6828,13 @@
           2,
           2,
           2,
-          6,
+          2,
           6
         ],
-        "points": 46,
-        "playedHome": 6,
+        "points": 48,
+        "playedHome": 7,
         "playedAway": 5,
-        "pointsHome": 24,
+        "pointsHome": 26,
         "pointsAway": 22,
         "pointsLastSeason": null
       },
@@ -6880,11 +6844,11 @@
         "slug": "gabriel-jesus",
         "teamID": 3,
         "position": 4,
-        "price": 3020000,
+        "price": 2990000,
         "fantasyPrice": 61000000,
         "number": 9,
         "status": "ok",
-        "priceIncrement": -50000,
+        "priceIncrement": -30000,
         "fitness": [
           -2,
           2,
@@ -6905,11 +6869,11 @@
         "slug": "gabriel-suazo",
         "teamID": 17,
         "position": 2,
-        "price": 3460000,
+        "price": 3520000,
         "fantasyPrice": 26000000,
         "number": 17,
         "status": "ok",
-        "priceIncrement": 40000,
+        "priceIncrement": 60000,
         "fitness": [
           11,
           2,
@@ -6955,11 +6919,11 @@
         "slug": "gavi",
         "teamID": 3,
         "position": 3,
-        "price": 1920000,
+        "price": 2130000,
         "fantasyPrice": 62000000,
         "number": 6,
         "status": "ok",
-        "priceIncrement": 190000,
+        "priceIncrement": 210000,
         "iconHero": "i/p/hero/24732.png",
         "fitness": [
           14,
@@ -6984,11 +6948,11 @@
         "altPositions": [
           3
         ],
-        "price": 1410000,
+        "price": 1420000,
         "fantasyPrice": 29000000,
         "number": 14,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": 10000,
         "iconHero": "i/p/hero/1844.png",
         "fitness": [
           2,
@@ -7010,11 +6974,11 @@
         "slug": "gerard-martin",
         "teamID": 3,
         "position": 2,
-        "price": 5900000,
+        "price": 5980000,
         "fantasyPrice": 47000000,
         "number": 18,
         "status": "ok",
-        "priceIncrement": 50000,
+        "priceIncrement": 80000,
         "fitness": [
           6,
           10,
@@ -7038,11 +7002,11 @@
         "altPositions": [
           3
         ],
-        "price": 2910000,
+        "price": 2960000,
         "fantasyPrice": 61000000,
         "number": 7,
         "status": "ok",
-        "priceIncrement": 30000,
+        "priceIncrement": 50000,
         "iconHero": "i/p/hero/1927.png",
         "fitness": [
           6,
@@ -7093,11 +7057,11 @@
           2,
           4
         ],
-        "price": 5570000,
+        "price": 5590000,
         "fantasyPrice": 52000000,
         "number": 11,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 20000,
         "fitness": [
           2,
           6,
@@ -7118,22 +7082,22 @@
         "slug": "gnangoro-bouare",
         "teamID": 70,
         "position": 3,
-        "price": 780000,
+        "price": 830000,
         "fantasyPrice": 16000000,
         "number": 36,
         "status": "ok",
-        "priceIncrement": 40000,
+        "priceIncrement": 50000,
         "fitness": [
-          6,
-          6,
           2,
+          6,
+          6,
           2,
           2
         ],
-        "points": 34,
-        "playedHome": 6,
+        "points": 36,
+        "playedHome": 7,
         "playedAway": 5,
-        "pointsHome": 24,
+        "pointsHome": 26,
         "pointsAway": 10,
         "pointsLastSeason": null
       },
@@ -7143,7 +7107,7 @@
         "slug": "gonzalo-villar",
         "teamID": 75,
         "position": 3,
-        "price": 1680000,
+        "price": 1670000,
         "fantasyPrice": 22000000,
         "number": 12,
         "status": "warned",
@@ -7168,11 +7132,11 @@
         "slug": "grimaldo",
         "teamID": 2,
         "position": 2,
-        "price": 12510000,
+        "price": 12640000,
         "fantasyPrice": 52000000,
         "number": 22,
         "status": "ok",
-        "priceIncrement": 50000,
+        "priceIncrement": 130000,
         "iconHero": "i/p/hero/41684.png",
         "fitness": [
           5,
@@ -7197,11 +7161,11 @@
         "altPositions": [
           3
         ],
-        "price": 3810000,
+        "price": 3820000,
         "fantasyPrice": 43000000,
         "number": 11,
         "status": "ok",
-        "priceIncrement": -10000,
+        "priceIncrement": 10000,
         "iconHero": "i/p/hero/10745.png",
         "fitness": [
           6,
@@ -7223,12 +7187,11 @@
         "slug": "guridi",
         "teamID": 17,
         "position": 3,
-        "price": 1020000,
+        "price": 970000,
         "fantasyPrice": 20000000,
         "number": 18,
-        "status": "doubt",
-        "priceIncrement": -70000,
-        "statusInfo": "Soleus strain.",
+        "status": "ok",
+        "priceIncrement": -50000,
         "fitness": [
           "doubt",
           6,
@@ -7241,8 +7204,7 @@
         "playedAway": 5,
         "pointsHome": 21,
         "pointsAway": 16,
-        "pointsLastSeason": 72,
-        "statusChange": 1796677208
+        "pointsLastSeason": 72
       },
       "17056": {
         "id": 17056,
@@ -7278,11 +7240,11 @@
         "slug": "h-bellerin",
         "teamID": 87,
         "position": 2,
-        "price": 2520000,
+        "price": 2470000,
         "fantasyPrice": 32000000,
         "number": 2,
         "status": "doubt",
-        "priceIncrement": -30000,
+        "priceIncrement": -50000,
         "statusInfo": "A blow to the adductor muscle.",
         "fitness": [
           2,
@@ -7358,11 +7320,11 @@
         "slug": "hansi-flick",
         "teamID": 3,
         "position": 5,
-        "price": 4500000,
+        "price": 4520000,
         "fantasyPrice": 56000000,
         "number": 0,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 20000,
         "fitness": [
           3,
           3,
@@ -7383,7 +7345,7 @@
         "slug": "hector-fort",
         "teamID": 13,
         "position": 2,
-        "price": 1070000,
+        "price": 1060000,
         "fantasyPrice": 25000000,
         "number": 22,
         "status": "ok",
@@ -7436,11 +7398,11 @@
         "altPositions": [
           3
         ],
-        "price": 840000,
+        "price": 830000,
         "fantasyPrice": 17000000,
         "number": 21,
         "status": "doubt",
-        "priceIncrement": -20000,
+        "priceIncrement": -10000,
         "statusInfo": "Undetermined discomfort.",
         "fitness": [
           "injured",
@@ -7467,7 +7429,7 @@
           2,
           4
         ],
-        "price": 1040000,
+        "price": 1030000,
         "fantasyPrice": 28000000,
         "number": 23,
         "status": "ok",
@@ -7517,11 +7479,11 @@
         "slug": "hugo-duro",
         "teamID": 18,
         "position": 4,
-        "price": 910000,
+        "price": 880000,
         "fantasyPrice": 38000000,
         "number": 9,
         "status": "ok",
-        "priceIncrement": -60000,
+        "priceIncrement": -30000,
         "fitness": [
           0,
           9,
@@ -7545,7 +7507,7 @@
         "altPositions": [
           3
         ],
-        "price": 770000,
+        "price": 760000,
         "fantasyPrice": 16000000,
         "number": 16,
         "status": "ok",
@@ -7573,7 +7535,7 @@
         "altPositions": [
           3
         ],
-        "price": 490000,
+        "price": 480000,
         "fantasyPrice": 17000000,
         "number": 12,
         "status": "doubt",
@@ -7622,15 +7584,15 @@
         "slug": "hugo-rincon",
         "teamID": 1,
         "position": 2,
-        "price": 1410000,
+        "price": 1430000,
         "fantasyPrice": 22000000,
         "number": 15,
         "status": "ok",
         "priceIncrement": 20000,
         "fitness": [
+          null,
           6,
           11,
-          2,
           2,
           2
         ],
@@ -7703,12 +7665,12 @@
         "altPositions": [
           3
         ],
-        "price": 1120000,
+        "price": 1060000,
         "fantasyPrice": 34000000,
         "number": 10,
         "status": "injured",
         "priceIncrement": -60000,
-        "statusInfo": "Hamstring injury. Estimated return: Indefinite return.",
+        "statusInfo": "Fibrillar tear in the biceps femoris muscle of the right leg. Estimated return: Early January.",
         "iconHero": "i/p/hero/1523.png",
         "fitness": [
           -2,
@@ -7731,7 +7693,7 @@
         "slug": "ifeanyi-ndukwe",
         "teamID": 10,
         "position": 2,
-        "price": 800000,
+        "price": 770000,
         "fantasyPrice": 17000000,
         "number": 3,
         "status": "ok",
@@ -7784,11 +7746,11 @@
         "altPositions": [
           3
         ],
-        "price": 2360000,
+        "price": 2380000,
         "fantasyPrice": 22000000,
         "number": 19,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 20000,
         "fitness": [
           2,
           2,
@@ -7834,7 +7796,7 @@
         "slug": "ilaix-moriba",
         "teamID": 5,
         "position": 3,
-        "price": 3040000,
+        "price": 3050000,
         "fantasyPrice": 35000000,
         "number": 6,
         "status": "ok",
@@ -7915,7 +7877,7 @@
         "altPositions": [
           3
         ],
-        "price": 700000,
+        "price": 690000,
         "fantasyPrice": 15000000,
         "number": 27,
         "status": "ok",
@@ -7940,7 +7902,7 @@
         "slug": "inigo-perez-2",
         "teamID": 19,
         "position": 5,
-        "price": 1150000,
+        "price": 1160000,
         "fantasyPrice": 19000000,
         "number": 0,
         "status": "ok",
@@ -7968,11 +7930,11 @@
         "altPositions": [
           3
         ],
-        "price": 6450000,
+        "price": 6520000,
         "fantasyPrice": 32000000,
         "number": 10,
         "status": "warned",
-        "priceIncrement": 40000,
+        "priceIncrement": 70000,
         "fitness": [
           6,
           6,
@@ -7993,7 +7955,7 @@
         "slug": "ionut-radu",
         "teamID": 5,
         "position": 1,
-        "price": 3030000,
+        "price": 2990000,
         "fantasyPrice": 37000000,
         "number": 13,
         "status": "ok",
@@ -8021,11 +7983,11 @@
         "altPositions": [
           3
         ],
-        "price": 2180000,
+        "price": 2270000,
         "fantasyPrice": 24000000,
         "number": 16,
         "status": "ok",
-        "priceIncrement": 70000,
+        "priceIncrement": 90000,
         "iconHero": "i/p/hero/32363.png",
         "fitness": [
           9,
@@ -8047,11 +8009,11 @@
         "slug": "isco",
         "teamID": 87,
         "position": 3,
-        "price": 13760000,
+        "price": 13900000,
         "fantasyPrice": 64000000,
         "number": 22,
         "status": "ok",
-        "priceIncrement": 90000,
+        "priceIncrement": 140000,
         "iconHero": "i/p/hero/1249.png",
         "fitness": [
           14,
@@ -8076,23 +8038,23 @@
         "altPositions": [
           3
         ],
-        "price": 2680000,
+        "price": 2730000,
         "fantasyPrice": 31000000,
         "number": 7,
         "status": "ok",
-        "priceIncrement": 60000,
+        "priceIncrement": 50000,
         "iconHero": "i/p/hero/5069.png",
         "fitness": [
-          2,
           6,
+          2,
           6,
           6,
           6
         ],
-        "points": 36,
-        "playedHome": 5,
+        "points": 42,
+        "playedHome": 6,
         "playedAway": 4,
-        "pointsHome": 16,
+        "pointsHome": 22,
         "pointsAway": 20,
         "pointsLastSeason": 129
       },
@@ -8136,14 +8098,14 @@
         "status": "ok",
         "priceIncrement": 0,
         "fitness": [
-          null,
+          0,
           null,
           null,
           null,
           null
         ],
         "points": 18,
-        "playedHome": 3,
+        "playedHome": 4,
         "playedAway": 5,
         "pointsHome": 4,
         "pointsAway": 14,
@@ -8159,7 +8121,7 @@
         "fantasyPrice": 36000000,
         "number": 23,
         "status": "ok",
-        "priceIncrement": -10000,
+        "priceIncrement": 0,
         "fitness": [
           2,
           6,
@@ -8234,11 +8196,11 @@
         "slug": "izan-merino",
         "teamID": 65,
         "position": 3,
-        "price": 590000,
+        "price": 580000,
         "fantasyPrice": 19000000,
         "number": 23,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": -10000,
         "fitness": [
           2,
           -2,
@@ -8287,11 +8249,11 @@
         "altPositions": [
           3
         ],
-        "price": 12580000,
+        "price": 12640000,
         "fantasyPrice": 105000000,
         "number": 19,
         "status": "ok",
-        "priceIncrement": 40000,
+        "priceIncrement": 60000,
         "iconHero": "i/p/hero/34557.png",
         "fitness": [
           2,
@@ -8341,11 +8303,11 @@
         "altPositions": [
           3
         ],
-        "price": 640000,
+        "price": 630000,
         "fantasyPrice": 33000000,
         "number": 21,
         "status": "ok",
-        "priceIncrement": -20000,
+        "priceIncrement": -10000,
         "fitness": [
           null,
           2,
@@ -8370,7 +8332,7 @@
         "fantasyPrice": 34000000,
         "number": 4,
         "status": "ok",
-        "priceIncrement": -10000,
+        "priceIncrement": 0,
         "fitness": [
           6,
           null,
@@ -8394,11 +8356,11 @@
         "altPositions": [
           3
         ],
-        "price": 1110000,
+        "price": 1100000,
         "fantasyPrice": 29000000,
         "number": 22,
         "status": "ok",
-        "priceIncrement": -20000,
+        "priceIncrement": -10000,
         "fitness": [
           -2,
           6,
@@ -8422,11 +8384,11 @@
         "altPositions": [
           4
         ],
-        "price": 2420000,
+        "price": 2460000,
         "fantasyPrice": 17000000,
         "number": 28,
         "status": "ok",
-        "priceIncrement": 30000,
+        "priceIncrement": 40000,
         "fitness": [
           6,
           2,
@@ -8450,11 +8412,11 @@
         "altPositions": [
           2
         ],
-        "price": 1880000,
+        "price": 1850000,
         "fantasyPrice": 15000000,
         "number": 47,
         "status": "ok",
-        "priceIncrement": -20000,
+        "priceIncrement": -30000,
         "fitness": [
           2,
           6,
@@ -8478,11 +8440,11 @@
         "altPositions": [
           3
         ],
-        "price": 1090000,
+        "price": 1080000,
         "fantasyPrice": 29000000,
         "number": 7,
         "status": "ok",
-        "priceIncrement": -20000,
+        "priceIncrement": -10000,
         "iconHero": "i/p/hero/16317.png",
         "fitness": [
           null,
@@ -8532,11 +8494,11 @@
         "altPositions": [
           4
         ],
-        "price": 3090000,
+        "price": 3130000,
         "fantasyPrice": 46000000,
         "number": 8,
         "status": "ok",
-        "priceIncrement": 30000,
+        "priceIncrement": 40000,
         "fitness": [
           10,
           2,
@@ -8557,11 +8519,11 @@
         "slug": "javier-rodriguez",
         "teamID": 5,
         "position": 2,
-        "price": 1840000,
+        "price": 1810000,
         "fantasyPrice": 28000000,
         "number": 20,
         "status": "ok",
-        "priceIncrement": -40000,
+        "priceIncrement": -30000,
         "fitness": [
           2,
           null,
@@ -8585,7 +8547,7 @@
         "altPositions": [
           3
         ],
-        "price": 1230000,
+        "price": 1240000,
         "fantasyPrice": 23000000,
         "number": 17,
         "status": "warned",
@@ -8635,7 +8597,7 @@
         "slug": "jeremy-toljan",
         "teamID": 10,
         "position": 2,
-        "price": 520000,
+        "price": 510000,
         "fantasyPrice": 20000000,
         "number": 22,
         "status": "injured",
@@ -8687,23 +8649,23 @@
         "slug": "jesus-areso",
         "teamID": 1,
         "position": 2,
-        "price": 850000,
+        "price": 840000,
         "fantasyPrice": 23000000,
         "number": 12,
         "status": "ok",
         "priceIncrement": -10000,
         "fitness": [
+          6,
           0,
-          null,
           null,
           null,
           null
         ],
-        "points": 20,
+        "points": 26,
         "playedHome": 5,
-        "playedAway": 2,
+        "playedAway": 3,
         "pointsHome": 12,
-        "pointsAway": 8,
+        "pointsAway": 14,
         "pointsLastSeason": 64
       },
       "24734": {
@@ -8767,11 +8729,11 @@
         "slug": "joan-garcia",
         "teamID": 3,
         "position": 1,
-        "price": 5650000,
+        "price": 5670000,
         "fantasyPrice": 83000000,
         "number": 1,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 20000,
         "iconHero": "i/p/hero/15430.png",
         "fitness": [
           2,
@@ -8796,7 +8758,7 @@
         "altPositions": [
           3
         ],
-        "price": 570000,
+        "price": 560000,
         "fantasyPrice": 18000000,
         "number": 11,
         "status": "ok",
@@ -8852,7 +8814,7 @@
         "altPositions": [
           3
         ],
-        "price": 1480000,
+        "price": 1470000,
         "fantasyPrice": 33000000,
         "number": 22,
         "status": "ok",
@@ -8880,23 +8842,23 @@
         "altPositions": [
           3
         ],
-        "price": 400000,
+        "price": 390000,
         "fantasyPrice": 16000000,
         "number": 31,
         "status": "ok",
         "priceIncrement": -10000,
         "fitness": [
+          2,
           null,
           0,
           null,
-          2,
           2
         ],
-        "points": 18,
+        "points": 20,
         "playedHome": 4,
-        "playedAway": 6,
+        "playedAway": 7,
         "pointsHome": 8,
-        "pointsAway": 10,
+        "pointsAway": 12,
         "pointsLastSeason": null
       },
       "32120": {
@@ -8905,11 +8867,11 @@
         "slug": "johnny-cardoso",
         "teamID": 2,
         "position": 3,
-        "price": 2700000,
+        "price": 2670000,
         "fantasyPrice": 36000000,
         "number": 5,
         "status": "ok",
-        "priceIncrement": -50000,
+        "priceIncrement": -30000,
         "iconHero": "i/p/hero/32120.png",
         "fitness": [
           2,
@@ -8931,11 +8893,11 @@
         "slug": "jon-ander-olasagasti",
         "teamID": 10,
         "position": 3,
-        "price": 3290000,
+        "price": 3310000,
         "fantasyPrice": 26000000,
         "number": 8,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 20000,
         "fitness": [
           2,
           6,
@@ -8981,7 +8943,7 @@
         "slug": "jon-martin",
         "teamID": 13,
         "position": 2,
-        "price": 3080000,
+        "price": 3040000,
         "fantasyPrice": 36000000,
         "number": 6,
         "status": "ok",
@@ -9031,11 +8993,11 @@
         "slug": "jonathan-david",
         "teamID": 2,
         "position": 4,
-        "price": 3920000,
+        "price": 4020000,
         "fantasyPrice": 93000000,
         "number": 15,
         "status": "ok",
-        "priceIncrement": 70000,
+        "priceIncrement": 100000,
         "fitness": [
           9,
           9,
@@ -9056,11 +9018,11 @@
         "slug": "jonny",
         "teamID": 91,
         "position": 2,
-        "price": 1140000,
+        "price": 1150000,
         "fantasyPrice": 23000000,
         "number": 17,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": 10000,
         "fitness": [
           6,
           6,
@@ -9109,22 +9071,22 @@
         "altPositions": [
           3
         ],
-        "price": 5240000,
+        "price": 5370000,
         "fantasyPrice": 68000000,
         "number": 19,
         "status": "ok",
-        "priceIncrement": 80000,
+        "priceIncrement": 130000,
         "fitness": [
+          6,
           13,
           9,
           6,
-          6,
-          16
+          6
         ],
-        "points": 62,
-        "playedHome": 6,
+        "points": 68,
+        "playedHome": 7,
         "playedAway": 6,
-        "pointsHome": 31,
+        "pointsHome": 37,
         "pointsAway": 31,
         "pointsLastSeason": 182
       },
@@ -9159,7 +9121,7 @@
         "slug": "jorge-herrando",
         "teamID": 93,
         "position": 2,
-        "price": 280000,
+        "price": 270000,
         "fantasyPrice": 19000000,
         "number": 5,
         "status": "ok",
@@ -9184,7 +9146,7 @@
         "slug": "jorge-salinas",
         "teamID": 812,
         "position": 2,
-        "price": 1370000,
+        "price": 1360000,
         "fantasyPrice": 18000000,
         "number": 17,
         "status": "ok",
@@ -9345,7 +9307,7 @@
         "altPositions": [
           3
         ],
-        "price": 370000,
+        "price": 360000,
         "fantasyPrice": 16000000,
         "number": 12,
         "status": "ok",
@@ -9398,7 +9360,7 @@
         "altPositions": [
           3
         ],
-        "price": 500000,
+        "price": 490000,
         "fantasyPrice": 17000000,
         "number": 19,
         "status": "ok",
@@ -9452,11 +9414,11 @@
         "slug": "juan-iglesias",
         "teamID": 17,
         "position": 2,
-        "price": 4550000,
+        "price": 4590000,
         "fantasyPrice": 34000000,
         "number": 2,
         "status": "warned",
-        "priceIncrement": 30000,
+        "priceIncrement": 40000,
         "fitness": [
           6,
           6,
@@ -9530,11 +9492,11 @@
         "slug": "jude-bellingham",
         "teamID": 15,
         "position": 3,
-        "price": 21400000,
+        "price": 21480000,
         "fantasyPrice": 150000000,
         "number": 5,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 80000,
         "iconHero": "i/p/hero/30477.png",
         "fitness": [
           6,
@@ -9556,11 +9518,11 @@
         "slug": "julen-agirrezabala",
         "teamID": 812,
         "position": 1,
-        "price": 2270000,
+        "price": 2290000,
         "fantasyPrice": 29000000,
         "number": 13,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 20000,
         "fitness": [
           6,
           6,
@@ -9581,11 +9543,11 @@
         "slug": "jules-kounde",
         "teamID": 3,
         "position": 2,
-        "price": 3300000,
+        "price": 3350000,
         "fantasyPrice": 70000000,
         "number": 23,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 50000,
         "iconHero": "i/p/hero/18945.png",
         "fitness": [
           6,
@@ -9660,7 +9622,7 @@
         "slug": "justin-de-haas",
         "teamID": 18,
         "position": 2,
-        "price": 770000,
+        "price": 760000,
         "fantasyPrice": 29000000,
         "number": 12,
         "status": "ok",
@@ -9685,11 +9647,11 @@
         "slug": "jutgla",
         "teamID": 5,
         "position": 4,
-        "price": 1860000,
+        "price": 1840000,
         "fantasyPrice": 47000000,
         "number": 9,
         "status": "ok",
-        "priceIncrement": -30000,
+        "priceIncrement": -20000,
         "iconHero": "i/p/hero/3159.png",
         "fitness": [
           null,
@@ -9739,11 +9701,11 @@
         "altPositions": [
           4
         ],
-        "price": 7040000,
+        "price": 7100000,
         "fantasyPrice": 45000000,
         "number": 7,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 60000,
         "fitness": [
           6,
           2,
@@ -9848,11 +9810,11 @@
         "slug": "kike-salas",
         "teamID": 17,
         "position": 2,
-        "price": 6370000,
+        "price": 6430000,
         "fantasyPrice": 37000000,
         "number": 4,
         "status": "ok",
-        "priceIncrement": 30000,
+        "priceIncrement": 60000,
         "iconHero": "i/p/hero/28115.png",
         "fitness": [
           6,
@@ -9881,7 +9843,7 @@
         "fantasyPrice": 18000000,
         "number": 17,
         "status": "doubt",
-        "priceIncrement": -10000,
+        "priceIncrement": 0,
         "statusInfo": "Adductor injury.",
         "fitness": [
           "doubt",
@@ -9904,11 +9866,11 @@
         "slug": "koke",
         "teamID": 2,
         "position": 3,
-        "price": 4330000,
+        "price": 4360000,
         "fantasyPrice": 40000000,
         "number": 6,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 30000,
         "fitness": [
           6,
           6,
@@ -9933,7 +9895,7 @@
         "fantasyPrice": 67000000,
         "number": 16,
         "status": "warned",
-        "priceIncrement": -30000,
+        "priceIncrement": 0,
         "fitness": [
           "doubt",
           "injured",
@@ -9954,7 +9916,7 @@
         "slug": "l-amatucci",
         "teamID": 6,
         "position": 3,
-        "price": 3020000,
+        "price": 3040000,
         "fantasyPrice": 20000000,
         "number": 16,
         "status": "warned",
@@ -9979,11 +9941,11 @@
         "slug": "lamine-yamal",
         "teamID": 3,
         "position": 4,
-        "price": 24670000,
+        "price": 24410000,
         "fantasyPrice": 178000000,
         "number": 10,
         "status": "injured",
-        "priceIncrement": -280000,
+        "priceIncrement": -260000,
         "statusInfo": "Minor injury to the biceps femoris muscle in the right thigh. Estimated return: Early January.",
         "iconHero": "i/p/hero/26271.png",
         "fitness": [
@@ -10008,23 +9970,23 @@
         "slug": "laporte",
         "teamID": 1,
         "position": 2,
-        "price": 3800000,
+        "price": 3860000,
         "fantasyPrice": 43000000,
         "number": 14,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 60000,
         "fitness": [
+          11,
           11,
           2,
           2,
-          6,
           6
         ],
-        "points": 45,
+        "points": 56,
         "playedHome": 7,
-        "playedAway": 6,
+        "playedAway": 7,
         "pointsHome": 31,
-        "pointsAway": 14,
+        "pointsAway": 25,
         "pointsLastSeason": 94
       },
       "15719": {
@@ -10033,11 +9995,11 @@
         "slug": "le-normand",
         "teamID": 2,
         "position": 2,
-        "price": 900000,
+        "price": 880000,
         "fantasyPrice": 36000000,
         "number": 24,
         "status": "ok",
-        "priceIncrement": -40000,
+        "priceIncrement": -20000,
         "iconHero": "i/p/hero/15719.png",
         "fitness": [
           null,
@@ -10059,11 +10021,11 @@
         "slug": "leandro-cabrera",
         "teamID": 7,
         "position": 2,
-        "price": 4970000,
+        "price": 4990000,
         "fantasyPrice": 34000000,
         "number": 6,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 20000,
         "iconHero": "i/p/hero/11800.png",
         "fitness": [
           null,
@@ -10085,22 +10047,22 @@
         "slug": "lejeune",
         "teamID": 70,
         "position": 2,
-        "price": 4030000,
+        "price": 4090000,
         "fantasyPrice": 51000000,
         "number": 24,
         "status": "ok",
-        "priceIncrement": 40000,
+        "priceIncrement": 60000,
         "fitness": [
-          6,
+          2,
           6,
           6,
           6,
           6
         ],
-        "points": 44,
-        "playedHome": 7,
+        "points": 46,
+        "playedHome": 8,
         "playedAway": 7,
-        "pointsHome": 26,
+        "pointsHome": 28,
         "pointsAway": 18,
         "pointsLastSeason": 190
       },
@@ -10110,11 +10072,11 @@
         "slug": "leo-roman",
         "teamID": 6,
         "position": 1,
-        "price": 2790000,
+        "price": 2820000,
         "fantasyPrice": 40000000,
         "number": 13,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 30000,
         "fitness": [
           2,
           2,
@@ -10162,11 +10124,11 @@
         "slug": "logan-costa",
         "teamID": 19,
         "position": 2,
-        "price": 1190000,
+        "price": 1310000,
         "fantasyPrice": 26000000,
         "number": 2,
         "status": "ok",
-        "priceIncrement": 110000,
+        "priceIncrement": 120000,
         "fitness": [
           6,
           2,
@@ -10187,7 +10149,7 @@
         "slug": "lomonaco",
         "teamID": 75,
         "position": 2,
-        "price": 250000,
+        "price": 240000,
         "fantasyPrice": 32000000,
         "number": 15,
         "status": "ok",
@@ -10215,7 +10177,7 @@
         "altPositions": [
           3
         ],
-        "price": 1570000,
+        "price": 1550000,
         "fantasyPrice": 87000000,
         "number": 11,
         "status": "injured",
@@ -10270,11 +10232,11 @@
         "slug": "lucas-boye",
         "teamID": 91,
         "position": 4,
-        "price": 4790000,
+        "price": 4710000,
         "fantasyPrice": 32000000,
         "number": 15,
         "status": "doubt",
-        "priceIncrement": -60000,
+        "priceIncrement": -80000,
         "statusInfo": "Myofascial injury of the gracilis muscle.",
         "fitness": [
           9,
@@ -10300,7 +10262,7 @@
         "altPositions": [
           3
         ],
-        "price": 1490000,
+        "price": 1470000,
         "fantasyPrice": 16000000,
         "number": 21,
         "status": "ok",
@@ -10325,7 +10287,7 @@
         "slug": "lucas-noubi",
         "teamID": 6,
         "position": 2,
-        "price": 700000,
+        "price": 690000,
         "fantasyPrice": 17000000,
         "number": 4,
         "status": "ok",
@@ -10375,11 +10337,11 @@
         "slug": "lucien-agoume",
         "teamID": 17,
         "position": 3,
-        "price": 4120000,
+        "price": 4170000,
         "fantasyPrice": 31000000,
         "number": 6,
         "status": "warned",
-        "priceIncrement": 30000,
+        "priceIncrement": 50000,
         "fitness": [
           6,
           6,
@@ -10425,11 +10387,11 @@
         "slug": "luis-garcia",
         "teamID": 17,
         "position": 5,
-        "price": 880000,
+        "price": 890000,
         "fantasyPrice": 17000000,
         "number": 0,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": 10000,
         "fitness": [
           3,
           3,
@@ -10454,11 +10416,11 @@
           2,
           3
         ],
-        "price": 1260000,
+        "price": 1250000,
         "fantasyPrice": 35000000,
         "number": 11,
         "status": "ok",
-        "priceIncrement": -20000,
+        "priceIncrement": -10000,
         "fitness": [
           0,
           2,
@@ -10482,7 +10444,7 @@
         "altPositions": [
           3
         ],
-        "price": 1810000,
+        "price": 1790000,
         "fantasyPrice": 18000000,
         "number": 19,
         "status": "ok",
@@ -10534,11 +10496,11 @@
         "slug": "luiz-junior",
         "teamID": 19,
         "position": 1,
-        "price": 710000,
+        "price": 700000,
         "fantasyPrice": 33000000,
         "number": 1,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": -10000,
         "fitness": [
           null,
           null,
@@ -10562,11 +10524,11 @@
         "altPositions": [
           4
         ],
-        "price": 7760000,
+        "price": 7900000,
         "fantasyPrice": 29000000,
         "number": 24,
         "status": "ok",
-        "priceIncrement": 80000,
+        "priceIncrement": 140000,
         "fitness": [
           10,
           -2,
@@ -10612,7 +10574,7 @@
         "slug": "m-diakhaby",
         "teamID": 18,
         "position": 2,
-        "price": 290000,
+        "price": 280000,
         "fantasyPrice": 23000000,
         "number": 4,
         "status": "ok",
@@ -10644,7 +10606,7 @@
         "fantasyPrice": 38000000,
         "number": 24,
         "status": "warned",
-        "priceIncrement": -10000,
+        "priceIncrement": 0,
         "fitness": [
           2,
           null,
@@ -10665,7 +10627,7 @@
         "slug": "maguette-gueye",
         "teamID": 812,
         "position": 3,
-        "price": 570000,
+        "price": 560000,
         "fantasyPrice": 18000000,
         "number": 14,
         "status": "injured",
@@ -10692,11 +10654,11 @@
         "slug": "mamadou-sarr",
         "teamID": 13,
         "position": 2,
-        "price": 2380000,
+        "price": 2340000,
         "fantasyPrice": 41000000,
         "number": 19,
         "status": "ok",
-        "priceIncrement": -50000,
+        "priceIncrement": -40000,
         "fitness": [
           2,
           2,
@@ -10717,7 +10679,7 @@
         "slug": "mangala-2",
         "teamID": 8,
         "position": 3,
-        "price": 960000,
+        "price": 950000,
         "fantasyPrice": 36000000,
         "number": 23,
         "status": "ok",
@@ -10742,7 +10704,7 @@
         "slug": "manu-bueno",
         "teamID": 17,
         "position": 3,
-        "price": 310000,
+        "price": 300000,
         "fantasyPrice": 16000000,
         "number": 14,
         "status": "ok",
@@ -10792,7 +10754,7 @@
         "slug": "manu-sanchez",
         "teamID": 10,
         "position": 2,
-        "price": 690000,
+        "price": 680000,
         "fantasyPrice": 24000000,
         "number": 23,
         "status": "injured",
@@ -10827,7 +10789,7 @@
         "fitness": [
           null,
           null,
-          "doubt",
+          null,
           "doubt",
           "doubt"
         ],
@@ -10869,11 +10831,11 @@
         "slug": "marc-bartra",
         "teamID": 87,
         "position": 2,
-        "price": 5540000,
+        "price": 5560000,
         "fantasyPrice": 27000000,
         "number": 5,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 20000,
         "iconHero": "i/p/hero/1125.png",
         "fitness": [
           2,
@@ -10895,11 +10857,11 @@
         "slug": "marc-bernal",
         "teamID": 3,
         "position": 3,
-        "price": 2260000,
+        "price": 2300000,
         "fantasyPrice": 35000000,
         "number": 22,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 40000,
         "iconHero": "i/p/hero/34077.png",
         "fitness": [
           "doubt",
@@ -10921,11 +10883,11 @@
         "slug": "marc-casado",
         "teamID": 6,
         "position": 3,
-        "price": 2690000,
+        "price": 2750000,
         "fantasyPrice": 24000000,
         "number": 6,
         "status": "ok",
-        "priceIncrement": 40000,
+        "priceIncrement": 60000,
         "fitness": [
           6,
           6,
@@ -10946,11 +10908,11 @@
         "slug": "marc-cucurella",
         "teamID": 15,
         "position": 2,
-        "price": 7790000,
+        "price": 7850000,
         "fantasyPrice": 86000000,
         "number": 17,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 60000,
         "fitness": [
           6,
           6,
@@ -10971,11 +10933,11 @@
         "slug": "marc-pubill",
         "teamID": 2,
         "position": 2,
-        "price": 4370000,
+        "price": 4420000,
         "fantasyPrice": 53000000,
         "number": 18,
         "status": "ok",
-        "priceIncrement": 30000,
+        "priceIncrement": 50000,
         "fitness": [
           11,
           "sanctioned",
@@ -10996,11 +10958,11 @@
         "slug": "marc-roca",
         "teamID": 87,
         "position": 3,
-        "price": 3510000,
+        "price": 3540000,
         "fantasyPrice": 28000000,
         "number": 21,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 30000,
         "iconHero": "i/p/hero/5807.png",
         "fitness": [
           2,
@@ -11022,7 +10984,7 @@
         "slug": "marc-santos",
         "teamID": 10,
         "position": 2,
-        "price": 690000,
+        "price": 720000,
         "fantasyPrice": 15000000,
         "number": 33,
         "status": "ok",
@@ -11050,9 +11012,8 @@
         "price": 150000,
         "fantasyPrice": 17000000,
         "number": 23,
-        "status": "doubt",
+        "status": "ok",
         "priceIncrement": 0,
-        "statusInfo": "Injury to the rectus femoris muscle of the right quadriceps.",
         "fitness": [
           "doubt",
           "injured",
@@ -11065,8 +11026,7 @@
         "playedAway": 0,
         "pointsHome": 0,
         "pointsAway": 0,
-        "pointsLastSeason": 23,
-        "statusChange": 1796677208
+        "pointsLastSeason": 23
       },
       "42627": {
         "id": 42627,
@@ -11102,11 +11062,11 @@
         "slug": "marcos-alonso",
         "teamID": 5,
         "position": 2,
-        "price": 2380000,
+        "price": 2350000,
         "fantasyPrice": 31000000,
         "number": 3,
         "status": "warned",
-        "priceIncrement": -50000,
+        "priceIncrement": -30000,
         "fitness": [
           2,
           2,
@@ -11127,7 +11087,7 @@
         "slug": "marcos-fernandez",
         "teamID": 7,
         "position": 4,
-        "price": 790000,
+        "price": 780000,
         "fantasyPrice": 17000000,
         "number": 18,
         "status": "ok",
@@ -11155,11 +11115,11 @@
         "altPositions": [
           3
         ],
-        "price": 6480000,
+        "price": 6440000,
         "fantasyPrice": 56000000,
         "number": 14,
         "status": "ok",
-        "priceIncrement": -30000,
+        "priceIncrement": -40000,
         "iconHero": "i/p/hero/2600.png",
         "fitness": [
           2,
@@ -11181,11 +11141,11 @@
         "slug": "mariano-diaz",
         "teamID": 91,
         "position": 4,
-        "price": 3020000,
+        "price": 3040000,
         "fantasyPrice": 16000000,
         "number": 9,
         "status": "ok",
-        "priceIncrement": 30000,
+        "priceIncrement": 20000,
         "fitness": [
           2,
           6,
@@ -11234,11 +11194,11 @@
         "altPositions": [
           4
         ],
-        "price": 6020000,
+        "price": 6010000,
         "fantasyPrice": 26000000,
         "number": 21,
         "status": "ok",
-        "priceIncrement": -60000,
+        "priceIncrement": -10000,
         "fitness": [
           2,
           2,
@@ -11267,10 +11227,10 @@
         "statusInfo": "Moderate-to-severe injury to the left hamstring. Estimated return: Mid-December.",
         "fitness": [
           "injured",
+          "injured",
           "doubt",
           "injured",
-          "injured",
-          0
+          "injured"
         ],
         "points": 12,
         "playedHome": 5,
@@ -11311,7 +11271,7 @@
         "slug": "matarazzo",
         "teamID": 13,
         "position": 5,
-        "price": 1170000,
+        "price": 1160000,
         "fantasyPrice": 25000000,
         "number": 0,
         "status": "ok",
@@ -11361,11 +11321,11 @@
         "slug": "matias-dituro",
         "teamID": 75,
         "position": 1,
-        "price": 3160000,
+        "price": 3110000,
         "fantasyPrice": 25000000,
         "number": 1,
         "status": "ok",
-        "priceIncrement": -60000,
+        "priceIncrement": -50000,
         "iconHero": "i/p/hero/17482.png",
         "fitness": [
           2,
@@ -11387,7 +11347,7 @@
         "slug": "matteo-prati",
         "teamID": 812,
         "position": 3,
-        "price": 780000,
+        "price": 770000,
         "fantasyPrice": 24000000,
         "number": 18,
         "status": "ok",
@@ -11437,11 +11397,11 @@
         "slug": "mbappe",
         "teamID": 15,
         "position": 4,
-        "price": 26720000,
+        "price": 26790000,
         "fantasyPrice": 178000000,
         "number": 10,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 70000,
         "iconHero": "i/p/hero/19577.png",
         "fitness": [
           2,
@@ -11463,11 +11423,11 @@
         "slug": "miguel-loureiro",
         "teamID": 6,
         "position": 2,
-        "price": 1600000,
+        "price": 1640000,
         "fantasyPrice": 18000000,
         "number": 15,
         "status": "ok",
-        "priceIncrement": 30000,
+        "priceIncrement": 40000,
         "fitness": [
           6,
           2,
@@ -11513,11 +11473,11 @@
         "slug": "miguel-roman",
         "teamID": 5,
         "position": 3,
-        "price": 1450000,
+        "price": 1470000,
         "fantasyPrice": 20000000,
         "number": 8,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": 20000,
         "fitness": [
           "doubt",
           "doubt",
@@ -11541,7 +11501,7 @@
         "altPositions": [
           3
         ],
-        "price": 1650000,
+        "price": 1640000,
         "fantasyPrice": 16000000,
         "number": 30,
         "status": "injured",
@@ -11568,23 +11528,23 @@
         "slug": "mikel-jauregizar",
         "teamID": 1,
         "position": 3,
-        "price": 780000,
+        "price": 770000,
         "fantasyPrice": 40000000,
         "number": 18,
         "status": "ok",
         "priceIncrement": -10000,
         "fitness": [
-          null,
+          2,
           null,
           null,
           null,
           null
         ],
-        "points": 10,
+        "points": 12,
         "playedHome": 3,
-        "playedAway": 4,
+        "playedAway": 5,
         "pointsHome": 6,
-        "pointsAway": 4,
+        "pointsAway": 6,
         "pointsLastSeason": 113
       },
       "31069": {
@@ -11593,11 +11553,11 @@
         "slug": "mikel-rodriguez",
         "teamID": 91,
         "position": 3,
-        "price": 520000,
+        "price": 510000,
         "fantasyPrice": 16000000,
         "number": 18,
         "status": "injured",
-        "priceIncrement": 0,
+        "priceIncrement": -10000,
         "statusInfo": "Torn anterior cruciate ligament in the right knee. Estimated return: Undetermined.",
         "fitness": [
           "injured",
@@ -11623,11 +11583,11 @@
         "altPositions": [
           4
         ],
-        "price": 3000000,
+        "price": 2940000,
         "fantasyPrice": 20000000,
         "number": 16,
         "status": "doubt",
-        "priceIncrement": -90000,
+        "priceIncrement": -60000,
         "statusInfo": "Muscle discomfort.",
         "fitness": [
           "doubt",
@@ -11657,7 +11617,7 @@
         "fantasyPrice": 37000000,
         "number": 7,
         "status": "warned",
-        "priceIncrement": -10000,
+        "priceIncrement": 0,
         "fitness": [
           2,
           2,
@@ -11682,7 +11642,7 @@
         "fantasyPrice": 19000000,
         "number": 27,
         "status": "ok",
-        "priceIncrement": -10000,
+        "priceIncrement": 0,
         "fitness": [
           null,
           2,
@@ -11703,11 +11663,11 @@
         "slug": "morten-hjulmand",
         "teamID": 2,
         "position": 3,
-        "price": 1830000,
+        "price": 1790000,
         "fantasyPrice": 85000000,
         "number": 23,
         "status": "ok",
-        "priceIncrement": -60000,
+        "priceIncrement": -40000,
         "fitness": [
           null,
           null,
@@ -11732,7 +11692,7 @@
         "fantasyPrice": 61000000,
         "number": 0,
         "status": "ok",
-        "priceIncrement": -30000,
+        "priceIncrement": 0,
         "fitness": [
           1,
           3,
@@ -11782,7 +11742,7 @@
         "fantasyPrice": 15000000,
         "number": 29,
         "status": "ok",
-        "priceIncrement": -10000,
+        "priceIncrement": 0,
         "fitness": [
           2,
           6,
@@ -11806,11 +11766,11 @@
         "altPositions": [
           3
         ],
-        "price": 3720000,
+        "price": 3740000,
         "fantasyPrice": 36000000,
         "number": 14,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 20000,
         "fitness": [
           2,
           10,
@@ -11831,11 +11791,12 @@
         "slug": "natan",
         "teamID": 87,
         "position": 2,
-        "price": 5860000,
+        "price": 5760000,
         "fantasyPrice": 38000000,
         "number": 4,
-        "status": "ok",
-        "priceIncrement": -90000,
+        "status": "injured",
+        "priceIncrement": -100000,
+        "statusInfo": "Muscle discomfort. Estimated return: Indefinite return.",
         "fitness": [
           2,
           2,
@@ -11848,7 +11809,8 @@
         "playedAway": 7,
         "pointsHome": 28,
         "pointsAway": 39,
-        "pointsLastSeason": 94
+        "pointsLastSeason": 94,
+        "statusChange": 1796853606
       },
       "42802": {
         "id": 42802,
@@ -11856,7 +11818,7 @@
         "slug": "nathan-saliba",
         "teamID": 19,
         "position": 3,
-        "price": 760000,
+        "price": 750000,
         "fantasyPrice": 50000000,
         "number": 24,
         "status": "injured",
@@ -11886,11 +11848,11 @@
         "altPositions": [
           4
         ],
-        "price": 1870000,
+        "price": 1940000,
         "fantasyPrice": 24000000,
         "number": 18,
         "status": "ok",
-        "priceIncrement": 40000,
+        "priceIncrement": 70000,
         "fitness": [
           10,
           2,
@@ -11914,7 +11876,7 @@
         "altPositions": [
           2
         ],
-        "price": 770000,
+        "price": 760000,
         "fantasyPrice": 11000000,
         "number": 8,
         "status": "ok",
@@ -11970,15 +11932,15 @@
         "status": "ok",
         "priceIncrement": 0,
         "fitness": [
+          0,
           null,
           null,
           null,
-          "injured",
-          null
+          "injured"
         ],
         "points": 6,
         "playedHome": 1,
-        "playedAway": 0,
+        "playedAway": 1,
         "pointsHome": 6,
         "pointsAway": 0,
         "pointsLastSeason": 45
@@ -11989,24 +11951,24 @@
         "slug": "nico-williams",
         "teamID": 1,
         "position": 4,
-        "price": 12180000,
+        "price": 12280000,
         "fantasyPrice": 82000000,
         "number": 10,
         "status": "ok",
-        "priceIncrement": 60000,
+        "priceIncrement": 100000,
         "iconHero": "i/p/hero/21008.png",
         "fitness": [
+          6,
           2,
           13,
           6,
-          9,
-          6
+          9
         ],
-        "points": 83,
+        "points": 89,
         "playedHome": 8,
-        "playedAway": 5,
+        "playedAway": 6,
         "pointsHome": 55,
-        "pointsAway": 28,
+        "pointsAway": 34,
         "pointsLastSeason": 132
       },
       "34479": {
@@ -12022,7 +11984,7 @@
         "fantasyPrice": 76000000,
         "number": 19,
         "status": "ok",
-        "priceIncrement": -60000,
+        "priceIncrement": 0,
         "iconHero": "i/p/hero/34479.png",
         "fitness": [
           null,
@@ -12077,11 +12039,11 @@
         "status": "ok",
         "priceIncrement": 0,
         "fitness": [
+          null,
           0,
           0,
           "doubt",
-          "doubt",
-          6
+          "doubt"
         ],
         "points": 26,
         "playedHome": 5,
@@ -12096,7 +12058,7 @@
         "slug": "o-vlachodimos",
         "teamID": 17,
         "position": 1,
-        "price": 1860000,
+        "price": 1840000,
         "fantasyPrice": 28000000,
         "number": 1,
         "status": "ok",
@@ -12146,11 +12108,11 @@
         "slug": "oblak",
         "teamID": 2,
         "position": 1,
-        "price": 4170000,
+        "price": 4140000,
         "fantasyPrice": 43000000,
         "number": 13,
         "status": "ok",
-        "priceIncrement": -70000,
+        "priceIncrement": -30000,
         "fitness": [
           -2,
           10,
@@ -12174,7 +12136,7 @@
         "altPositions": [
           3
         ],
-        "price": 450000,
+        "price": 440000,
         "fantasyPrice": 16000000,
         "number": 12,
         "status": "ok",
@@ -12229,7 +12191,7 @@
         "altPositions": [
           3
         ],
-        "price": 3840000,
+        "price": 3780000,
         "fantasyPrice": 29000000,
         "number": 23,
         "status": "sanctioned",
@@ -12256,7 +12218,7 @@
         "slug": "oriol-rey",
         "teamID": 10,
         "position": 3,
-        "price": 490000,
+        "price": 480000,
         "fantasyPrice": 17000000,
         "number": 20,
         "status": "injured",
@@ -12308,11 +12270,11 @@
         "slug": "oskarsson",
         "teamID": 13,
         "position": 4,
-        "price": 3370000,
+        "price": 3330000,
         "fantasyPrice": 41000000,
         "number": 9,
         "status": "ok",
-        "priceIncrement": -50000,
+        "priceIncrement": -40000,
         "fitness": [
           2,
           "doubt",
@@ -12333,11 +12295,11 @@
         "slug": "oyarzabal",
         "teamID": 13,
         "position": 4,
-        "price": 10870000,
+        "price": 10910000,
         "fantasyPrice": 118000000,
         "number": 10,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 40000,
         "iconHero": "i/p/hero/2603.png",
         "fitness": [
           6,
@@ -12362,11 +12324,11 @@
         "altPositions": [
           3
         ],
-        "price": 570000,
+        "price": 590000,
         "fantasyPrice": 24000000,
         "number": 10,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 20000,
         "fitness": [
           9,
           2,
@@ -12387,11 +12349,11 @@
         "slug": "pablo-barrios",
         "teamID": 2,
         "position": 3,
-        "price": 8730000,
+        "price": 8690000,
         "fantasyPrice": 56000000,
         "number": 8,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": -40000,
         "fitness": [
           2,
           6,
@@ -12437,11 +12399,11 @@
         "slug": "pablo-duran",
         "teamID": 5,
         "position": 4,
-        "price": 1110000,
+        "price": 1130000,
         "fantasyPrice": 23000000,
         "number": 11,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 20000,
         "fitness": [
           6,
           2,
@@ -12465,7 +12427,7 @@
         "altPositions": [
           3
         ],
-        "price": 2560000,
+        "price": 2500000,
         "fantasyPrice": 17000000,
         "number": 15,
         "status": "injured",
@@ -12492,7 +12454,7 @@
         "slug": "pablo-ibanez",
         "teamID": 91,
         "position": 3,
-        "price": 1950000,
+        "price": 1930000,
         "fantasyPrice": 24000000,
         "number": 19,
         "status": "ok",
@@ -12546,7 +12508,7 @@
         "slug": "pablo-martinez",
         "teamID": 65,
         "position": 3,
-        "price": 790000,
+        "price": 770000,
         "fantasyPrice": 27000000,
         "number": 18,
         "status": "ok",
@@ -12571,11 +12533,11 @@
         "slug": "pablo-ramon",
         "teamID": 812,
         "position": 2,
-        "price": 1090000,
+        "price": 1070000,
         "fantasyPrice": 18000000,
         "number": 5,
         "status": "sanctioned",
-        "priceIncrement": -30000,
+        "priceIncrement": -20000,
         "statusInfo": "Accumulation of yellow cards. Hamstring strain in the right thigh. Estimated return: Mid-January.",
         "fitness": [
           6,
@@ -12627,11 +12589,11 @@
         "slug": "pape-gueye",
         "teamID": 19,
         "position": 3,
-        "price": 7520000,
+        "price": 7620000,
         "fantasyPrice": 73000000,
         "number": 18,
         "status": "ok",
-        "priceIncrement": 70000,
+        "priceIncrement": 100000,
         "fitness": [
           10,
           2,
@@ -12680,22 +12642,22 @@
         "altPositions": [
           2
         ],
-        "price": 2580000,
+        "price": 2620000,
         "fantasyPrice": 36000000,
         "number": 6,
         "status": "ok",
         "priceIncrement": 40000,
         "fitness": [
-          6,
           2,
           6,
           2,
-          "sanctioned"
+          6,
+          2
         ],
-        "points": 38,
-        "playedHome": 6,
+        "points": 40,
+        "playedHome": 7,
         "playedAway": 7,
-        "pointsHome": 20,
+        "pointsHome": 22,
         "pointsAway": 18,
         "pointsLastSeason": 122
       },
@@ -12705,7 +12667,7 @@
         "slug": "pau-cubarsi",
         "teamID": 3,
         "position": 2,
-        "price": 8210000,
+        "price": 8220000,
         "fantasyPrice": 90000000,
         "number": 5,
         "status": "ok",
@@ -12730,7 +12692,7 @@
         "slug": "pau-navarro",
         "teamID": 19,
         "position": 2,
-        "price": 630000,
+        "price": 620000,
         "fantasyPrice": 26000000,
         "number": 6,
         "status": "ok",
@@ -12755,11 +12717,11 @@
         "slug": "pedri",
         "teamID": 3,
         "position": 3,
-        "price": 16650000,
+        "price": 16470000,
         "fantasyPrice": 165000000,
         "number": 8,
         "status": "injured",
-        "priceIncrement": -250000,
+        "priceIncrement": -180000,
         "statusInfo": "Minor muscle strain in the adductor. Estimated return: Mid-December.",
         "iconHero": "i/p/hero/19441.png",
         "fitness": [
@@ -12792,13 +12754,13 @@
           2,
           2,
           2,
-          6,
-          2
+          2,
+          6
         ],
-        "points": 34,
-        "playedHome": 6,
+        "points": 36,
+        "playedHome": 7,
         "playedAway": 7,
-        "pointsHome": 12,
+        "pointsHome": 14,
         "pointsAway": 22,
         "pointsLastSeason": 90
       },
@@ -12808,11 +12770,11 @@
         "slug": "pedro-felipe",
         "teamID": 812,
         "position": 2,
-        "price": 710000,
+        "price": 720000,
         "fantasyPrice": 16000000,
         "number": 22,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": 10000,
         "fitness": [
           6,
           2,
@@ -12833,22 +12795,22 @@
         "slug": "pedrosa",
         "teamID": 70,
         "position": 2,
-        "price": 2420000,
+        "price": 2390000,
         "fantasyPrice": 18000000,
         "number": 17,
         "status": "ok",
-        "priceIncrement": -20000,
+        "priceIncrement": -30000,
         "fitness": [
           2,
           2,
           2,
-          6,
+          2,
           6
         ],
-        "points": 49,
-        "playedHome": 6,
+        "points": 51,
+        "playedHome": 7,
         "playedAway": 6,
-        "pointsHome": 29,
+        "pointsHome": 31,
         "pointsAway": 20,
         "pointsLastSeason": 53
       },
@@ -12858,21 +12820,21 @@
         "slug": "peio-canales",
         "teamID": 1,
         "position": 3,
-        "price": 1980000,
+        "price": 1970000,
         "fantasyPrice": 22000000,
         "number": 28,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": -10000,
         "fitness": [
+          0,
           6,
           2,
           2,
-          6,
           6
         ],
         "points": 48,
         "playedHome": 6,
-        "playedAway": 6,
+        "playedAway": 7,
         "pointsHome": 28,
         "pointsAway": 20,
         "pointsLastSeason": null
@@ -12908,7 +12870,7 @@
         "slug": "pellegrini",
         "teamID": 87,
         "position": 5,
-        "price": 2240000,
+        "price": 2260000,
         "fantasyPrice": 28000000,
         "number": 0,
         "status": "ok",
@@ -12936,11 +12898,11 @@
         "altPositions": [
           2
         ],
-        "price": 4030000,
+        "price": 4080000,
         "fantasyPrice": 31000000,
         "number": 18,
         "status": "warned",
-        "priceIncrement": 20000,
+        "priceIncrement": 50000,
         "iconHero": "i/p/hero/12221.png",
         "fitness": [
           9,
@@ -12990,7 +12952,7 @@
         "slug": "peter-gulacsi",
         "teamID": 19,
         "position": 1,
-        "price": 1680000,
+        "price": 1670000,
         "fantasyPrice": 47000000,
         "number": 25,
         "status": "ok",
@@ -13044,7 +13006,7 @@
         "fantasyPrice": 20000000,
         "number": 10,
         "status": "ok",
-        "priceIncrement": -10000,
+        "priceIncrement": 0,
         "fitness": [
           2,
           2,
@@ -13068,11 +13030,11 @@
         "altPositions": [
           3
         ],
-        "price": 1110000,
+        "price": 1100000,
         "fantasyPrice": 28000000,
         "number": 3,
         "status": "ok",
-        "priceIncrement": -30000,
+        "priceIncrement": -10000,
         "fitness": [
           2,
           6,
@@ -13146,11 +13108,11 @@
         "slug": "r-fernandez",
         "teamID": 7,
         "position": 4,
-        "price": 7130000,
+        "price": 7210000,
         "fantasyPrice": 38000000,
         "number": 9,
         "status": "ok",
-        "priceIncrement": 50000,
+        "priceIncrement": 80000,
         "iconHero": "i/p/hero/35678.png",
         "fitness": [
           9,
@@ -13175,11 +13137,11 @@
         "altPositions": [
           3
         ],
-        "price": 660000,
+        "price": 640000,
         "fantasyPrice": 17000000,
         "number": 19,
         "status": "ok",
-        "priceIncrement": -30000,
+        "priceIncrement": -20000,
         "iconHero": "i/p/hero/11633.png",
         "fitness": [
           null,
@@ -13201,7 +13163,7 @@
         "slug": "rafa-rodriguez",
         "teamID": 65,
         "position": 3,
-        "price": 330000,
+        "price": 320000,
         "fantasyPrice": 16000000,
         "number": 14,
         "status": "ok",
@@ -13226,11 +13188,11 @@
         "slug": "rafita-garrido",
         "teamID": 65,
         "position": 2,
-        "price": 1040000,
+        "price": 1020000,
         "fantasyPrice": 15000000,
         "number": 31,
         "status": "injured",
-        "priceIncrement": -10000,
+        "priceIncrement": -20000,
         "statusInfo": "Injury to the hamstring tendon. Estimated return: Mid-February.",
         "fitness": [
           "injured",
@@ -13253,7 +13215,7 @@
         "slug": "ramon-enriquez",
         "teamID": 65,
         "position": 3,
-        "price": 490000,
+        "price": 480000,
         "fantasyPrice": 16000000,
         "number": 6,
         "status": "ok",
@@ -13281,11 +13243,11 @@
         "altPositions": [
           4
         ],
-        "price": 2300000,
+        "price": 2270000,
         "fantasyPrice": 29000000,
         "number": 11,
         "status": "sanctioned",
-        "priceIncrement": -40000,
+        "priceIncrement": -30000,
         "statusInfo": "Accumulation of yellow cards.",
         "iconHero": "i/p/hero/26092.png",
         "fitness": [
@@ -13318,14 +13280,14 @@
         "status": "ok",
         "priceIncrement": 0,
         "fitness": [
+          0,
           2,
           2,
           2,
-          2,
-          null
+          2
         ],
         "points": 14,
-        "playedHome": 3,
+        "playedHome": 4,
         "playedAway": 4,
         "pointsHome": 6,
         "pointsAway": 8,
@@ -13337,11 +13299,11 @@
         "slug": "raphinha",
         "teamID": 3,
         "position": 4,
-        "price": 25270000,
+        "price": 25410000,
         "fantasyPrice": 136000000,
         "number": 11,
         "status": "ok",
-        "priceIncrement": 40000,
+        "priceIncrement": 140000,
         "iconHero": "i/p/hero/26930.png",
         "fitness": [
           16,
@@ -13442,7 +13404,7 @@
         "slug": "raul-garcia-2",
         "teamID": 93,
         "position": 4,
-        "price": 570000,
+        "price": 560000,
         "fantasyPrice": 31000000,
         "number": 9,
         "status": "ok",
@@ -13470,11 +13432,11 @@
         "altPositions": [
           3
         ],
-        "price": 950000,
+        "price": 1000000,
         "fantasyPrice": 20000000,
         "number": 18,
         "status": "ok",
-        "priceIncrement": 40000,
+        "priceIncrement": 50000,
         "iconHero": "i/p/hero/33697.png",
         "fitness": [
           6,
@@ -13502,17 +13464,17 @@
         "status": "ok",
         "priceIncrement": 0,
         "fitness": [
+          6,
           null,
           2,
           2,
-          null,
           null
         ],
-        "points": 10,
+        "points": 16,
         "playedHome": 2,
-        "playedAway": 3,
+        "playedAway": 4,
         "pointsHome": 4,
-        "pointsAway": 6,
+        "pointsAway": 12,
         "pointsLastSeason": 76
       },
       "38493": {
@@ -13521,7 +13483,7 @@
         "slug": "renato-veiga",
         "teamID": 19,
         "position": 2,
-        "price": 2860000,
+        "price": 2820000,
         "fantasyPrice": 34000000,
         "number": 12,
         "status": "doubt",
@@ -13552,11 +13514,11 @@
         "altPositions": [
           3
         ],
-        "price": 2860000,
+        "price": 2790000,
         "fantasyPrice": 34000000,
         "number": 3,
         "status": "ok",
-        "priceIncrement": -120000,
+        "priceIncrement": -70000,
         "fitness": [
           -2,
           2,
@@ -13627,11 +13589,11 @@
         "slug": "robbie-ure",
         "teamID": 17,
         "position": 4,
-        "price": 1310000,
+        "price": 1290000,
         "fantasyPrice": 33000000,
         "number": 9,
         "status": "ok",
-        "priceIncrement": -30000,
+        "priceIncrement": -20000,
         "fitness": [
           2,
           null,
@@ -13655,23 +13617,23 @@
         "altPositions": [
           3
         ],
-        "price": 3630000,
+        "price": 3580000,
         "fantasyPrice": 29000000,
         "number": 23,
         "status": "ok",
-        "priceIncrement": -40000,
+        "priceIncrement": -50000,
         "fitness": [
           2,
           2,
           2,
-          6,
+          2,
           6
         ],
-        "points": 62,
+        "points": 64,
         "playedHome": 6,
-        "playedAway": 6,
+        "playedAway": 7,
         "pointsHome": 31,
-        "pointsAway": 31,
+        "pointsAway": 33,
         "pointsLastSeason": 140
       },
       "429": {
@@ -13680,11 +13642,11 @@
         "slug": "rodri-hernandez",
         "teamID": 3,
         "position": 3,
-        "price": 14580000,
+        "price": 14700000,
         "fantasyPrice": 98000000,
         "number": 16,
         "status": "ok",
-        "priceIncrement": 90000,
+        "priceIncrement": 120000,
         "fitness": [
           6,
           6,
@@ -13733,11 +13695,11 @@
         "altPositions": [
           4
         ],
-        "price": 1880000,
+        "price": 1860000,
         "fantasyPrice": 21000000,
         "number": 17,
         "status": "ok",
-        "priceIncrement": -50000,
+        "priceIncrement": -20000,
         "fitness": [
           null,
           null,
@@ -13789,11 +13751,11 @@
         "altPositions": [
           3
         ],
-        "price": 3510000,
+        "price": 3490000,
         "fantasyPrice": 17000000,
         "number": 7,
         "status": "ok",
-        "priceIncrement": -50000,
+        "priceIncrement": -20000,
         "fitness": [
           2,
           2,
@@ -13814,11 +13776,11 @@
         "slug": "rosier",
         "teamID": 93,
         "position": 2,
-        "price": 2040000,
+        "price": 2080000,
         "fantasyPrice": 30000000,
         "number": 19,
         "status": "ok",
-        "priceIncrement": 30000,
+        "priceIncrement": 40000,
         "fitness": [
           2,
           2,
@@ -13842,11 +13804,11 @@
         "altPositions": [
           4
         ],
-        "price": 2950000,
+        "price": 2930000,
         "fantasyPrice": 30000000,
         "number": 14,
         "status": "ok",
-        "priceIncrement": -10000,
+        "priceIncrement": -20000,
         "iconHero": "i/p/hero/1602.png",
         "fitness": [
           2,
@@ -13896,7 +13858,7 @@
         "altPositions": [
           3
         ],
-        "price": 390000,
+        "price": 380000,
         "fantasyPrice": 17000000,
         "number": 22,
         "status": "doubt",
@@ -13926,11 +13888,11 @@
         "altPositions": [
           3
         ],
-        "price": 2170000,
+        "price": 2500000,
         "fantasyPrice": 47000000,
         "number": 11,
         "status": "ok",
-        "priceIncrement": 240000,
+        "priceIncrement": 330000,
         "fitness": [
           16,
           9,
@@ -13951,11 +13913,11 @@
         "slug": "rudiger",
         "teamID": 15,
         "position": 2,
-        "price": 2190000,
+        "price": 2250000,
         "fantasyPrice": 40000000,
         "number": 22,
         "status": "ok",
-        "priceIncrement": 80000,
+        "priceIncrement": 60000,
         "iconHero": "i/p/hero/2253.png",
         "fitness": [
           2,
@@ -13977,23 +13939,23 @@
         "slug": "ruiz-de-galarreta",
         "teamID": 1,
         "position": 3,
-        "price": 1460000,
+        "price": 1520000,
         "fantasyPrice": 31000000,
         "number": 16,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 60000,
         "fitness": [
+          10,
           "sanctioned",
           6,
           2,
-          2,
-          "injured"
+          2
         ],
-        "points": 34,
+        "points": 44,
         "playedHome": 6,
-        "playedAway": 5,
+        "playedAway": 6,
         "pointsHome": 12,
-        "pointsAway": 22,
+        "pointsAway": 32,
         "pointsLastSeason": 124
       },
       "2184": {
@@ -14030,7 +13992,7 @@
         "altPositions": [
           3
         ],
-        "price": 670000,
+        "price": 660000,
         "fantasyPrice": 18000000,
         "number": 39,
         "status": "ok",
@@ -14058,11 +14020,11 @@
         "altPositions": [
           3
         ],
-        "price": 680000,
+        "price": 660000,
         "fantasyPrice": 16000000,
         "number": 15,
         "status": "sanctioned",
-        "priceIncrement": -40000,
+        "priceIncrement": -20000,
         "statusInfo": "Second yellow card.",
         "fitness": [
           -1,
@@ -14085,11 +14047,11 @@
         "slug": "s-dimitrievski",
         "teamID": 18,
         "position": 1,
-        "price": 3380000,
+        "price": 3440000,
         "fantasyPrice": 31000000,
         "number": 1,
         "status": "ok",
-        "priceIncrement": 30000,
+        "priceIncrement": 60000,
         "fitness": [
           10,
           2,
@@ -14110,11 +14072,11 @@
         "slug": "s-mourino",
         "teamID": 19,
         "position": 2,
-        "price": 1400000,
+        "price": 1460000,
         "fantasyPrice": 35000000,
         "number": 15,
         "status": "ok",
-        "priceIncrement": 40000,
+        "priceIncrement": 60000,
         "fitness": [
           6,
           2,
@@ -14160,20 +14122,20 @@
         "slug": "sadick",
         "teamID": 70,
         "position": 2,
-        "price": 630000,
+        "price": 610000,
         "fantasyPrice": 29000000,
         "number": 15,
         "status": "ok",
         "priceIncrement": -20000,
         "fitness": [
+          0,
           "doubt",
           null,
           2,
-          2,
-          6
+          2
         ],
         "points": 20,
-        "playedHome": 4,
+        "playedHome": 5,
         "playedAway": 4,
         "pointsHome": 12,
         "pointsAway": 8,
@@ -14241,14 +14203,14 @@
         "status": "ok",
         "priceIncrement": 0,
         "fitness": [
+          0,
           3,
           3,
           0,
-          0,
-          3
+          0
         ],
         "points": 18,
-        "playedHome": 7,
+        "playedHome": 8,
         "playedAway": 7,
         "pointsHome": 13,
         "pointsAway": 5,
@@ -14260,24 +14222,24 @@
         "slug": "sancet",
         "teamID": 1,
         "position": 3,
-        "price": 4610000,
+        "price": 4680000,
         "fantasyPrice": 50000000,
         "number": 8,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 70000,
         "iconHero": "i/p/hero/17057.png",
         "fitness": [
+          14,
           2,
           14,
           2,
-          6,
-          2
+          6
         ],
-        "points": 50,
+        "points": 64,
         "playedHome": 7,
-        "playedAway": 4,
+        "playedAway": 5,
         "pointsHome": 22,
-        "pointsAway": 28,
+        "pointsAway": 42,
         "pointsLastSeason": 96
       },
       "9480": {
@@ -14286,7 +14248,7 @@
         "slug": "santi-comesana",
         "teamID": 19,
         "position": 3,
-        "price": 1430000,
+        "price": 1420000,
         "fantasyPrice": 47000000,
         "number": 14,
         "status": "warned",
@@ -14315,11 +14277,11 @@
         "altPositions": [
           3
         ],
-        "price": 2810000,
+        "price": 2770000,
         "fantasyPrice": 33000000,
         "number": 10,
         "status": "ok",
-        "priceIncrement": -50000,
+        "priceIncrement": -40000,
         "fitness": [
           2,
           2,
@@ -14340,7 +14302,7 @@
         "slug": "sebastian-caceres",
         "teamID": 5,
         "position": 2,
-        "price": 460000,
+        "price": 450000,
         "fantasyPrice": 29000000,
         "number": 21,
         "status": "ok",
@@ -14420,7 +14382,7 @@
         "slug": "sergi-cardona",
         "teamID": 19,
         "position": 2,
-        "price": 1220000,
+        "price": 1210000,
         "fantasyPrice": 28000000,
         "number": 23,
         "status": "ok",
@@ -14445,23 +14407,23 @@
         "slug": "sergio-camello",
         "teamID": 70,
         "position": 4,
-        "price": 8050000,
+        "price": 8090000,
         "fantasyPrice": 30000000,
         "number": 10,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 40000,
         "iconHero": "i/p/hero/17756.png",
         "fitness": [
+          6,
           "sanctioned",
           6,
           2,
-          2,
-          6
+          2
         ],
-        "points": 99,
-        "playedHome": 6,
+        "points": 105,
+        "playedHome": 7,
         "playedAway": 7,
-        "pointsHome": 45,
+        "pointsHome": 51,
         "pointsAway": 54,
         "pointsLastSeason": 77
       },
@@ -14474,11 +14436,11 @@
         "altPositions": [
           3
         ],
-        "price": 1720000,
+        "price": 1700000,
         "fantasyPrice": 30000000,
         "number": 5,
         "status": "ok",
-        "priceIncrement": -10000,
+        "priceIncrement": -20000,
         "fitness": [
           2,
           null,
@@ -14499,11 +14461,11 @@
         "slug": "sergio-gomez",
         "teamID": 13,
         "position": 2,
-        "price": 2190000,
+        "price": 2180000,
         "fantasyPrice": 35000000,
         "number": 17,
         "status": "ok",
-        "priceIncrement": -20000,
+        "priceIncrement": -10000,
         "fitness": [
           2,
           -2,
@@ -14524,11 +14486,11 @@
         "slug": "sergio-herrera",
         "teamID": 93,
         "position": 1,
-        "price": 1490000,
+        "price": 1520000,
         "fantasyPrice": 34000000,
         "number": 1,
         "status": "ok",
-        "priceIncrement": 20000,
+        "priceIncrement": 30000,
         "fitness": [
           6,
           2,
@@ -14549,7 +14511,7 @@
         "slug": "sergio-martinez",
         "teamID": 15,
         "position": 3,
-        "price": 590000,
+        "price": 580000,
         "fantasyPrice": 16000000,
         "number": 36,
         "status": "ok",
@@ -14574,11 +14536,11 @@
         "slug": "simeone",
         "teamID": 2,
         "position": 5,
-        "price": 3000000,
+        "price": 2970000,
         "fantasyPrice": 34000000,
         "number": 0,
         "status": "ok",
-        "priceIncrement": -10000,
+        "priceIncrement": -30000,
         "fitness": [
           0,
           0,
@@ -14624,7 +14586,7 @@
         "slug": "sivera",
         "teamID": 91,
         "position": 1,
-        "price": 3260000,
+        "price": 3270000,
         "fantasyPrice": 40000000,
         "number": 1,
         "status": "ok",
@@ -14649,11 +14611,11 @@
         "slug": "stassin",
         "teamID": 17,
         "position": 4,
-        "price": 1190000,
+        "price": 1200000,
         "fantasyPrice": 34000000,
         "number": 19,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": 10000,
         "fitness": [
           6,
           2,
@@ -14677,11 +14639,11 @@
         "altPositions": [
           4
         ],
-        "price": 1380000,
+        "price": 1460000,
         "fantasyPrice": 31000000,
         "number": 19,
         "status": "ok",
-        "priceIncrement": 60000,
+        "priceIncrement": 80000,
         "fitness": [
           10,
           6,
@@ -14728,11 +14690,11 @@
         "slug": "t-courtois",
         "teamID": 15,
         "position": 1,
-        "price": 6770000,
+        "price": 6790000,
         "fantasyPrice": 48000000,
         "number": 1,
         "status": "ok",
-        "priceIncrement": 10000,
+        "priceIncrement": 20000,
         "iconHero": "i/p/hero/16738.png",
         "fitness": [
           2,
@@ -14785,11 +14747,11 @@
         "altPositions": [
           4
         ],
-        "price": 4100000,
+        "price": 4030000,
         "fantasyPrice": 35000000,
         "number": 17,
         "status": "doubt",
-        "priceIncrement": 10000,
+        "priceIncrement": -70000,
         "statusInfo": "Muscle discomfort.",
         "iconHero": "i/p/hero/35344.png",
         "fitness": [
@@ -14816,11 +14778,11 @@
         "altPositions": [
           4
         ],
-        "price": 2330000,
+        "price": 2290000,
         "fantasyPrice": 62000000,
         "number": 14,
         "status": "ok",
-        "priceIncrement": -50000,
+        "priceIncrement": -40000,
         "iconHero": "i/p/hero/20102.png",
         "fitness": [
           null,
@@ -14842,7 +14804,7 @@
         "slug": "tani-oluwaseyi",
         "teamID": 19,
         "position": 4,
-        "price": 1290000,
+        "price": 1320000,
         "fantasyPrice": 24000000,
         "number": 21,
         "status": "ok",
@@ -14867,11 +14829,11 @@
         "slug": "tchouameni",
         "teamID": 15,
         "position": 3,
-        "price": 5190000,
+        "price": 5080000,
         "fantasyPrice": 90000000,
         "number": 14,
         "status": "sanctioned",
-        "priceIncrement": -230000,
+        "priceIncrement": -110000,
         "statusInfo": "Straight red card.",
         "fitness": [
           -8,
@@ -14900,17 +14862,17 @@
         "status": "ok",
         "priceIncrement": 0,
         "fitness": [
+          3,
           1,
           3,
           0,
-          1,
-          3
+          1
         ],
-        "points": 20,
+        "points": 23,
         "playedHome": 8,
-        "playedAway": 6,
+        "playedAway": 7,
         "pointsHome": 12,
-        "pointsAway": 8,
+        "pointsAway": 11,
         "pointsLastSeason": null
       },
       "22690": {
@@ -14923,11 +14885,11 @@
           2,
           3
         ],
-        "price": 820000,
+        "price": 810000,
         "fantasyPrice": 17000000,
         "number": 20,
         "status": "ok",
-        "priceIncrement": -20000,
+        "priceIncrement": -10000,
         "fitness": [
           null,
           null,
@@ -14952,7 +14914,7 @@
         "fantasyPrice": 29000000,
         "number": 18,
         "status": "ok",
-        "priceIncrement": -10000,
+        "priceIncrement": 0,
         "iconHero": "i/p/hero/11196.png",
         "fitness": [
           2,
@@ -14974,11 +14936,11 @@
         "slug": "toni-martinez",
         "teamID": 91,
         "position": 4,
-        "price": 2500000,
+        "price": 2660000,
         "fantasyPrice": 51000000,
         "number": 11,
         "status": "ok",
-        "priceIncrement": 130000,
+        "priceIncrement": 160000,
         "iconHero": "i/p/hero/34802.png",
         "fitness": [
           9,
@@ -15000,11 +14962,11 @@
         "slug": "umar-sadiq",
         "teamID": 18,
         "position": 4,
-        "price": 1360000,
+        "price": 1350000,
         "fantasyPrice": 30000000,
         "number": 6,
         "status": "ok",
-        "priceIncrement": -20000,
+        "priceIncrement": -10000,
         "iconHero": "i/p/hero/26077.png",
         "fitness": [
           2,
@@ -15056,21 +15018,23 @@
         "price": 3380000,
         "fantasyPrice": 21000000,
         "number": 8,
-        "status": "warned",
-        "priceIncrement": 10000,
+        "status": "sanctioned",
+        "priceIncrement": 0,
+        "statusInfo": "Accumulation of yellow cards.",
         "fitness": [
-          6,
           2,
           6,
           2,
-          14
+          6,
+          2
         ],
-        "points": 56,
-        "playedHome": 7,
+        "points": 58,
+        "playedHome": 8,
         "playedAway": 7,
-        "pointsHome": 42,
+        "pointsHome": 44,
         "pointsAway": 14,
-        "pointsLastSeason": 77
+        "pointsLastSeason": 77,
+        "statusChange": 1796850009
       },
       "31228": {
         "id": 31228,
@@ -15103,7 +15067,7 @@
         "slug": "unai-nunez",
         "teamID": 7,
         "position": 2,
-        "price": 670000,
+        "price": 660000,
         "fantasyPrice": 19000000,
         "number": 14,
         "status": "ok",
@@ -15157,20 +15121,20 @@
         "fantasyPrice": 45000000,
         "number": 1,
         "status": "ok",
-        "priceIncrement": -30000,
+        "priceIncrement": 0,
         "iconHero": "i/p/hero/17021.png",
         "fitness": [
           2,
+          2,
           -2,
           6,
-          6,
-          10
+          6
         ],
-        "points": 56,
+        "points": 58,
         "playedHome": 8,
-        "playedAway": 6,
+        "playedAway": 7,
         "pointsHome": 28,
-        "pointsAway": 28,
+        "pointsAway": 30,
         "pointsLastSeason": 142
       },
       "22699": {
@@ -15179,7 +15143,7 @@
         "slug": "urko-gonzalez",
         "teamID": 7,
         "position": 3,
-        "price": 620000,
+        "price": 610000,
         "fantasyPrice": 28000000,
         "number": 4,
         "status": "doubt",
@@ -15206,7 +15170,7 @@
         "slug": "valentin-gomez",
         "teamID": 87,
         "position": 2,
-        "price": 700000,
+        "price": 690000,
         "fantasyPrice": 23000000,
         "number": 16,
         "status": "ok",
@@ -15231,7 +15195,7 @@
         "slug": "valentini",
         "teamID": 91,
         "position": 2,
-        "price": 520000,
+        "price": 510000,
         "fantasyPrice": 19000000,
         "number": 2,
         "status": "ok",
@@ -15289,8 +15253,8 @@
         "fitness": [
           null,
           null,
+          null,
           "doubt",
-          2,
           2
         ],
         "points": 6,
@@ -15335,11 +15299,11 @@
         "slug": "villalibre",
         "teamID": 812,
         "position": 4,
-        "price": 530000,
+        "price": 520000,
         "fantasyPrice": 29000000,
         "number": 12,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": -10000,
         "fitness": [
           2,
           2,
@@ -15385,11 +15349,11 @@
         "slug": "vinicius-junior",
         "teamID": 15,
         "position": 4,
-        "price": 14000000,
+        "price": 14060000,
         "fantasyPrice": 155000000,
         "number": 7,
         "status": "ok",
-        "priceIncrement": 30000,
+        "priceIncrement": 60000,
         "iconHero": "i/p/hero/15568.png",
         "fitness": [
           -2,
@@ -15436,24 +15400,24 @@
         "slug": "williams",
         "teamID": 1,
         "position": 4,
-        "price": 5290000,
+        "price": 5300000,
         "fantasyPrice": 49000000,
         "number": 9,
         "status": "ok",
         "priceIncrement": 10000,
         "iconHero": "i/p/hero/1995.png",
         "fitness": [
-          2,
           6,
           2,
           6,
-          13
+          2,
+          6
         ],
-        "points": 66,
+        "points": 72,
         "playedHome": 8,
-        "playedAway": 6,
+        "playedAway": 7,
         "pointsHome": 46,
-        "pointsAway": 20,
+        "pointsAway": 26,
         "pointsLastSeason": 65
       },
       "43386": {
@@ -15487,7 +15451,7 @@
         "slug": "xavi-espart",
         "teamID": 3,
         "position": 2,
-        "price": 2280000,
+        "price": 2270000,
         "fantasyPrice": 17000000,
         "number": 12,
         "status": "injured",
@@ -15514,7 +15478,7 @@
         "slug": "ximo-navarro",
         "teamID": 6,
         "position": 2,
-        "price": 560000,
+        "price": 550000,
         "fantasyPrice": 17000000,
         "number": 23,
         "status": "ok",
@@ -15542,11 +15506,11 @@
         "altPositions": [
           3
         ],
-        "price": 5680000,
+        "price": 5600000,
         "fantasyPrice": 50000000,
         "number": 10,
         "status": "ok",
-        "priceIncrement": -120000,
+        "priceIncrement": -80000,
         "fitness": [
           2,
           2,
@@ -15597,11 +15561,11 @@
         "slug": "yan-diomande",
         "teamID": 15,
         "position": 4,
-        "price": 18750000,
+        "price": 18800000,
         "fantasyPrice": 112000000,
         "number": 25,
         "status": "ok",
-        "priceIncrement": 30000,
+        "priceIncrement": 50000,
         "iconHero": "i/p/hero/8555.png",
         "fitness": [
           6,
@@ -15623,12 +15587,12 @@
         "slug": "yangel-herrera",
         "teamID": 13,
         "position": 3,
-        "price": 930000,
+        "price": 920000,
         "fantasyPrice": 26000000,
         "number": 21,
-        "status": "injured",
+        "status": "doubt",
         "priceIncrement": -10000,
-        "statusInfo": "Soleus injury in his left leg. Estimated return: Late December.",
+        "statusInfo": "Soleus injury in his left leg.",
         "fitness": [
           "injured",
           "injured",
@@ -15643,7 +15607,7 @@
         "pointsAway": 16,
         "pointsLastSeason": 28,
         "extraStatus": "warned",
-        "statusChange": 1795197609
+        "statusChange": 1796832009
       },
       "37863": {
         "id": 37863,
@@ -15676,11 +15640,11 @@
         "slug": "yassir-zabiri",
         "teamID": 812,
         "position": 4,
-        "price": 12110000,
+        "price": 12230000,
         "fantasyPrice": 17000000,
         "number": 21,
         "status": "warned",
-        "priceIncrement": 110000,
+        "priceIncrement": 120000,
         "iconHero": "i/p/hero/42610.png",
         "fitness": [
           2,
@@ -15705,9 +15669,8 @@
         "price": 180000,
         "fantasyPrice": 16000000,
         "number": 48,
-        "status": "injured",
+        "status": "ok",
         "priceIncrement": 0,
-        "statusInfo": "Sprain of the medial collateral ligament in the right knee. Estimated return: Undetermined.",
         "fitness": [
           "injured",
           "injured",
@@ -15720,8 +15683,7 @@
         "playedAway": 2,
         "pointsHome": 2,
         "pointsAway": 4,
-        "pointsLastSeason": null,
-        "statusChange": 1795460409
+        "pointsLastSeason": null
       },
       "5771": {
         "id": 5771,
@@ -15729,21 +15691,21 @@
         "slug": "yeray-alvarez",
         "teamID": 1,
         "position": 2,
-        "price": 580000,
+        "price": 570000,
         "fantasyPrice": 24000000,
         "number": 5,
         "status": "ok",
         "priceIncrement": -10000,
         "fitness": [
+          0,
           null,
           null,
           -2,
-          2,
           2
         ],
         "points": 12,
         "playedHome": 5,
-        "playedAway": 3,
+        "playedAway": 4,
         "pointsHome": 6,
         "pointsAway": 6,
         "pointsLastSeason": 26
@@ -15754,7 +15716,7 @@
         "slug": "yoel-lago",
         "teamID": 5,
         "position": 2,
-        "price": 1680000,
+        "price": 1650000,
         "fantasyPrice": 18000000,
         "number": 18,
         "status": "ok",
@@ -15779,22 +15741,22 @@
         "slug": "yuri-berchiche",
         "teamID": 1,
         "position": 2,
-        "price": 2620000,
+        "price": 2610000,
         "fantasyPrice": 26000000,
         "number": 17,
         "status": "ok",
-        "priceIncrement": 0,
+        "priceIncrement": -10000,
         "iconHero": "i/p/hero/1074.png",
         "fitness": [
+          0,
           2,
           2,
           2,
-          6,
-          2
+          6
         ],
         "points": 35,
         "playedHome": 8,
-        "playedAway": 4,
+        "playedAway": 5,
         "pointsHome": 19,
         "pointsAway": 16,
         "pointsLastSeason": 104
@@ -15858,7 +15820,7 @@
         "slug": "zaid-romero",
         "teamID": 8,
         "position": 2,
-        "price": 1510000,
+        "price": 1480000,
         "fantasyPrice": 25000000,
         "number": 24,
         "status": "ok",
@@ -15883,11 +15845,11 @@
         "slug": "zubeldia",
         "teamID": 13,
         "position": 2,
-        "price": 710000,
+        "price": 700000,
         "fantasyPrice": 23000000,
         "number": 5,
         "status": "sanctioned",
-        "priceIncrement": -20000,
+        "priceIncrement": -10000,
         "statusInfo": "Accumulation of yellow cards.",
         "fitness": [
           2,
@@ -15912,16 +15874,16 @@
         "slug": "athletic",
         "nextGames": [
           {
-            "id": 50786,
-            "date": 1796842800,
+            "id": 50861,
+            "date": 1797174900,
             "home": {
-              "id": 70
+              "id": 6
             },
             "away": {
               "id": 1
             },
             "round": {
-              "id": 5202
+              "id": 4914
             }
           }
         ]
@@ -16192,16 +16154,16 @@
         "slug": "rayo-vallecano",
         "nextGames": [
           {
-            "id": 50786,
-            "date": 1796842800,
+            "id": 50868,
+            "date": 1797088500,
             "home": {
-              "id": 70
+              "id": 19
             },
             "away": {
-              "id": 1
+              "id": 70
             },
             "round": {
-              "id": 5202
+              "id": 4914
             }
           }
         ]
@@ -16307,8 +16269,8 @@
         ]
       }
     },
-    "update": 1796882410,
-    "etag": 4232824509
+    "update": 1796968810,
+    "etag": 650544220
   },
   "meta": {
     "config": {
