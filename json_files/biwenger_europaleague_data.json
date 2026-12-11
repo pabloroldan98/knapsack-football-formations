@@ -1013,29 +1013,20 @@
           "desktop": {
             "header": {
               "type": "gpt",
+              "name": "pbs ldb1",
+              "targeting": {
+                "pos": "ldb1",
+                "pbskey": "biwenger_%competition%"
+              },
               "block": "/7811748/biwenger_euroliga_web/%section%",
               "sizes": "[[970,90], [728,90]]",
               "bidders": [
-                {
-                  "type": "prebid",
-                  "name": "appnexus",
-                  "params": {
-                    "placementId": 16328688
-                  }
-                },
                 {
                   "type": "prebid",
                   "name": "pubmatic",
                   "params": {
                     "publisherId": "161794",
                     "adSlot": "4439965"
-                  }
-                },
-                {
-                  "type": "prebid",
-                  "name": "ix",
-                  "params": {
-                    "siteId": "611875"
                   }
                 },
                 {
@@ -1047,45 +1038,11 @@
                   }
                 },
                 {
-                  "name": "rubicon",
-                  "type": "prebid",
-                  "params": {
-                    "accountId": "9778",
-                    "siteId": "184214",
-                    "zoneId": "898192"
-                  }
-                },
-                {
                   "name": "tam",
                   "type": "amazon",
                   "params": {
                     "pubID": "3226",
                     "slotName": "7811748/%blockName%"
-                  }
-                },
-                {
-                  "name": "criteo",
-                  "type": "prebid",
-                  "params": {
-                    "networkId": 9160,
-                    "publisherSubId": "%blockNamePart2%-ldb1"
-                  }
-                },
-                {
-                  "name": "equativ",
-                  "type": "prebid",
-                  "params": {
-                    "siteId": 742802,
-                    "pageId": 2134681,
-                    "formatId": 140980
-                  }
-                },
-                {
-                  "name": "richaudience",
-                  "type": "prebid",
-                  "params": {
-                    "pid": "7KEsFCDARy",
-                    "supplyType": "site"
                   }
                 }
               ],
@@ -1093,37 +1050,18 @@
                 "country": [
                   "ES"
                 ]
-              },
-              "name": "pbs ldb1",
-              "targeting": {
-                "pos": "ldb1",
-                "pbskey": "biwenger_%competition%"
               }
             },
             "content": {
               "type": "gpt",
-              "block": "/7811748/biwenger_euroliga_web/%section%",
-              "sizes": "[[1,1]]",
-              "location": {
-                "country": [
-                  "ES"
-                ]
-              },
               "name": "pbs nstd1",
               "targeting": {
                 "pos": "nstd1",
                 "pbskey": "biwenger_%competition%"
               },
+              "block": "/7811748/biwenger_euroliga_web/%section%",
+              "sizes": "[[1,1]]",
               "bidders": [
-                {
-                  "name": "rubicon",
-                  "type": "prebid",
-                  "params": {
-                    "accountId": "9778",
-                    "siteId": "184214",
-                    "zoneId": "898192"
-                  }
-                },
                 {
                   "name": "tam",
                   "type": "amazon",
@@ -1131,29 +1069,24 @@
                     "pubID": "3226",
                     "slotName": "7811748/%blockName%"
                   }
-                },
-                {
-                  "name": "criteo",
-                  "type": "prebid",
-                  "params": {
-                    "networkId": 9160,
-                    "publisherSubId": "%blockNamePart2%-nstd1"
-                  }
                 }
-              ]
+              ],
+              "location": {
+                "country": [
+                  "ES"
+                ]
+              }
             },
             "footer": {
               "type": "gpt",
+              "name": "pbs ldb3",
+              "targeting": {
+                "pos": "ldb3",
+                "pbskey": "biwenger_%competition%"
+              },
               "block": "/7811748/biwenger_euroliga_web/%section%",
               "sizes": "[[970,90],[970,250],[728,90]]",
               "bidders": [
-                {
-                  "type": "prebid",
-                  "name": "appnexus",
-                  "params": {
-                    "placementId": 16328688
-                  }
-                },
                 {
                   "type": "prebid",
                   "name": "pubmatic",
@@ -1171,45 +1104,11 @@
                   }
                 },
                 {
-                  "name": "rubicon",
-                  "type": "prebid",
-                  "params": {
-                    "accountId": "9778",
-                    "siteId": "184214",
-                    "zoneId": "898192"
-                  }
-                },
-                {
                   "name": "tam",
                   "type": "amazon",
                   "params": {
                     "pubID": "3226",
                     "slotName": "7811748/%blockName%"
-                  }
-                },
-                {
-                  "name": "criteo",
-                  "type": "prebid",
-                  "params": {
-                    "networkId": 9160,
-                    "publisherSubId": "%blockNamePart2%-ldb3"
-                  }
-                },
-                {
-                  "name": "equativ",
-                  "type": "prebid",
-                  "params": {
-                    "siteId": 742802,
-                    "pageId": 2134681,
-                    "formatId": 140980
-                  }
-                },
-                {
-                  "name": "richaudience",
-                  "type": "prebid",
-                  "params": {
-                    "pid": "7KEsFCDARy",
-                    "supplyType": "site"
                   }
                 }
               ],
@@ -1217,15 +1116,15 @@
                 "country": [
                   "ES"
                 ]
-              },
-              "name": "pbs ldb3",
-              "targeting": {
-                "pos": "ldb3",
-                "pbskey": "biwenger_%competition%"
               }
             },
             "sidebar-right": {
               "type": "gpt",
+              "name": "pbs sky2",
+              "targeting": {
+                "pos": "sky2",
+                "pbskey": "biwenger_%competition%"
+              },
               "block": "/7811748/biwenger_euroliga_web/%section%",
               "sizes": [
                 "[[120,600], [160,600], [120,1000], [160,1000]]",
@@ -1241,24 +1140,10 @@
                 },
                 {
                   "type": "prebid",
-                  "name": "appnexus",
-                  "params": {
-                    "placementId": 16328682
-                  }
-                },
-                {
-                  "type": "prebid",
                   "name": "pubmatic",
                   "params": {
                     "publisherId": "161794",
                     "adSlot": "4439966"
-                  }
-                },
-                {
-                  "type": "prebid",
-                  "name": "ix",
-                  "params": {
-                    "siteId": "611875"
                   }
                 },
                 {
@@ -1270,45 +1155,11 @@
                   }
                 },
                 {
-                  "name": "rubicon",
-                  "type": "prebid",
-                  "params": {
-                    "accountId": "9778",
-                    "siteId": "184214",
-                    "zoneId": "898192"
-                  }
-                },
-                {
                   "name": "tam",
                   "type": "amazon",
                   "params": {
                     "pubID": "3226",
                     "slotName": "7811748/%blockName%"
-                  }
-                },
-                {
-                  "name": "criteo",
-                  "type": "prebid",
-                  "params": {
-                    "networkId": 9160,
-                    "publisherSubId": "%blockNamePart2%-sky2"
-                  }
-                },
-                {
-                  "name": "equativ",
-                  "type": "prebid",
-                  "params": {
-                    "siteId": 742802,
-                    "pageId": 2134681,
-                    "formatId": 140981
-                  }
-                },
-                {
-                  "name": "richaudience",
-                  "type": "prebid",
-                  "params": {
-                    "pid": "16lWdaGMzz",
-                    "supplyType": "site"
                   }
                 }
               ],
@@ -1316,15 +1167,15 @@
                 "country": [
                   "ES"
                 ]
-              },
-              "name": "pbs sky2",
-              "targeting": {
-                "pos": "sky2",
-                "pbskey": "biwenger_%competition%"
               }
             },
             "sidebar-left": {
               "type": "gpt",
+              "name": "pbs sky2",
+              "targeting": {
+                "pos": "sky2",
+                "pbskey": "biwenger_%competition%"
+              },
               "block": "/7811748/biwenger_euroliga_web/%section%",
               "sizes": [
                 "[[120,600], [160,600], [120,1000], [160,1000]]",
@@ -1340,24 +1191,10 @@
                 },
                 {
                   "type": "prebid",
-                  "name": "appnexus",
-                  "params": {
-                    "placementId": 16328682
-                  }
-                },
-                {
-                  "type": "prebid",
                   "name": "pubmatic",
                   "params": {
                     "publisherId": "161794",
                     "adSlot": "4439966"
-                  }
-                },
-                {
-                  "type": "prebid",
-                  "name": "ix",
-                  "params": {
-                    "siteId": "611875"
                   }
                 },
                 {
@@ -1369,45 +1206,11 @@
                   }
                 },
                 {
-                  "name": "rubicon",
-                  "type": "prebid",
-                  "params": {
-                    "accountId": "9778",
-                    "siteId": "184214",
-                    "zoneId": "898192"
-                  }
-                },
-                {
                   "name": "tam",
                   "type": "amazon",
                   "params": {
                     "pubID": "3226",
                     "slotName": "7811748/%blockName%"
-                  }
-                },
-                {
-                  "name": "criteo",
-                  "type": "prebid",
-                  "params": {
-                    "networkId": 9160,
-                    "publisherSubId": "%blockNamePart2%-sky2"
-                  }
-                },
-                {
-                  "name": "equativ",
-                  "type": "prebid",
-                  "params": {
-                    "siteId": 742802,
-                    "pageId": 2134681,
-                    "formatId": 140981
-                  }
-                },
-                {
-                  "name": "richaudience",
-                  "type": "prebid",
-                  "params": {
-                    "pid": "16lWdaGMzz",
-                    "supplyType": "site"
                   }
                 }
               ],
@@ -1415,17 +1218,17 @@
                 "country": [
                   "ES"
                 ]
-              },
-              "name": "pbs sky2",
-              "targeting": {
-                "pos": "sky2",
-                "pbskey": "biwenger_%competition%"
               }
             }
           },
           "mobile": {
             "header": {
               "type": "gpt",
+              "name": "pbs mldb2",
+              "targeting": {
+                "pos": "mldb2",
+                "pbskey": "biwenger_%competition%"
+              },
               "block": "/7811748/biwenger_euroliga_mob/%section%",
               "block_android": "/7811748/biwenger_euroliga_app/android/%section%",
               "block_ios": "/7811748/biwenger_euroliga_app/iphone/%section%",
@@ -1437,13 +1240,6 @@
                   "name": "nexx360",
                   "params": {
                     "tagId": "q0hhosff"
-                  }
-                },
-                {
-                  "type": "prebid",
-                  "name": "appnexus",
-                  "params": {
-                    "placementId": 16328769
                   }
                 },
                 {
@@ -1464,13 +1260,6 @@
                 },
                 {
                   "type": "prebid",
-                  "name": "ix",
-                  "params": {
-                    "siteId": "611885"
-                  }
-                },
-                {
-                  "type": "prebid",
                   "name": "adagio",
                   "params": {
                     "organizationId": "1147",
@@ -1482,45 +1271,11 @@
                   }
                 },
                 {
-                  "name": "rubicon",
-                  "type": "prebid",
-                  "params": {
-                    "accountId": "9778",
-                    "siteId": "184214",
-                    "zoneId": "898192"
-                  }
-                },
-                {
                   "name": "tam",
                   "type": "amazon",
                   "params": {
                     "pubID": "3226",
                     "slotName": "7811748/%blockName%"
-                  }
-                },
-                {
-                  "name": "criteo",
-                  "type": "prebid",
-                  "params": {
-                    "networkId": 9160,
-                    "publisherSubId": "%blockNamePart2%-mldb2"
-                  }
-                },
-                {
-                  "name": "equativ",
-                  "type": "prebid",
-                  "params": {
-                    "siteId": 742802,
-                    "pageId": 2134681,
-                    "formatId": 140982
-                  }
-                },
-                {
-                  "name": "richaudience",
-                  "type": "prebid",
-                  "params": {
-                    "pid": "7KEsFCDARy",
-                    "supplyType": "site"
                   }
                 }
               ],
@@ -1528,15 +1283,15 @@
                 "country": [
                   "ES"
                 ]
-              },
-              "name": "pbs mldb2",
-              "targeting": {
-                "pos": "mldb2",
-                "pbskey": "biwenger_%competition%"
               }
             },
             "content": {
               "type": "gpt",
+              "name": "pbs mpu1",
+              "targeting": {
+                "pos": "mpu1",
+                "pbskey": "biwenger_%competition%"
+              },
               "block": "/7811748/biwenger_euroliga_mob/%section%",
               "block_android": "/7811748/biwenger_euroliga_app/android/%section%",
               "block_ios": "/7811748/biwenger_euroliga_app/iphone/%section%",
@@ -1547,39 +1302,6 @@
                   "name": "nexx360",
                   "params": {
                     "tagId": "q0hhosff"
-                  }
-                },
-                {
-                  "type": "prebid",
-                  "name": "aps",
-                  "impressionRate": 2,
-                  "params": {
-                    "accountID": "3226"
-                  }
-                },
-                {
-                  "type": "prebid",
-                  "name": "appnexus",
-                  "params": {
-                    "placementId": 16328765
-                  },
-                  "params-ios": {
-                    "placementId": 16328765,
-                    "app": {
-                      "id": "D565ZLLXHC.com.ideatic.comuniame",
-                      "device_id": {
-                        "idfa": "%idfa%"
-                      }
-                    }
-                  },
-                  "params-android": {
-                    "placementId": 16328765,
-                    "app": {
-                      "id": "com.biwenger.app",
-                      "device_id": {
-                        "aaid": "%aaid%"
-                      }
-                    }
                   }
                 },
                 {
@@ -1644,13 +1366,6 @@
                 },
                 {
                   "type": "prebid",
-                  "name": "ix",
-                  "params": {
-                    "siteId": "611881"
-                  }
-                },
-                {
-                  "type": "prebid",
                   "name": "adagio",
                   "params": {
                     "organizationId": "1147",
@@ -1662,45 +1377,11 @@
                   }
                 },
                 {
-                  "name": "rubicon",
-                  "type": "prebid",
-                  "params": {
-                    "accountId": "9778",
-                    "siteId": "184214",
-                    "zoneId": "898192"
-                  }
-                },
-                {
                   "name": "tam",
                   "type": "amazon",
                   "params": {
                     "pubID": "3226",
                     "slotName": "7811748/%blockName%"
-                  }
-                },
-                {
-                  "name": "criteo",
-                  "type": "prebid",
-                  "params": {
-                    "networkId": 9160,
-                    "publisherSubId": "%blockNamePart2%-mpu1"
-                  }
-                },
-                {
-                  "name": "equativ",
-                  "type": "prebid",
-                  "params": {
-                    "siteId": 742802,
-                    "pageId": 2134681,
-                    "formatId": 140982
-                  }
-                },
-                {
-                  "name": "richaudience",
-                  "type": "prebid",
-                  "params": {
-                    "pid": "16lWdaGMzz",
-                    "supplyType": "site"
                   }
                 }
               ],
@@ -1708,15 +1389,15 @@
                 "country": [
                   "ES"
                 ]
-              },
-              "name": "pbs mpu1",
-              "targeting": {
-                "pos": "mpu1",
-                "pbskey": "biwenger_%competition%"
               }
             },
             "subcontent": {
               "type": "gpt",
+              "name": "pbs mpu2",
+              "targeting": {
+                "pos": "mpu2",
+                "pbskey": "biwenger_%competition%"
+              },
               "block": "/7811748/biwenger_euroliga_mob/%section%",
               "block_android": "/7811748/biwenger_euroliga_app/android/%section%",
               "block_ios": "/7811748/biwenger_euroliga_app/iphone/%section%",
@@ -1727,31 +1408,6 @@
                   "name": "nexx360",
                   "params": {
                     "tagId": "q0hhosff"
-                  }
-                },
-                {
-                  "type": "prebid",
-                  "name": "appnexus",
-                  "params": {
-                    "placementId": 16328769
-                  },
-                  "params-ios": {
-                    "placementId": 16328769,
-                    "app": {
-                      "id": "D565ZLLXHC.com.ideatic.comuniame",
-                      "device_id": {
-                        "idfa": "%idfa%"
-                      }
-                    }
-                  },
-                  "params-android": {
-                    "placementId": 16328769,
-                    "app": {
-                      "id": "com.biwenger.app",
-                      "device_id": {
-                        "aaid": "%aaid%"
-                      }
-                    }
                   }
                 },
                 {
@@ -1827,45 +1483,11 @@
                   }
                 },
                 {
-                  "name": "rubicon",
-                  "type": "prebid",
-                  "params": {
-                    "accountId": "9778",
-                    "siteId": "184214",
-                    "zoneId": "898192"
-                  }
-                },
-                {
                   "name": "tam",
                   "type": "amazon",
                   "params": {
                     "pubID": "3226",
                     "slotName": "7811748/%blockName%"
-                  }
-                },
-                {
-                  "name": "criteo",
-                  "type": "prebid",
-                  "params": {
-                    "networkId": 9160,
-                    "publisherSubId": "%blockNamePart2%-mpu2"
-                  }
-                },
-                {
-                  "name": "equativ",
-                  "type": "prebid",
-                  "params": {
-                    "siteId": 742802,
-                    "pageId": 2134681,
-                    "formatId": 140982
-                  }
-                },
-                {
-                  "name": "richaudience",
-                  "type": "prebid",
-                  "params": {
-                    "pid": "16lWdaGMzz",
-                    "supplyType": "site"
                   }
                 }
               ],
@@ -1873,15 +1495,15 @@
                 "country": [
                   "ES"
                 ]
-              },
-              "name": "pbs mpu2",
-              "targeting": {
-                "pos": "mpu2",
-                "pbskey": "biwenger_%competition%"
               }
             },
             "footer": {
               "type": "gpt",
+              "name": "pbs mpu3",
+              "targeting": {
+                "pos": "mpu3",
+                "pbskey": "biwenger_%competition%"
+              },
               "block": "/7811748/biwenger_euroliga_mob/%section%",
               "block_android": "/7811748/biwenger_euroliga_app/android/%section%",
               "block_ios": "/7811748/biwenger_euroliga_app/iphone/%section%",
@@ -1892,13 +1514,6 @@
                   "name": "nexx360",
                   "params": {
                     "tagId": "1a686alv"
-                  }
-                },
-                {
-                  "type": "prebid",
-                  "name": "appnexus",
-                  "params": {
-                    "placementId": 16328765
                   }
                 },
                 {
@@ -1949,45 +1564,11 @@
                   }
                 },
                 {
-                  "name": "rubicon",
-                  "type": "prebid",
-                  "params": {
-                    "accountId": "9778",
-                    "siteId": "184214",
-                    "zoneId": "898192"
-                  }
-                },
-                {
                   "name": "tam",
                   "type": "amazon",
                   "params": {
                     "pubID": "3226",
                     "slotName": "7811748/%blockName%"
-                  }
-                },
-                {
-                  "name": "criteo",
-                  "type": "prebid",
-                  "params": {
-                    "networkId": 9160,
-                    "publisherSubId": "%blockNamePart2%-mpu3"
-                  }
-                },
-                {
-                  "name": "equativ",
-                  "type": "prebid",
-                  "params": {
-                    "siteId": 742802,
-                    "pageId": 2134681,
-                    "formatId": 140982
-                  }
-                },
-                {
-                  "name": "richaudience",
-                  "type": "prebid",
-                  "params": {
-                    "pid": "16lWdaGMzz",
-                    "supplyType": "site"
                   }
                 }
               ],
@@ -1995,11 +1576,6 @@
                 "country": [
                   "ES"
                 ]
-              },
-              "name": "pbs mpu3",
-              "targeting": {
-                "pos": "mpu3",
-                "pbskey": "biwenger_%competition%"
               }
             }
           }
@@ -2034,6 +1610,11 @@
           },
           "header": {
             "type": "gpt",
+            "name": "pbs mldb2",
+            "targeting": {
+              "pos": "mldb2",
+              "pbskey": "biwenger_%competition%"
+            },
             "block": "/7811748/biwenger_mob/%section%",
             "block_android": "/7811748/biwenger_app/android/%section%",
             "block_ios": "/7811748/biwenger_app/iphone/%section%",
@@ -2045,13 +1626,6 @@
                 "name": "nexx360",
                 "params": {
                   "tagId": "q0hhosff"
-                }
-              },
-              {
-                "type": "prebid",
-                "name": "appnexus",
-                "params": {
-                  "placementId": 16328769
                 }
               },
               {
@@ -2072,13 +1646,6 @@
               },
               {
                 "type": "prebid",
-                "name": "ix",
-                "params": {
-                  "siteId": "611885"
-                }
-              },
-              {
-                "type": "prebid",
                 "name": "adagio",
                 "params": {
                   "organizationId": "1147",
@@ -2090,56 +1657,22 @@
                 }
               },
               {
-                "name": "rubicon",
-                "type": "prebid",
-                "params": {
-                  "accountId": "9778",
-                  "siteId": "184214",
-                  "zoneId": "898192"
-                }
-              },
-              {
                 "name": "tam",
                 "type": "amazon",
                 "params": {
                   "pubID": "3226",
                   "slotName": "7811748/%blockName%"
                 }
-              },
-              {
-                "name": "criteo",
-                "type": "prebid",
-                "params": {
-                  "networkId": 9160,
-                  "publisherSubId": "%blockNamePart2%-mldb2"
-                }
-              },
-              {
-                "name": "equativ",
-                "type": "prebid",
-                "params": {
-                  "siteId": 742802,
-                  "pageId": 2134681,
-                  "formatId": 140982
-                }
-              },
-              {
-                "name": "richaudience",
-                "type": "prebid",
-                "params": {
-                  "pid": "7KEsFCDARy",
-                  "supplyType": "site"
-                }
               }
-            ],
-            "name": "pbs mldb2",
-            "targeting": {
-              "pos": "mldb2",
-              "pbskey": "biwenger_%competition%"
-            }
+            ]
           },
           "content": {
             "type": "gpt",
+            "name": "pbs mpu1",
+            "targeting": {
+              "pos": "mpu1",
+              "pbskey": "biwenger_%competition%"
+            },
             "block": "/7811748/biwenger_mob/%section%",
             "block_android": "/7811748/biwenger_app/android/%section%",
             "block_ios": "/7811748/biwenger_app/iphone/%section%",
@@ -2150,39 +1683,6 @@
                 "name": "nexx360",
                 "params": {
                   "tagId": "q0hhosff"
-                }
-              },
-              {
-                "type": "prebid",
-                "name": "aps",
-                "impressionRate": 2,
-                "params": {
-                  "accountID": "3226"
-                }
-              },
-              {
-                "type": "prebid",
-                "name": "appnexus",
-                "params": {
-                  "placementId": 16328765
-                },
-                "params-ios": {
-                  "placementId": 16328765,
-                  "app": {
-                    "id": "D565ZLLXHC.com.ideatic.comuniame",
-                    "device_id": {
-                      "idfa": "%idfa%"
-                    }
-                  }
-                },
-                "params-android": {
-                  "placementId": 16328765,
-                  "app": {
-                    "id": "com.biwenger.app",
-                    "device_id": {
-                      "aaid": "%aaid%"
-                    }
-                  }
                 }
               },
               {
@@ -2247,13 +1747,6 @@
               },
               {
                 "type": "prebid",
-                "name": "ix",
-                "params": {
-                  "siteId": "611881"
-                }
-              },
-              {
-                "type": "prebid",
                 "name": "adagio",
                 "params": {
                   "organizationId": "1147",
@@ -2265,56 +1758,22 @@
                 }
               },
               {
-                "name": "rubicon",
-                "type": "prebid",
-                "params": {
-                  "accountId": "9778",
-                  "siteId": "184214",
-                  "zoneId": "898192"
-                }
-              },
-              {
                 "name": "tam",
                 "type": "amazon",
                 "params": {
                   "pubID": "3226",
                   "slotName": "7811748/%blockName%"
                 }
-              },
-              {
-                "name": "criteo",
-                "type": "prebid",
-                "params": {
-                  "networkId": 9160,
-                  "publisherSubId": "%blockNamePart2%-mpu1"
-                }
-              },
-              {
-                "name": "equativ",
-                "type": "prebid",
-                "params": {
-                  "siteId": 742802,
-                  "pageId": 2134681,
-                  "formatId": 140982
-                }
-              },
-              {
-                "name": "richaudience",
-                "type": "prebid",
-                "params": {
-                  "pid": "16lWdaGMzz",
-                  "supplyType": "site"
-                }
               }
-            ],
-            "name": "pbs mpu1",
-            "targeting": {
-              "pos": "mpu1",
-              "pbskey": "biwenger_%competition%"
-            }
+            ]
           },
           "subcontent": {
             "type": "gpt",
+            "name": "pbs mpu2",
+            "targeting": {
+              "pos": "mpu2",
+              "pbskey": "biwenger_%competition%"
+            },
             "block": "/7811748/biwenger_mob/%section%",
             "block_android": "/7811748/biwenger_app/android/%section%",
             "block_ios": "/7811748/biwenger_app/iphone/%section%",
@@ -2325,31 +1784,6 @@
                 "name": "nexx360",
                 "params": {
                   "tagId": "q0hhosff"
-                }
-              },
-              {
-                "type": "prebid",
-                "name": "appnexus",
-                "params": {
-                  "placementId": 16328769
-                },
-                "params-ios": {
-                  "placementId": 16328769,
-                  "app": {
-                    "id": "D565ZLLXHC.com.ideatic.comuniame",
-                    "device_id": {
-                      "idfa": "%idfa%"
-                    }
-                  }
-                },
-                "params-android": {
-                  "placementId": 16328769,
-                  "app": {
-                    "id": "com.biwenger.app",
-                    "device_id": {
-                      "aaid": "%aaid%"
-                    }
-                  }
                 }
               },
               {
@@ -2425,56 +1859,22 @@
                 }
               },
               {
-                "name": "rubicon",
-                "type": "prebid",
-                "params": {
-                  "accountId": "9778",
-                  "siteId": "184214",
-                  "zoneId": "898192"
-                }
-              },
-              {
                 "name": "tam",
                 "type": "amazon",
                 "params": {
                   "pubID": "3226",
                   "slotName": "7811748/%blockName%"
                 }
-              },
-              {
-                "name": "criteo",
-                "type": "prebid",
-                "params": {
-                  "networkId": 9160,
-                  "publisherSubId": "%blockNamePart2%-mpu2"
-                }
-              },
-              {
-                "name": "equativ",
-                "type": "prebid",
-                "params": {
-                  "siteId": 742802,
-                  "pageId": 2134681,
-                  "formatId": 140982
-                }
-              },
-              {
-                "name": "richaudience",
-                "type": "prebid",
-                "params": {
-                  "pid": "16lWdaGMzz",
-                  "supplyType": "site"
-                }
               }
-            ],
-            "name": "pbs mpu2",
-            "targeting": {
-              "pos": "mpu2",
-              "pbskey": "biwenger_%competition%"
-            }
+            ]
           },
           "footer": {
             "type": "gpt",
+            "name": "pbs mpu3",
+            "targeting": {
+              "pos": "mpu3",
+              "pbskey": "biwenger_%competition%"
+            },
             "block": "/7811748/biwenger_mob/%section%",
             "block_android": "/7811748/biwenger_app/android/%section%",
             "block_ios": "/7811748/biwenger_app/iphone/%section%",
@@ -2485,13 +1885,6 @@
                 "name": "nexx360",
                 "params": {
                   "tagId": "1a686alv"
-                }
-              },
-              {
-                "type": "prebid",
-                "name": "appnexus",
-                "params": {
-                  "placementId": 16328765
                 }
               },
               {
@@ -2542,81 +1935,33 @@
                 }
               },
               {
-                "name": "rubicon",
-                "type": "prebid",
-                "params": {
-                  "accountId": "9778",
-                  "siteId": "184214",
-                  "zoneId": "898192"
-                }
-              },
-              {
                 "name": "tam",
                 "type": "amazon",
                 "params": {
                   "pubID": "3226",
                   "slotName": "7811748/%blockName%"
                 }
-              },
-              {
-                "name": "criteo",
-                "type": "prebid",
-                "params": {
-                  "networkId": 9160,
-                  "publisherSubId": "%blockNamePart2%-mpu3"
-                }
-              },
-              {
-                "name": "equativ",
-                "type": "prebid",
-                "params": {
-                  "siteId": 742802,
-                  "pageId": 2134681,
-                  "formatId": 140982
-                }
-              },
-              {
-                "name": "richaudience",
-                "type": "prebid",
-                "params": {
-                  "pid": "16lWdaGMzz",
-                  "supplyType": "site"
-                }
               }
-            ],
-            "name": "pbs mpu3",
-            "targeting": {
-              "pos": "mpu3",
-              "pbskey": "biwenger_%competition%"
-            }
+            ]
           }
         },
         "desktop": {
           "header": {
             "type": "gpt",
+            "name": "pbs ldb1",
+            "targeting": {
+              "pos": "ldb1",
+              "pbskey": "biwenger_%competition%"
+            },
             "block": "/7811748/biwenger_web/%section%",
             "sizes": "[[970,90], [728,90]]",
             "bidders": [
-              {
-                "type": "prebid",
-                "name": "appnexus",
-                "params": {
-                  "placementId": 16328688
-                }
-              },
               {
                 "type": "prebid",
                 "name": "pubmatic",
                 "params": {
                   "publisherId": "161794",
                   "adSlot": "4439965"
-                }
-              },
-              {
-                "type": "prebid",
-                "name": "ix",
-                "params": {
-                  "siteId": "611875"
                 }
               },
               {
@@ -2628,103 +1973,45 @@
                 }
               },
               {
-                "name": "rubicon",
-                "type": "prebid",
-                "params": {
-                  "accountId": "9778",
-                  "siteId": "184214",
-                  "zoneId": "898192"
-                }
-              },
-              {
                 "name": "tam",
                 "type": "amazon",
                 "params": {
                   "pubID": "3226",
                   "slotName": "7811748/%blockName%"
                 }
-              },
-              {
-                "name": "criteo",
-                "type": "prebid",
-                "params": {
-                  "networkId": 9160,
-                  "publisherSubId": "%blockNamePart2%-ldb1"
-                }
-              },
-              {
-                "name": "equativ",
-                "type": "prebid",
-                "params": {
-                  "siteId": 742802,
-                  "pageId": 2134681,
-                  "formatId": 140980
-                }
-              },
-              {
-                "name": "richaudience",
-                "type": "prebid",
-                "params": {
-                  "pid": "7KEsFCDARy",
-                  "supplyType": "site"
-                }
               }
-            ],
-            "name": "pbs ldb1",
-            "targeting": {
-              "pos": "ldb1",
-              "pbskey": "biwenger_%competition%"
-            }
+            ]
           },
           "content": {
             "type": "gpt",
-            "block": "/7811748/biwenger_web/%section%",
-            "sizes": "[[1,1]]",
             "name": "pbs nstd1",
             "targeting": {
               "pos": "nstd1",
               "pbskey": "biwenger_%competition%"
             },
+            "block": "/7811748/biwenger_web/%section%",
+            "sizes": "[[1,1]]",
             "bidders": [
-              {
-                "name": "rubicon",
-                "type": "prebid",
-                "params": {
-                  "accountId": "9778",
-                  "siteId": "184214",
-                  "zoneId": "898192"
-                }
-              },
               {
                 "name": "tam",
                 "type": "amazon",
                 "params": {
                   "pubID": "3226",
                   "slotName": "7811748/%blockName%"
-                }
-              },
-              {
-                "name": "criteo",
-                "type": "prebid",
-                "params": {
-                  "networkId": 9160,
-                  "publisherSubId": "%blockNamePart2%-nstd1"
                 }
               }
             ]
           },
           "footer": {
             "type": "gpt",
+            "name": "pbs ldb3",
+            "targeting": {
+              "pos": "ldb3",
+              "pbskey": "biwenger_%competition%"
+            },
             "block": "/7811748/biwenger_web/%section%",
             "sizes": "[[970,90],[970,250],[728,90]]",
             "bidders": [
-              {
-                "type": "prebid",
-                "name": "appnexus",
-                "params": {
-                  "placementId": 16328688
-                }
-              },
               {
                 "type": "prebid",
                 "name": "pubmatic",
@@ -2742,56 +2029,22 @@
                 }
               },
               {
-                "name": "rubicon",
-                "type": "prebid",
-                "params": {
-                  "accountId": "9778",
-                  "siteId": "184214",
-                  "zoneId": "898192"
-                }
-              },
-              {
                 "name": "tam",
                 "type": "amazon",
                 "params": {
                   "pubID": "3226",
                   "slotName": "7811748/%blockName%"
                 }
-              },
-              {
-                "name": "criteo",
-                "type": "prebid",
-                "params": {
-                  "networkId": 9160,
-                  "publisherSubId": "%blockNamePart2%-ldb3"
-                }
-              },
-              {
-                "name": "equativ",
-                "type": "prebid",
-                "params": {
-                  "siteId": 742802,
-                  "pageId": 2134681,
-                  "formatId": 140980
-                }
-              },
-              {
-                "name": "richaudience",
-                "type": "prebid",
-                "params": {
-                  "pid": "7KEsFCDARy",
-                  "supplyType": "site"
-                }
               }
-            ],
-            "name": "pbs ldb3",
-            "targeting": {
-              "pos": "ldb3",
-              "pbskey": "biwenger_%competition%"
-            }
+            ]
           },
           "sidebar-right": {
             "type": "gpt",
+            "name": "pbs sky2",
+            "targeting": {
+              "pos": "sky2",
+              "pbskey": "biwenger_%competition%"
+            },
             "block": "/7811748/biwenger_web/%section%",
             "sizes": [
               "[[120,600], [160,600], [120,1000], [160,1000]]",
@@ -2807,24 +2060,10 @@
               },
               {
                 "type": "prebid",
-                "name": "appnexus",
-                "params": {
-                  "placementId": 16328682
-                }
-              },
-              {
-                "type": "prebid",
                 "name": "pubmatic",
                 "params": {
                   "publisherId": "161794",
                   "adSlot": "4439966"
-                }
-              },
-              {
-                "type": "prebid",
-                "name": "ix",
-                "params": {
-                  "siteId": "611875"
                 }
               },
               {
@@ -2836,56 +2075,22 @@
                 }
               },
               {
-                "name": "rubicon",
-                "type": "prebid",
-                "params": {
-                  "accountId": "9778",
-                  "siteId": "184214",
-                  "zoneId": "898192"
-                }
-              },
-              {
                 "name": "tam",
                 "type": "amazon",
                 "params": {
                   "pubID": "3226",
                   "slotName": "7811748/%blockName%"
                 }
-              },
-              {
-                "name": "criteo",
-                "type": "prebid",
-                "params": {
-                  "networkId": 9160,
-                  "publisherSubId": "%blockNamePart2%-sky2"
-                }
-              },
-              {
-                "name": "equativ",
-                "type": "prebid",
-                "params": {
-                  "siteId": 742802,
-                  "pageId": 2134681,
-                  "formatId": 140981
-                }
-              },
-              {
-                "name": "richaudience",
-                "type": "prebid",
-                "params": {
-                  "pid": "16lWdaGMzz",
-                  "supplyType": "site"
-                }
               }
-            ],
-            "name": "pbs sky2",
-            "targeting": {
-              "pos": "sky2",
-              "pbskey": "biwenger_%competition%"
-            }
+            ]
           },
           "sidebar-left": {
             "type": "gpt",
+            "name": "pbs sky1",
+            "targeting": {
+              "pos": "sky1",
+              "pbskey": "biwenger_%competition%"
+            },
             "block": "/7811748/biwenger_web/%section%",
             "sizes": [
               "[[120,600], [160,600], [120,1000], [160,1000]]",
@@ -2901,33 +2106,10 @@
               },
               {
                 "type": "prebid",
-                "name": "appnexus",
-                "params": {
-                  "placementId": 16328682
-                }
-              },
-              {
-                "type": "prebid",
-                "name": "ix",
-                "params": {
-                  "siteId": "611875"
-                }
-              },
-              {
-                "type": "prebid",
                 "name": "yieldlove",
                 "params": {
                   "pid": 32954,
                   "rid": "biwenger.as.com"
-                }
-              },
-              {
-                "name": "rubicon",
-                "type": "prebid",
-                "params": {
-                  "accountId": "9778",
-                  "siteId": "184214",
-                  "zoneId": "898192"
                 }
               },
               {
@@ -2937,38 +2119,8 @@
                   "pubID": "3226",
                   "slotName": "7811748/%blockName%"
                 }
-              },
-              {
-                "name": "criteo",
-                "type": "prebid",
-                "params": {
-                  "networkId": 9160,
-                  "publisherSubId": "%blockNamePart2%-sky1"
-                }
-              },
-              {
-                "name": "equativ",
-                "type": "prebid",
-                "params": {
-                  "siteId": 742802,
-                  "pageId": 2134681,
-                  "formatId": 140981
-                }
-              },
-              {
-                "name": "richaudience",
-                "type": "prebid",
-                "params": {
-                  "pid": "16lWdaGMzz",
-                  "supplyType": "site"
-                }
               }
-            ],
-            "name": "pbs sky1",
-            "targeting": {
-              "pos": "sky1",
-              "pbskey": "biwenger_%competition%"
-            }
+            ]
           }
         },
         "android": {

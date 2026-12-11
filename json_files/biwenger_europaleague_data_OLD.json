@@ -1003,8 +1003,8 @@
         "nextGames": []
       }
     },
-    "update": 1796961610,
-    "etag": 50877147
+    "update": 1797048010,
+    "etag": 1065978672
   },
   "meta": {
     "config": {
@@ -3076,14 +3076,12 @@
           "internalFlow": true
         },
         "prebid": {
-          "sandbox": true,
           "renderer": {
-            "pubmatic": "safeRendering"
-          },
-          "touchGuardNetworks": [
-            "inmobi",
-            "pubmatic"
-          ]
+            "pubmatic": "safeRendering",
+            "tappx": "safeRendering",
+            "yieldlove": "safeRendering",
+            "default": "sandbox"
+          }
         },
         "grounds": {
           "world-cup": "world_cup",
