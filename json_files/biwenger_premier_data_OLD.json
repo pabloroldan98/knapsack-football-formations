@@ -135,7 +135,7 @@
           "id": 4952,
           "name": "Round 15",
           "short": "R15",
-          "status": "pending"
+          "status": "active"
         },
         {
           "id": 4953,
@@ -287,204 +287,59 @@
         "id": 4952,
         "name": "Round 15",
         "short": "R15",
-        "status": "pending",
-        "start": 1797087600,
+        "status": "active",
         "end": 1797354000,
         "type": "round",
         "games": [
           {
             "id": 51233,
             "date": 1797087600,
-            "status": "preview",
+            "status": "break",
             "home": {
               "id": 414,
               "name": "Fulham",
               "slug": "fulham",
-              "score": null,
-              "difficulty": {
-                "rating": 73,
-                "standings": [
-                  75,
-                  35
-                ],
-                "homeAway": [
-                  64,
-                  20
-                ],
-                "form": [
-                  60,
-                  25
-                ],
-                "goalDiff": [
-                  94,
-                  20
-                ]
-              },
-              "record": {
-                "won": 2,
-                "lost": 5,
-                "tied": 7
-              }
+              "score": 0
             },
             "away": {
               "id": 591,
               "name": "Brentford FC",
               "slug": "brentford-fc",
-              "score": null,
-              "difficulty": {
-                "rating": 26,
-                "standings": [
-                  22,
-                  35
-                ],
-                "homeAway": [
-                  29,
-                  20
-                ],
-                "form": [
-                  30,
-                  25
-                ],
-                "goalDiff": [
-                  26,
-                  20
-                ]
-              },
-              "record": {
-                "won": 5,
-                "lost": 2,
-                "tied": 7
-              }
+              "score": 2
             }
           },
           {
             "id": 51235,
             "date": 1797087600,
-            "status": "preview",
+            "status": "break",
             "home": {
               "id": 704,
               "name": "Ipswich Town",
               "slug": "ipswich-town",
-              "score": null,
-              "difficulty": {
-                "rating": 60,
-                "standings": [
-                  51,
-                  35
-                ],
-                "homeAway": [
-                  66,
-                  20
-                ],
-                "form": [
-                  71,
-                  25
-                ],
-                "goalDiff": [
-                  57,
-                  20
-                ]
-              },
-              "record": {
-                "won": 3,
-                "lost": 8,
-                "tied": 3
-              }
+              "score": 0
             },
             "away": {
               "id": 269,
               "name": "Newcastle",
               "slug": "newcastle",
-              "score": null,
-              "difficulty": {
-                "rating": 21,
-                "standings": [
-                  24,
-                  35
-                ],
-                "homeAway": [
-                  29,
-                  20
-                ],
-                "form": [
-                  9,
-                  25
-                ],
-                "goalDiff": [
-                  23,
-                  20
-                ]
-              },
-              "record": {
-                "won": 5,
-                "lost": 5,
-                "tied": 4
-              }
+              "score": 3
             }
           },
           {
             "id": 51236,
             "date": 1797087600,
-            "status": "preview",
+            "status": "break",
             "home": {
               "id": 105,
               "name": "Liverpool",
               "slug": "liverpool-fc",
-              "score": null,
-              "difficulty": {
-                "rating": 63,
-                "standings": [
-                  65,
-                  35
-                ],
-                "homeAway": [
-                  54,
-                  20
-                ],
-                "form": [
-                  67,
-                  25
-                ],
-                "goalDiff": [
-                  65,
-                  20
-                ]
-              },
-              "record": {
-                "won": 7,
-                "lost": 3,
-                "tied": 4
-              }
+              "score": 0
             },
             "away": {
               "id": 477,
               "name": "Leeds United",
               "slug": "leeds-united",
-              "score": null,
-              "difficulty": {
-                "rating": 65,
-                "standings": [
-                  76,
-                  35
-                ],
-                "homeAway": [
-                  59,
-                  20
-                ],
-                "form": [
-                  56,
-                  25
-                ],
-                "goalDiff": [
-                  61,
-                  20
-                ]
-              },
-              "record": {
-                "won": 6,
-                "lost": 3,
-                "tied": 5
-              }
+              "score": 0
             }
           },
           {
@@ -945,8 +800,7 @@
         ],
         "pool": {
           "id": 649050
-        },
-        "probableLineups": true
+        }
       }
     ],
     "players": {
@@ -3595,9 +3449,8 @@
         "price": 4640000,
         "fantasyPrice": 100000000,
         "number": 18,
-        "status": "injured",
+        "status": "ok",
         "priceIncrement": -40000,
-        "statusInfo": "Groin injury. Estimated return: Early December.",
         "fitness": [
           "injured",
           "injured",
@@ -3610,8 +3463,7 @@
         "playedAway": 4,
         "pointsHome": 17,
         "pointsAway": 27,
-        "pointsLastSeason": 178,
-        "statusChange": 1795791609
+        "pointsLastSeason": 178
       },
       "24537": {
         "id": 24537,
@@ -15314,16 +15166,16 @@
         "slug": "liverpool-fc",
         "nextGames": [
           {
-            "id": 51236,
-            "date": 1797087600,
+            "id": 51245,
+            "date": 1797701400,
             "home": {
               "id": 105
             },
             "away": {
-              "id": 477
+              "id": 94
             },
             "round": {
-              "id": 4952
+              "id": 4953
             }
           }
         ]
@@ -15434,16 +15286,16 @@
         "slug": "newcastle",
         "nextGames": [
           {
-            "id": 51235,
-            "date": 1797087600,
+            "id": 51241,
+            "date": 1797683400,
             "home": {
-              "id": 704
+              "id": 591
             },
             "away": {
               "id": 269
             },
             "round": {
-              "id": 4952
+              "id": 4953
             }
           }
         ]
@@ -15474,16 +15326,16 @@
         "slug": "fulham",
         "nextGames": [
           {
-            "id": 51233,
-            "date": 1797087600,
+            "id": 51244,
+            "date": 1797692400,
             "home": {
-              "id": 414
+              "id": 477
             },
             "away": {
-              "id": 591
+              "id": 414
             },
             "round": {
-              "id": 4952
+              "id": 4953
             }
           }
         ]
@@ -15514,16 +15366,16 @@
         "slug": "leeds-united",
         "nextGames": [
           {
-            "id": 51236,
-            "date": 1797087600,
+            "id": 51244,
+            "date": 1797692400,
             "home": {
-              "id": 105
-            },
-            "away": {
               "id": 477
             },
+            "away": {
+              "id": 414
+            },
             "round": {
-              "id": 4952
+              "id": 4953
             }
           }
         ]
@@ -15534,16 +15386,16 @@
         "slug": "brentford-fc",
         "nextGames": [
           {
-            "id": 51233,
-            "date": 1797087600,
+            "id": 51241,
+            "date": 1797683400,
             "home": {
-              "id": 414
-            },
-            "away": {
               "id": 591
             },
+            "away": {
+              "id": 269
+            },
             "round": {
-              "id": 4952
+              "id": 4953
             }
           }
         ]
@@ -15574,16 +15426,16 @@
         "slug": "ipswich-town",
         "nextGames": [
           {
-            "id": 51235,
-            "date": 1797087600,
+            "id": 51242,
+            "date": 1797775200,
             "home": {
-              "id": 704
+              "id": 270
             },
             "away": {
-              "id": 269
+              "id": 704
             },
             "round": {
-              "id": 4952
+              "id": 4953
             }
           }
         ]
@@ -15610,7 +15462,7 @@
       }
     },
     "update": 1797138010,
-    "etag": 3178793965
+    "etag": 534957503
   },
   "meta": {
     "config": {
