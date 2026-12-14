@@ -358,71 +358,6 @@
         "type": "round",
         "games": [
           {
-            "id": 50859,
-            "date": 1797166800,
-            "status": "preview",
-            "home": {
-              "id": 2,
-              "name": "Atlético",
-              "slug": "atletico",
-              "score": null,
-              "difficulty": {
-                "rating": 36,
-                "standings": [
-                  23,
-                  35
-                ],
-                "homeAway": [
-                  35,
-                  20
-                ],
-                "form": [
-                  65,
-                  25
-                ],
-                "goalDiff": [
-                  23,
-                  20
-                ]
-              },
-              "record": {
-                "won": 11,
-                "lost": 4,
-                "tied": 1
-              }
-            },
-            "away": {
-              "id": 18,
-              "name": "Valencia",
-              "slug": "valencia",
-              "score": null,
-              "difficulty": {
-                "rating": 63,
-                "standings": [
-                  86,
-                  35
-                ],
-                "homeAway": [
-                  53,
-                  20
-                ],
-                "form": [
-                  39,
-                  25
-                ],
-                "goalDiff": [
-                  65,
-                  20
-                ]
-              },
-              "record": {
-                "won": 4,
-                "lost": 7,
-                "tied": 4
-              }
-            }
-          },
-          {
             "id": 50861,
             "date": 1797174900,
             "status": "preview",
@@ -485,6 +420,23 @@
                 "lost": 4,
                 "tied": 5
               }
+            }
+          },
+          {
+            "id": 50859,
+            "date": 1797166800,
+            "status": "finished",
+            "home": {
+              "id": 2,
+              "name": "Atlético",
+              "slug": "atletico",
+              "score": 2
+            },
+            "away": {
+              "id": 18,
+              "name": "Valencia",
+              "slug": "valencia",
+              "score": 2
             }
           },
           {
@@ -885,9 +837,9 @@
         "price": 1300000,
         "fantasyPrice": 69000000,
         "number": 9,
-        "status": "injured",
+        "status": "doubt",
         "priceIncrement": -10000,
-        "statusInfo": "Muscle injury in the right leg. Estimated return: Mid-December.",
+        "statusInfo": "Muscle injury in the right leg.",
         "iconHero": "i/p/hero/24576.png",
         "fitness": [
           "injured",
@@ -902,7 +854,7 @@
         "pointsHome": 0,
         "pointsAway": 6,
         "pointsLastSeason": 123,
-        "statusChange": 1797008734
+        "statusChange": 1797170404
       },
       "6226": {
         "id": 6226,
@@ -2019,7 +1971,7 @@
         "statusInfo": "Muscle injury to the hamstrings in the right leg. Estimated return: Undetermined.",
         "fitness": [
           "injured",
-          null,
+          "injured",
           0,
           null,
           null
@@ -3374,8 +3326,9 @@
         "price": 470000,
         "fantasyPrice": 26000000,
         "number": 6,
-        "status": "ok",
+        "status": "doubt",
         "priceIncrement": 0,
+        "statusInfo": "Muscle discomfort.",
         "fitness": [
           2,
           null,
@@ -3388,7 +3341,8 @@
         "playedAway": 3,
         "pointsHome": 8,
         "pointsAway": 10,
-        "pointsLastSeason": 124
+        "pointsLastSeason": 124,
+        "statusChange": 1797159860
       },
       "40911": {
         "id": 40911,
@@ -4876,7 +4830,7 @@
         "number": 16,
         "status": "injured",
         "priceIncrement": 0,
-        "statusInfo": "Torn anterior cruciate ligament in the right knee. Estimated return: Mid-December.",
+        "statusInfo": "Torn anterior cruciate ligament in the right knee. Estimated return: Early January.",
         "iconHero": "i/p/hero/27994.png",
         "fitness": [
           "injured",
@@ -6983,10 +6937,10 @@
         "status": "ok",
         "priceIncrement": -10000,
         "fitness": [
+          -6,
           0,
           9,
           0,
-          null,
           null
         ],
         "points": 25,
@@ -7749,24 +7703,22 @@
         "price": 12690000,
         "fantasyPrice": 105000000,
         "number": 19,
-        "status": "injured",
+        "status": "ok",
         "priceIncrement": -20000,
-        "statusInfo": "Foot injury. Estimated return: Mid-December.",
         "iconHero": "i/p/hero/34557.png",
         "fitness": [
+          null,
           2,
           2,
           9,
-          6,
-          -2
+          6
         ],
         "points": 46,
         "playedHome": 5,
         "playedAway": 7,
         "pointsHome": 13,
         "pointsAway": 33,
-        "pointsLastSeason": 70,
-        "statusChange": 1797080408
+        "pointsLastSeason": 70
       },
       "41262": {
         "id": 41262,
@@ -8099,9 +8051,9 @@
         "price": 480000,
         "fantasyPrice": 20000000,
         "number": 22,
-        "status": "doubt",
+        "status": "injured",
         "priceIncrement": -10000,
-        "statusInfo": "Moderate injury to the hamstring muscles of the right leg.",
+        "statusInfo": "Moderate injury to the hamstring muscles in the right leg. Estimated return: Early January.",
         "fitness": [
           "doubt",
           "injured",
@@ -8115,7 +8067,7 @@
         "pointsHome": 16,
         "pointsAway": 14,
         "pointsLastSeason": 103,
-        "statusChange": 1797091210
+        "statusChange": 1797159853
       },
       "37817": {
         "id": 37817,
@@ -8179,9 +8131,9 @@
         "price": 340000,
         "fantasyPrice": 17000000,
         "number": 21,
-        "status": "injured",
+        "status": "doubt",
         "priceIncrement": 0,
-        "statusInfo": "Injury to the adductor muscles in his right leg. Estimated return: Mid-December.",
+        "statusInfo": "An injury to the adductor muscles in his right leg.",
         "fitness": [
           "doubt",
           "doubt",
@@ -8195,7 +8147,7 @@
         "pointsHome": 4,
         "pointsAway": 2,
         "pointsLastSeason": 48,
-        "statusChange": 1796918410
+        "statusChange": 1797170408
       },
       "34149": {
         "id": 34149,
@@ -8968,7 +8920,7 @@
         "number": 7,
         "status": "injured",
         "priceIncrement": 0,
-        "statusInfo": "Surgery on the patellar tendon. Estimated return: Mid-November.",
+        "statusInfo": "Surgery on the patellar tendon. Estimated return: Undetermined.",
         "iconHero": "i/p/hero/832.png",
         "fitness": [
           "injured",
@@ -9175,11 +9127,11 @@
         "price": 200000,
         "fantasyPrice": 17000000,
         "number": 25,
-        "status": "injured",
+        "status": "doubt",
         "priceIncrement": 0,
-        "statusInfo": "Knee discomfort. Estimated return: Mid-December.",
+        "statusInfo": "Knee pain.",
         "fitness": [
-          null,
+          "doubt",
           null,
           null,
           null,
@@ -9191,7 +9143,7 @@
         "pointsHome": 0,
         "pointsAway": 0,
         "pointsLastSeason": null,
-        "statusChange": 1797080417
+        "statusChange": 1797170410
       },
       "17687": {
         "id": 17687,
@@ -9343,9 +9295,9 @@
         "price": 310000,
         "fantasyPrice": 18000000,
         "number": 17,
-        "status": "doubt",
+        "status": "injured",
         "priceIncrement": 0,
-        "statusInfo": "Adductor injury.",
+        "statusInfo": "Adductor injury. Estimated return: Late December.",
         "fitness": [
           "doubt",
           null,
@@ -9359,7 +9311,7 @@
         "pointsHome": 4,
         "pointsAway": -6,
         "pointsLastSeason": 73,
-        "statusChange": 1796587208
+        "statusChange": 1797159858
       },
       "1083": {
         "id": 1083,
@@ -9691,7 +9643,7 @@
           "injured",
           "injured",
           "injured",
-          null
+          "injured"
         ],
         "points": 1,
         "playedHome": 5,
@@ -10183,8 +10135,9 @@
         "price": 920000,
         "fantasyPrice": 36000000,
         "number": 23,
-        "status": "ok",
+        "status": "injured",
         "priceIncrement": -10000,
+        "statusInfo": "Muscle injury in his left leg. Estimated return: Undetermined.",
         "fitness": [
           2,
           2,
@@ -10197,7 +10150,8 @@
         "playedAway": 5,
         "pointsHome": 18,
         "pointsAway": 18,
-        "pointsLastSeason": null
+        "pointsLastSeason": null,
+        "statusChange": 1797159859
       },
       "26299": {
         "id": 26299,
@@ -11293,9 +11247,8 @@
         "price": 5040000,
         "fantasyPrice": 38000000,
         "number": 4,
-        "status": "doubt",
+        "status": "ok",
         "priceIncrement": -140000,
-        "statusInfo": "Muscle discomfort.",
         "fitness": [
           "injured",
           2,
@@ -11308,8 +11261,7 @@
         "playedAway": 7,
         "pointsHome": 28,
         "pointsAway": 39,
-        "pointsLastSeason": 94,
-        "statusChange": 1797145208
+        "pointsLastSeason": 94
       },
       "42802": {
         "id": 42802,
@@ -11854,10 +11806,10 @@
         "status": "ok",
         "priceIncrement": -20000,
         "fitness": [
+          -2,
           2,
           6,
           2,
-          6,
           6
         ],
         "points": 62,
@@ -12246,8 +12198,9 @@
         "price": 790000,
         "fantasyPrice": 20000000,
         "number": 4,
-        "status": "ok",
+        "status": "sanctioned",
         "priceIncrement": -10000,
+        "statusInfo": "Second yellow card.",
         "fitness": [
           -1,
           2,
@@ -12260,7 +12213,8 @@
         "playedAway": 8,
         "pointsHome": 14,
         "pointsAway": 21,
-        "pointsLastSeason": 90
+        "pointsLastSeason": 90,
+        "statusChange": 1797159859
       },
       "33871": {
         "id": 33871,
@@ -13378,9 +13332,9 @@
         "price": 360000,
         "fantasyPrice": 17000000,
         "number": 22,
-        "status": "doubt",
+        "status": "injured",
         "priceIncrement": 0,
-        "statusInfo": "Grade I muscle strain in the adductor muscle of the right leg.",
+        "statusInfo": "Grade I muscle strain in the adductor muscle of the right leg. Estimated return: Early January.",
         "fitness": [
           "injured",
           "doubt",
@@ -13394,7 +13348,7 @@
         "pointsHome": 12,
         "pointsAway": 8,
         "pointsLastSeason": 64,
-        "statusChange": 1797069611
+        "statusChange": 1797174013
       },
       "35615": {
         "id": 35615,
@@ -13877,9 +13831,8 @@
         "price": 150000,
         "fantasyPrice": 17000000,
         "number": 7,
-        "status": "injured",
+        "status": "ok",
         "priceIncrement": 0,
-        "statusInfo": "Cruciate ligament injury. Estimated return: Undetermined.",
         "fitness": [
           "injured",
           "injured",
@@ -13892,8 +13845,7 @@
         "playedAway": 0,
         "pointsHome": 0,
         "pointsAway": 0,
-        "pointsLastSeason": null,
-        "statusChange": 1794135925
+        "pointsLastSeason": null
       },
       "30493": {
         "id": 30493,
@@ -15418,16 +15370,16 @@
         "slug": "atletico",
         "nextGames": [
           {
-            "id": 50859,
-            "date": 1797166800,
+            "id": 50871,
+            "date": 1797779700,
             "home": {
-              "id": 2
+              "id": 5
             },
             "away": {
-              "id": 18
+              "id": 2
             },
             "round": {
-              "id": 4914
+              "id": 4915
             }
           }
         ]
@@ -15618,16 +15570,16 @@
         "slug": "valencia",
         "nextGames": [
           {
-            "id": 50859,
-            "date": 1797166800,
+            "id": 50878,
+            "date": 1797693300,
             "home": {
-              "id": 2
-            },
-            "away": {
               "id": 18
             },
+            "away": {
+              "id": 7
+            },
             "round": {
-              "id": 4914
+              "id": 4915
             }
           }
         ]
@@ -15794,7 +15746,7 @@
       }
     },
     "update": 1797228010,
-    "etag": 441998201
+    "etag": 3694017008
   },
   "meta": {
     "config": {
