@@ -138,7 +138,7 @@
           "id": 5034,
           "name": "Round 16",
           "short": "R16",
-          "status": "pending"
+          "status": "active"
         },
         {
           "id": 5035,
@@ -284,139 +284,42 @@
         "id": 5034,
         "name": "Round 16",
         "short": "R16",
-        "status": "pending",
-        "start": 1797615000,
+        "status": "active",
         "end": 1797868800,
         "type": "round",
         "games": [
           {
-            "id": 52091,
-            "date": 1797615000,
-            "status": "preview",
-            "home": {
-              "id": 425,
-              "name": "Frosinone",
-              "slug": "frosinone",
-              "score": null,
-              "difficulty": {
-                "rating": 83,
-                "standings": [
-                  85,
-                  35
-                ],
-                "homeAway": [
-                  100,
-                  20
-                ],
-                "form": [
-                  67,
-                  25
-                ],
-                "goalDiff": [
-                  83,
-                  20
-                ]
-              },
-              "record": {
-                "won": 8,
-                "lost": 4,
-                "tied": 3
-              }
-            },
-            "away": {
-              "id": 140,
-              "name": "Lazio",
-              "slug": "lazio",
-              "score": null,
-              "difficulty": {
-                "rating": 54,
-                "standings": [
-                  59,
-                  35
-                ],
-                "homeAway": [
-                  66,
-                  20
-                ],
-                "form": [
-                  43,
-                  25
-                ],
-                "goalDiff": [
-                  45,
-                  20
-                ]
-              },
-              "record": {
-                "won": 12,
-                "lost": 0,
-                "tied": 3
-              }
-            }
-          },
-          {
             "id": 52084,
             "date": 1797623100,
-            "status": "preview",
+            "status": "finished",
             "home": {
               "id": 470,
               "name": "Lecce",
               "slug": "lecce",
-              "score": null,
-              "difficulty": {
-                "rating": 83,
-                "standings": [
-                  91,
-                  35
-                ],
-                "homeAway": [
-                  87,
-                  20
-                ],
-                "form": [
-                  65,
-                  25
-                ],
-                "goalDiff": [
-                  89,
-                  20
-                ]
-              },
-              "record": {
-                "won": 4,
-                "lost": 10,
-                "tied": 1
-              }
+              "score": 1
             },
             "away": {
               "id": 145,
               "name": "Inter",
               "slug": "inter",
-              "score": null,
-              "difficulty": {
-                "rating": 16,
-                "standings": [
-                  22,
-                  35
-                ],
-                "homeAway": [
-                  0,
-                  20
-                ],
-                "form": [
-                  29,
-                  25
-                ],
-                "goalDiff": [
-                  4,
-                  20
-                ]
-              },
-              "record": {
-                "won": 10,
-                "lost": 1,
-                "tied": 4
-              }
+              "score": 5
+            }
+          },
+          {
+            "id": 52091,
+            "date": 1797615000,
+            "status": "finished",
+            "home": {
+              "id": 425,
+              "name": "Frosinone",
+              "slug": "frosinone",
+              "score": 2
+            },
+            "away": {
+              "id": 140,
+              "name": "Lazio",
+              "slug": "lazio",
+              "score": 6
             }
           },
           {
@@ -624,13 +527,13 @@
               "slug": "fiorentina",
               "score": null,
               "difficulty": {
-                "rating": 61,
+                "rating": 60,
                 "standings": [
                   66,
                   35
                 ],
                 "homeAway": [
-                  56,
+                  52,
                   20
                 ],
                 "form": [
@@ -654,13 +557,13 @@
               "slug": "bologna",
               "score": null,
               "difficulty": {
-                "rating": 25,
+                "rating": 27,
                 "standings": [
                   24,
                   35
                 ],
                 "homeAway": [
-                  28,
+                  36,
                   20
                 ],
                 "form": [
@@ -668,7 +571,7 @@
                   25
                 ],
                 "goalDiff": [
-                  16,
+                  18,
                   20
                 ]
               },
@@ -942,8 +845,7 @@
         ],
         "pool": {
           "id": 649319
-        },
-        "probableLineups": true
+        }
       }
     ],
     "players": {
@@ -1084,16 +986,16 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
-          null,
-          null,
-          null,
           2,
-          null
+          null,
+          null,
+          null,
+          2
         ],
-        "points": 7,
-        "playedHome": 2,
+        "points": 9,
+        "playedHome": 3,
         "playedAway": 1,
-        "pointsHome": 5,
+        "pointsHome": 7,
         "pointsAway": 2,
         "pointsLastSeason": null
       },
@@ -1110,16 +1012,16 @@
         "priceIncrement": -10000,
         "fitness": [
           3,
+          3,
           null,
           3,
-          0,
-          null
+          0
         ],
-        "points": 28,
+        "points": 31,
         "playedHome": 4,
-        "playedAway": 3,
+        "playedAway": 4,
         "pointsHome": 13,
-        "pointsAway": 15,
+        "pointsAway": 18,
         "pointsLastSeason": 128
       },
       "42440": {
@@ -1259,16 +1161,16 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          9,
           2,
           2,
-          null,
           null,
           null
         ],
-        "points": 76,
-        "playedHome": 7,
+        "points": 85,
+        "playedHome": 8,
         "playedAway": 5,
-        "pointsHome": 54,
+        "pointsHome": 63,
         "pointsAway": 22,
         "pointsLastSeason": null
       },
@@ -1309,17 +1211,17 @@
         "status": "unknown",
         "priceIncrement": -10000,
         "fitness": [
+          10,
           4,
           null,
           null,
-          1,
-          null
+          1
         ],
-        "points": 20,
+        "points": 30,
         "playedHome": 4,
-        "playedAway": 2,
+        "playedAway": 3,
         "pointsHome": 14,
-        "pointsAway": 6,
+        "pointsAway": 16,
         "pointsLastSeason": null
       },
       "10911": {
@@ -1584,16 +1486,16 @@
         "status": "ok",
         "priceIncrement": 0,
         "fitness": [
+          2,
           null,
           1,
           3,
-          1,
-          null
+          1
         ],
-        "points": 31,
-        "playedHome": 4,
+        "points": 33,
+        "playedHome": 5,
         "playedAway": 4,
-        "pointsHome": 13,
+        "pointsHome": 15,
         "pointsAway": 18,
         "pointsLastSeason": null
       },
@@ -1734,16 +1636,16 @@
         "status": "unknown",
         "priceIncrement": -10000,
         "fitness": [
+          6,
           4,
           19,
           5,
-          2,
           2
         ],
-        "points": 55,
-        "playedHome": 6,
+        "points": 61,
+        "playedHome": 7,
         "playedAway": 7,
-        "pointsHome": 36,
+        "pointsHome": 42,
         "pointsAway": 19,
         "pointsLastSeason": 80
       },
@@ -1810,10 +1712,10 @@
         "priceIncrement": -50000,
         "fitness": [
           null,
+          null,
           0,
           4,
-          4,
-          -1
+          4
         ],
         "points": 42,
         "playedHome": 6,
@@ -1834,16 +1736,16 @@
         "status": "unknown",
         "priceIncrement": -10000,
         "fitness": [
+          -2,
           null,
           3,
           null,
-          null,
-          1
+          null
         ],
-        "points": 8,
-        "playedHome": 1,
+        "points": 6,
+        "playedHome": 2,
         "playedAway": 2,
-        "pointsHome": 4,
+        "pointsHome": 2,
         "pointsAway": 4,
         "pointsLastSeason": 5
       },
@@ -1959,16 +1861,16 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          3,
           4,
           null,
           2,
-          7,
-          4
+          7
         ],
-        "points": 59,
-        "playedHome": 7,
+        "points": 62,
+        "playedHome": 8,
         "playedAway": 6,
-        "pointsHome": 31,
+        "pointsHome": 34,
         "pointsAway": 28,
         "pointsLastSeason": null
       },
@@ -2184,11 +2086,11 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          null,
           2,
           11,
           8,
-          null,
-          0
+          null
         ],
         "points": 76,
         "playedHome": 8,
@@ -2209,17 +2111,17 @@
         "status": "unknown",
         "priceIncrement": -20000,
         "fitness": [
+          11,
           5,
           3,
           null,
-          null,
-          2
+          null
         ],
-        "points": 38,
+        "points": 49,
         "playedHome": 7,
-        "playedAway": 5,
+        "playedAway": 6,
         "pointsHome": 27,
-        "pointsAway": 11,
+        "pointsAway": 22,
         "pointsLastSeason": 126
       },
       "30560": {
@@ -2234,16 +2136,16 @@
         "status": "unknown",
         "priceIncrement": 80000,
         "fitness": [
+          2,
           7,
           10,
           11,
-          2,
-          6
+          2
         ],
-        "points": 70,
-        "playedHome": 7,
+        "points": 72,
+        "playedHome": 8,
         "playedAway": 7,
-        "pointsHome": 45,
+        "pointsHome": 47,
         "pointsAway": 25,
         "pointsLastSeason": null
       },
@@ -2284,16 +2186,16 @@
         "status": "unknown",
         "priceIncrement": 20000,
         "fitness": [
+          -3,
           3,
           4,
           7,
-          5,
-          3
+          5
         ],
-        "points": 65,
-        "playedHome": 6,
+        "points": 62,
+        "playedHome": 7,
         "playedAway": 8,
-        "pointsHome": 34,
+        "pointsHome": 31,
         "pointsAway": 31,
         "pointsLastSeason": 140
       },
@@ -2634,17 +2536,17 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          19,
           14,
           7,
           8,
-          3,
-          5
+          3
         ],
-        "points": 89,
+        "points": 108,
         "playedHome": 7,
-        "playedAway": 7,
+        "playedAway": 8,
         "pointsHome": 53,
-        "pointsAway": 36,
+        "pointsAway": 55,
         "pointsLastSeason": 210
       },
       "41303": {
@@ -2709,17 +2611,17 @@
         "status": "unknown",
         "priceIncrement": 30000,
         "fitness": [
+          3,
           null,
           null,
           null,
-          -2,
-          6
+          -2
         ],
-        "points": 50,
+        "points": 53,
         "playedHome": 5,
-        "playedAway": 6,
+        "playedAway": 7,
         "pointsHome": 21,
-        "pointsAway": 29,
+        "pointsAway": 32,
         "pointsLastSeason": 177
       },
       "39053": {
@@ -2759,17 +2661,17 @@
         "status": "unknown",
         "priceIncrement": -50000,
         "fitness": [
+          6,
           2,
           null,
           null,
-          1,
-          0
+          1
         ],
-        "points": 20,
+        "points": 26,
         "playedHome": 4,
-        "playedAway": 2,
+        "playedAway": 3,
         "pointsHome": 13,
-        "pointsAway": 7,
+        "pointsAway": 13,
         "pointsLastSeason": 7
       },
       "3463": {
@@ -3162,8 +3064,8 @@
           null,
           null,
           null,
-          3,
-          5
+          null,
+          3
         ],
         "points": 71,
         "playedHome": 5,
@@ -3185,10 +3087,10 @@
         "priceIncrement": 0,
         "fitness": [
           null,
+          null,
           3,
           6,
-          3,
-          6
+          3
         ],
         "points": 87,
         "playedHome": 6,
@@ -3334,17 +3236,17 @@
         "status": "unknown",
         "priceIncrement": -10000,
         "fitness": [
+          13,
           3,
           10,
           11,
-          6,
-          14
+          6
         ],
-        "points": 119,
+        "points": 132,
         "playedHome": 8,
-        "playedAway": 7,
+        "playedAway": 8,
         "pointsHome": 59,
-        "pointsAway": 60,
+        "pointsAway": 73,
         "pointsLastSeason": null
       },
       "33479": {
@@ -3410,8 +3312,8 @@
         "priceIncrement": 0,
         "fitness": [
           null,
-          5,
           null,
+          5,
           null,
           null
         ],
@@ -3485,16 +3387,16 @@
         "priceIncrement": 0,
         "fitness": [
           3,
+          3,
           7,
           7,
-          2,
-          null
+          2
         ],
-        "points": 33,
+        "points": 36,
         "playedHome": 4,
-        "playedAway": 4,
+        "playedAway": 5,
         "pointsHome": 18,
-        "pointsAway": 15,
+        "pointsAway": 18,
         "pointsLastSeason": null
       },
       "8757": {
@@ -3612,8 +3514,8 @@
           null,
           null,
           null,
-          2,
-          4
+          null,
+          2
         ],
         "points": 32,
         "playedHome": 4,
@@ -3709,11 +3611,11 @@
         "status": "unknown",
         "priceIncrement": -20000,
         "fitness": [
+          null,
           3,
           1,
           5,
-          6,
-          null
+          6
         ],
         "points": 37,
         "playedHome": 5,
@@ -3734,16 +3636,16 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          -1,
           2,
           null,
           3,
-          2,
-          4
+          2
         ],
-        "points": 52,
-        "playedHome": 7,
+        "points": 51,
+        "playedHome": 8,
         "playedAway": 7,
-        "pointsHome": 25,
+        "pointsHome": 24,
         "pointsAway": 27,
         "pointsLastSeason": 124
       },
@@ -4234,17 +4136,17 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          10,
           5,
           5,
           7,
-          10,
-          3
+          10
         ],
-        "points": 83,
+        "points": 93,
         "playedHome": 8,
-        "playedAway": 7,
+        "playedAway": 8,
         "pointsHome": 44,
-        "pointsAway": 39,
+        "pointsAway": 49,
         "pointsLastSeason": 266
       },
       "43411": {
@@ -4259,15 +4161,15 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          0,
           2,
           3,
           null,
-          7,
-          5
+          7
         ],
         "points": 40,
         "playedHome": 7,
-        "playedAway": 2,
+        "playedAway": 3,
         "pointsHome": 30,
         "pointsAway": 10,
         "pointsLastSeason": null
@@ -4284,17 +4186,17 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          5,
           1,
           9,
           null,
-          5,
-          8
+          5
         ],
-        "points": 33,
+        "points": 38,
         "playedHome": 3,
-        "playedAway": 4,
+        "playedAway": 5,
         "pointsHome": 12,
-        "pointsAway": 21,
+        "pointsAway": 26,
         "pointsLastSeason": null
       },
       "41613": {
@@ -5059,16 +4961,16 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          3,
           null,
           null,
           null,
-          2,
-          7
+          2
         ],
-        "points": 14,
-        "playedHome": 1,
+        "points": 17,
+        "playedHome": 2,
         "playedAway": 3,
-        "pointsHome": 5,
+        "pointsHome": 8,
         "pointsAway": 9,
         "pointsLastSeason": null
       },
@@ -5159,17 +5061,17 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          18,
           null,
           2,
           6,
-          2,
-          3
+          2
         ],
-        "points": 44,
+        "points": 62,
         "playedHome": 5,
-        "playedAway": 5,
+        "playedAway": 6,
         "pointsHome": 15,
-        "pointsAway": 29,
+        "pointsAway": 47,
         "pointsLastSeason": 63
       },
       "33852": {
@@ -5184,17 +5086,17 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          12,
           3,
           17,
           3,
-          21,
-          10
+          21
         ],
-        "points": 96,
+        "points": 108,
         "playedHome": 8,
-        "playedAway": 7,
+        "playedAway": 8,
         "pointsHome": 50,
-        "pointsAway": 46,
+        "pointsAway": 58,
         "pointsLastSeason": 132
       },
       "32129": {
@@ -5209,16 +5111,16 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          -1,
           14,
           11,
           7,
-          9,
-          5
+          9
         ],
-        "points": 96,
-        "playedHome": 7,
+        "points": 95,
+        "playedHome": 8,
         "playedAway": 6,
-        "pointsHome": 47,
+        "pointsHome": 46,
         "pointsAway": 49,
         "pointsLastSeason": null
       },
@@ -5234,8 +5136,8 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
-          0,
           null,
+          0,
           null,
           null,
           null
@@ -5734,17 +5636,17 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          13,
           2,
           3,
           9,
-          13,
-          12
+          13
         ],
-        "points": 90,
+        "points": 103,
         "playedHome": 8,
-        "playedAway": 7,
+        "playedAway": 8,
         "pointsHome": 40,
-        "pointsAway": 50,
+        "pointsAway": 63,
         "pointsLastSeason": 48
       },
       "41811": {
@@ -5784,16 +5686,16 @@
         "status": "unknown",
         "priceIncrement": -10000,
         "fitness": [
+          -1,
           0,
           -2,
           4,
-          null,
-          2
+          null
         ],
-        "points": 53,
-        "playedHome": 7,
+        "points": 52,
+        "playedHome": 8,
         "playedAway": 6,
-        "pointsHome": 27,
+        "pointsHome": 26,
         "pointsAway": 26,
         "pointsLastSeason": null
       },
@@ -5809,16 +5711,16 @@
         "status": "unknown",
         "priceIncrement": -40000,
         "fitness": [
+          -2,
           0,
           -1,
           5,
-          -6,
-          6
+          -6
         ],
-        "points": 43,
-        "playedHome": 7,
+        "points": 41,
+        "playedHome": 8,
         "playedAway": 7,
-        "pointsHome": 26,
+        "pointsHome": 24,
         "pointsAway": 17,
         "pointsLastSeason": null
       },
@@ -5984,16 +5886,16 @@
         "status": "unknown",
         "priceIncrement": -140000,
         "fitness": [
+          4,
           null,
           null,
           4,
-          4,
-          3
+          4
         ],
-        "points": 91,
-        "playedHome": 7,
+        "points": 95,
+        "playedHome": 8,
         "playedAway": 6,
-        "pointsHome": 59,
+        "pointsHome": 63,
         "pointsAway": 32,
         "pointsLastSeason": null
       },
@@ -6110,8 +6012,8 @@
         "priceIncrement": 0,
         "fitness": [
           null,
-          2,
           null,
+          2,
           null,
           null
         ],
@@ -6159,16 +6061,16 @@
         "status": "unknown",
         "priceIncrement": -20000,
         "fitness": [
+          3,
           12,
           4,
           10,
-          -2,
-          10
+          -2
         ],
-        "points": 135,
-        "playedHome": 8,
+        "points": 138,
+        "playedHome": 9,
         "playedAway": 7,
-        "pointsHome": 80,
+        "pointsHome": 83,
         "pointsAway": 55,
         "pointsLastSeason": null
       },
@@ -6209,16 +6111,16 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          -1,
           4,
           -1,
           2,
-          2,
-          null
+          2
         ],
-        "points": 33,
-        "playedHome": 6,
+        "points": 32,
+        "playedHome": 7,
         "playedAway": 6,
-        "pointsHome": 19,
+        "pointsHome": 18,
         "pointsAway": 14,
         "pointsLastSeason": null
       },
@@ -6384,17 +6286,17 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          17,
           6,
           10,
           14,
-          4,
-          6
+          4
         ],
-        "points": 108,
+        "points": 125,
         "playedHome": 8,
-        "playedAway": 7,
+        "playedAway": 8,
         "pointsHome": 53,
-        "pointsAway": 55,
+        "pointsAway": 72,
         "pointsLastSeason": 129
       },
       "42594": {
@@ -6459,15 +6361,15 @@
         "status": "unknown",
         "priceIncrement": -30000,
         "fitness": [
+          0,
           4,
           null,
           null,
-          3,
           3
         ],
         "points": 32,
         "playedHome": 5,
-        "playedAway": 3,
+        "playedAway": 4,
         "pointsHome": 22,
         "pointsAway": 10,
         "pointsLastSeason": 152
@@ -6684,11 +6586,11 @@
         "status": "unknown",
         "priceIncrement": 140000,
         "fitness": [
+          null,
           17,
           2,
           6,
-          1,
-          9
+          1
         ],
         "points": 69,
         "playedHome": 8,
@@ -6784,17 +6686,17 @@
         "status": "unknown",
         "priceIncrement": -20000,
         "fitness": [
+          7,
           null,
           7,
           10,
-          null,
           null
         ],
-        "points": 25,
+        "points": 32,
         "playedHome": 2,
-        "playedAway": 2,
+        "playedAway": 3,
         "pointsHome": 10,
-        "pointsAway": 15,
+        "pointsAway": 22,
         "pointsLastSeason": 148
       },
       "35874": {
@@ -7034,16 +6936,16 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          -6,
           6,
           11,
           4,
-          1,
-          0
+          1
         ],
-        "points": 57,
-        "playedHome": 7,
+        "points": 51,
+        "playedHome": 8,
         "playedAway": 8,
-        "pointsHome": 20,
+        "pointsHome": 14,
         "pointsAway": 37,
         "pointsLastSeason": 84
       },
@@ -7360,15 +7262,15 @@
         "priceIncrement": 0,
         "fitness": [
           2,
+          2,
           3,
           -1,
-          3,
-          null
+          3
         ],
-        "points": 38,
-        "playedHome": 6,
+        "points": 40,
+        "playedHome": 7,
         "playedAway": 6,
-        "pointsHome": 14,
+        "pointsHome": 16,
         "pointsAway": 24,
         "pointsLastSeason": null
       },
@@ -7409,10 +7311,10 @@
         "status": "unknown",
         "priceIncrement": 10000,
         "fitness": [
+          null,
           4,
           2,
           5,
-          null,
           null
         ],
         "points": 23,
@@ -7509,11 +7411,11 @@
         "status": "unknown",
         "priceIncrement": -10000,
         "fitness": [
+          null,
           0,
           null,
           null,
-          5,
-          4
+          5
         ],
         "points": 34,
         "playedHome": 6,
@@ -7588,7 +7490,7 @@
           null,
           null,
           null,
-          8
+          null
         ],
         "points": 39,
         "playedHome": 4,
@@ -8084,11 +7986,11 @@
         "status": "unknown",
         "priceIncrement": -50000,
         "fitness": [
+          null,
           6,
           null,
           null,
-          9,
-          5
+          9
         ],
         "points": 87,
         "playedHome": 7,
@@ -8234,16 +8136,16 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          -3,
           null,
           9,
           5,
-          null,
-          2
+          null
         ],
-        "points": 49,
-        "playedHome": 3,
+        "points": 46,
+        "playedHome": 4,
         "playedAway": 6,
-        "pointsHome": 10,
+        "pointsHome": 7,
         "pointsAway": 39,
         "pointsLastSeason": 78
       },
@@ -8334,16 +8236,16 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          6,
           8,
           3,
           4,
-          5,
-          2
+          5
         ],
-        "points": 58,
-        "playedHome": 7,
+        "points": 64,
+        "playedHome": 8,
         "playedAway": 8,
-        "pointsHome": 23,
+        "pointsHome": 29,
         "pointsAway": 35,
         "pointsLastSeason": 79
       },
@@ -8459,16 +8361,16 @@
         "status": "unknown",
         "priceIncrement": 10000,
         "fitness": [
+          1,
           2,
           8,
           6,
-          3,
-          2
+          3
         ],
-        "points": 64,
-        "playedHome": 5,
+        "points": 65,
+        "playedHome": 6,
         "playedAway": 7,
-        "pointsHome": 36,
+        "pointsHome": 37,
         "pointsAway": 28,
         "pointsLastSeason": 127
       },
@@ -8509,17 +8411,17 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          10,
           19,
           10,
           14,
-          2,
-          null
+          2
         ],
-        "points": 85,
+        "points": 95,
         "playedHome": 5,
-        "playedAway": 4,
+        "playedAway": 5,
         "pointsHome": 54,
-        "pointsAway": 31,
+        "pointsAway": 41,
         "pointsLastSeason": 211
       },
       "22110": {
@@ -8559,16 +8461,16 @@
         "status": "unknown",
         "priceIncrement": -20000,
         "fitness": [
+          -6,
           -3,
           8,
           6,
-          2,
-          7
+          2
         ],
-        "points": 74,
-        "playedHome": 8,
+        "points": 68,
+        "playedHome": 9,
         "playedAway": 7,
-        "pointsHome": 51,
+        "pointsHome": 45,
         "pointsAway": 23,
         "pointsLastSeason": null
       },
@@ -8759,17 +8661,17 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          3,
           null,
           3,
           3,
-          null,
-          3
+          null
         ],
-        "points": 26,
+        "points": 29,
         "playedHome": 4,
-        "playedAway": 5,
+        "playedAway": 6,
         "pointsHome": 11,
-        "pointsAway": 15,
+        "pointsAway": 18,
         "pointsLastSeason": 64
       },
       "38421": {
@@ -9134,11 +9036,11 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          null,
           3,
           null,
           null,
-          2,
-          null
+          2
         ],
         "points": 5,
         "playedHome": 2,
@@ -9235,10 +9137,10 @@
         "priceIncrement": 0,
         "fitness": [
           null,
+          null,
           0,
           null,
-          null,
-          4
+          null
         ],
         "points": 17,
         "playedHome": 4,
@@ -9260,9 +9162,9 @@
         "priceIncrement": 0,
         "fitness": [
           null,
+          null,
           10,
           2,
-          null,
           null
         ],
         "points": 29,
@@ -9409,17 +9311,17 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          2,
           6,
           2,
           3,
-          3,
-          2
+          3
         ],
-        "points": 48,
+        "points": 50,
         "playedHome": 5,
-        "playedAway": 6,
+        "playedAway": 7,
         "pointsHome": 25,
-        "pointsAway": 23,
+        "pointsAway": 25,
         "pointsLastSeason": 133
       },
       "35667": {
@@ -9759,17 +9661,17 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          8,
           7,
           2,
           6,
-          1,
-          8
+          1
         ],
-        "points": 80,
+        "points": 88,
         "playedHome": 7,
-        "playedAway": 7,
+        "playedAway": 8,
         "pointsHome": 42,
-        "pointsAway": 38,
+        "pointsAway": 46,
         "pointsLastSeason": 186
       },
       "41617": {
@@ -9859,17 +9761,17 @@
         "status": "unknown",
         "priceIncrement": -110000,
         "fitness": [
+          10,
           null,
           11,
           18,
-          7,
-          11
+          7
         ],
-        "points": 133,
+        "points": 143,
         "playedHome": 6,
-        "playedAway": 7,
+        "playedAway": 8,
         "pointsHome": 82,
-        "pointsAway": 51,
+        "pointsAway": 61,
         "pointsLastSeason": 179
       },
       "38489": {
@@ -10260,10 +10162,10 @@
         "priceIncrement": 0,
         "fitness": [
           null,
+          null,
           0,
           3,
-          null,
-          5
+          null
         ],
         "points": 37,
         "playedHome": 8,
@@ -10535,9 +10437,9 @@
         "priceIncrement": 0,
         "fitness": [
           null,
+          null,
           6,
           14,
-          null,
           null
         ],
         "points": 24,
@@ -10762,7 +10664,7 @@
           null,
           null,
           null,
-          3,
+          null,
           3
         ],
         "points": 18,
@@ -11234,17 +11136,17 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          20,
           7,
           4,
           5,
-          4,
-          null
+          4
         ],
-        "points": 30,
+        "points": 50,
         "playedHome": 4,
-        "playedAway": 2,
+        "playedAway": 3,
         "pointsHome": 19,
-        "pointsAway": 11,
+        "pointsAway": 31,
         "pointsLastSeason": 53
       },
       "11240": {
@@ -11384,11 +11286,11 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          null,
           1,
           5,
           1,
-          2,
-          0
+          2
         ],
         "points": 23,
         "playedHome": 6,
@@ -11484,17 +11386,17 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          7,
           8,
           null,
           null,
-          null,
-          4
+          null
         ],
-        "points": 81,
+        "points": 88,
         "playedHome": 6,
-        "playedAway": 6,
+        "playedAway": 7,
         "pointsHome": 43,
-        "pointsAway": 38,
+        "pointsAway": 45,
         "pointsLastSeason": 90
       },
       "31330": {
@@ -11609,17 +11511,17 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          2,
           3,
           6,
           16,
-          null,
-          7
+          null
         ],
-        "points": 78,
+        "points": 80,
         "playedHome": 7,
-        "playedAway": 6,
+        "playedAway": 7,
         "pointsHome": 31,
-        "pointsAway": 47,
+        "pointsAway": 49,
         "pointsLastSeason": 109
       },
       "30932": {
@@ -11659,16 +11561,16 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
-          null,
+          5,
           null,
           null,
           null,
           null
         ],
-        "points": 16,
-        "playedHome": 2,
+        "points": 21,
+        "playedHome": 3,
         "playedAway": 2,
-        "pointsHome": 3,
+        "pointsHome": 8,
         "pointsAway": 13,
         "pointsLastSeason": 3
       },
@@ -11684,8 +11586,8 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
-          4,
           null,
+          4,
           null,
           null,
           null
@@ -11736,8 +11638,8 @@
         "fitness": [
           null,
           null,
-          2,
           null,
+          2,
           null
         ],
         "points": 9,
@@ -11784,16 +11686,16 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          1,
           3,
           5,
           2,
-          3,
-          -1
+          3
         ],
-        "points": 49,
-        "playedHome": 7,
+        "points": 50,
+        "playedHome": 8,
         "playedAway": 8,
-        "pointsHome": 25,
+        "pointsHome": 26,
         "pointsAway": 24,
         "pointsLastSeason": 41
       },
@@ -11934,11 +11836,11 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          null,
           3,
           null,
           null,
-          2,
-          null
+          2
         ],
         "points": 24,
         "playedHome": 5,
@@ -12060,15 +11962,15 @@
         "priceIncrement": -60000,
         "fitness": [
           2,
+          2,
           6,
           9,
-          12,
-          null
+          12
         ],
-        "points": 65,
-        "playedHome": 7,
+        "points": 67,
+        "playedHome": 8,
         "playedAway": 6,
-        "pointsHome": 38,
+        "pointsHome": 40,
         "pointsAway": 27,
         "pointsLastSeason": 101
       },
@@ -12209,11 +12111,11 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          null,
           1,
           6,
           13,
-          8,
-          5
+          8
         ],
         "points": 95,
         "playedHome": 7,
@@ -12309,15 +12211,15 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          0,
           null,
           4,
           0,
-          2,
           2
         ],
         "points": 41,
         "playedHome": 6,
-        "playedAway": 6,
+        "playedAway": 7,
         "pointsHome": 28,
         "pointsAway": 13,
         "pointsLastSeason": 128
@@ -12459,17 +12361,17 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          3,
           1,
           13,
           2,
-          4,
-          3
+          4
         ],
-        "points": 66,
+        "points": 69,
         "playedHome": 8,
-        "playedAway": 7,
+        "playedAway": 8,
         "pointsHome": 35,
-        "pointsAway": 31,
+        "pointsAway": 34,
         "pointsLastSeason": 66
       },
       "35746": {
@@ -12759,17 +12661,17 @@
         "status": "unknown",
         "priceIncrement": -20000,
         "fitness": [
+          4,
           3,
           5,
           5,
-          7,
-          6
+          7
         ],
-        "points": 76,
+        "points": 80,
         "playedHome": 8,
-        "playedAway": 6,
+        "playedAway": 7,
         "pointsHome": 44,
-        "pointsAway": 32,
+        "pointsAway": 36,
         "pointsLastSeason": 41
       },
       "37759": {
@@ -13134,16 +13036,16 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          11,
           13,
           3,
           6,
-          5,
-          4
+          5
         ],
-        "points": 90,
-        "playedHome": 8,
+        "points": 101,
+        "playedHome": 9,
         "playedAway": 7,
-        "pointsHome": 36,
+        "pointsHome": 47,
         "pointsAway": 54,
         "pointsLastSeason": null
       },
@@ -13559,11 +13461,11 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          null,
           3,
           3,
           null,
-          2,
-          0
+          2
         ],
         "points": 8,
         "playedHome": 1,
@@ -13859,11 +13761,11 @@
         "status": "ok",
         "priceIncrement": 0,
         "fitness": [
+          null,
           4,
           null,
           3,
-          null,
-          2
+          null
         ],
         "points": 27,
         "playedHome": 4,
@@ -14309,16 +14211,16 @@
         "status": "unknown",
         "priceIncrement": -20000,
         "fitness": [
+          1,
           4,
           null,
           null,
-          7,
-          5
+          7
         ],
-        "points": 67,
-        "playedHome": 6,
+        "points": 68,
+        "playedHome": 7,
         "playedAway": 6,
-        "pointsHome": 30,
+        "pointsHome": 31,
         "pointsAway": 37,
         "pointsLastSeason": 165
       },
@@ -14334,17 +14236,17 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          1,
           6,
           4,
           1,
-          19,
-          8
+          19
         ],
-        "points": 92,
+        "points": 93,
         "playedHome": 7,
-        "playedAway": 7,
+        "playedAway": 8,
         "pointsHome": 54,
-        "pointsAway": 38,
+        "pointsAway": 39,
         "pointsLastSeason": 121
       },
       "24579": {
@@ -14385,15 +14287,15 @@
         "priceIncrement": 20000,
         "fitness": [
           1,
+          1,
           15,
           18,
-          null,
-          1
+          null
         ],
-        "points": 39,
-        "playedHome": 2,
+        "points": 40,
+        "playedHome": 3,
         "playedAway": 4,
-        "pointsHome": 33,
+        "pointsHome": 34,
         "pointsAway": 6,
         "pointsLastSeason": null
       },
@@ -14809,16 +14711,16 @@
         "status": "unknown",
         "priceIncrement": -20000,
         "fitness": [
+          -6,
           2,
           9,
           2,
-          1,
-          5
+          1
         ],
-        "points": 59,
-        "playedHome": 7,
+        "points": 53,
+        "playedHome": 8,
         "playedAway": 8,
-        "pointsHome": 18,
+        "pointsHome": 12,
         "pointsAway": 41,
         "pointsLastSeason": 177
       },
@@ -14934,16 +14836,16 @@
         "status": "unknown",
         "priceIncrement": 0,
         "fitness": [
+          6,
           2,
           11,
           2,
-          0,
-          2
+          0
         ],
-        "points": 22,
-        "playedHome": 5,
+        "points": 28,
+        "playedHome": 6,
         "playedAway": 5,
-        "pointsHome": 9,
+        "pointsHome": 15,
         "pointsAway": 13,
         "pointsLastSeason": null
       },
@@ -14987,8 +14889,8 @@
           null,
           null,
           null,
-          0,
-          null
+          null,
+          0
         ],
         "points": 19,
         "playedHome": 4,
@@ -15009,17 +14911,17 @@
         "status": "unknown",
         "priceIncrement": -130000,
         "fitness": [
+          4,
           null,
           null,
           6,
-          null,
           null
         ],
-        "points": 59,
+        "points": 63,
         "playedHome": 5,
-        "playedAway": 5,
+        "playedAway": 6,
         "pointsHome": 37,
-        "pointsAway": 22,
+        "pointsAway": 26,
         "pointsLastSeason": 139
       },
       "43250": {
@@ -15184,16 +15086,16 @@
         "status": "unknown",
         "priceIncrement": -20000,
         "fitness": [
+          2,
           1,
           7,
           6,
-          4,
-          3
+          4
         ],
-        "points": 54,
-        "playedHome": 7,
+        "points": 56,
+        "playedHome": 8,
         "playedAway": 8,
-        "pointsHome": 23,
+        "pointsHome": 25,
         "pointsAway": 31,
         "pointsLastSeason": 65
       },
@@ -15284,17 +15186,17 @@
         "status": "unknown",
         "priceIncrement": 130000,
         "fitness": [
+          10,
           11,
           15,
           14,
-          null,
           null
         ],
-        "points": 115,
+        "points": 125,
         "playedHome": 7,
-        "playedAway": 6,
+        "playedAway": 7,
         "pointsHome": 55,
-        "pointsAway": 60,
+        "pointsAway": 70,
         "pointsLastSeason": 128
       },
       "3331": {
@@ -15410,10 +15312,10 @@
         "priceIncrement": -110000,
         "fitness": [
           null,
+          null,
           0,
           3,
-          null,
-          3
+          null
         ],
         "points": 70,
         "playedHome": 6,
@@ -15510,16 +15412,16 @@
         "slug": "lazio",
         "nextGames": [
           {
-            "id": 52091,
-            "date": 1797615000,
+            "id": 52099,
+            "date": 1798898400,
             "home": {
-              "id": 425
+              "id": 132
             },
             "away": {
               "id": 140
             },
             "round": {
-              "id": 5034
+              "id": 5035
             }
           }
         ]
@@ -15590,16 +15492,16 @@
         "slug": "inter",
         "nextGames": [
           {
-            "id": 52084,
-            "date": 1797623100,
+            "id": 52098,
+            "date": 1798975800,
             "home": {
-              "id": 470
-            },
-            "away": {
               "id": 145
             },
+            "away": {
+              "id": 146
+            },
             "round": {
-              "id": 5034
+              "id": 5035
             }
           }
         ]
@@ -15730,16 +15632,16 @@
         "slug": "frosinone",
         "nextGames": [
           {
-            "id": 52091,
-            "date": 1797615000,
+            "id": 52096,
+            "date": 1798909200,
             "home": {
-              "id": 425
+              "id": 150
             },
             "away": {
-              "id": 140
+              "id": 425
             },
             "round": {
-              "id": 5034
+              "id": 5035
             }
           }
         ]
@@ -15750,16 +15652,16 @@
         "slug": "lecce",
         "nextGames": [
           {
-            "id": 52084,
-            "date": 1797623100,
+            "id": 52093,
+            "date": 1798984800,
             "home": {
-              "id": 470
+              "id": 703
             },
             "away": {
-              "id": 145
+              "id": 470
             },
             "round": {
-              "id": 5034
+              "id": 5035
             }
           }
         ]
@@ -15825,8 +15727,8 @@
         ]
       }
     },
-    "update": 1797652810,
-    "etag": 1741736307
+    "update": 1797645462,
+    "etag": 3737391134
   },
   "meta": {
     "config": {
