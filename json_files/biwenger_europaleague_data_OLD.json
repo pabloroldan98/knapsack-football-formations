@@ -1003,8 +1003,8 @@
         "nextGames": []
       }
     },
-    "update": 1798171210,
-    "etag": 1632848508
+    "update": 1798168525,
+    "etag": 1173981453
   },
   "meta": {
     "config": {
@@ -1577,6 +1577,77 @@
                   "ES"
                 ]
               }
+            }
+          }
+        },
+        "competition#42": {
+          "mobile": {
+            "header": {
+              "type": "html",
+              "content": "-",
+              "competitions": []
+            },
+            "sticky": {
+              "type": "html",
+              "content": "-",
+              "competitions": []
+            },
+            "content": {
+              "type": "html",
+              "content": "-",
+              "competitions": []
+            },
+            "subcontent": {
+              "type": "html",
+              "content": "-",
+              "competitions": []
+            },
+            "footer": {
+              "type": "html",
+              "content": "-",
+              "competitions": []
+            },
+            "sponsor": {
+              "type": "html",
+              "content": "-",
+              "competitions": []
+            }
+          },
+          "desktop": {
+            "header": {
+              "type": "html",
+              "content": "-",
+              "competitions": []
+            },
+            "content": {
+              "type": "html",
+              "content": "-",
+              "competitions": []
+            },
+            "subcontent": {
+              "type": "html",
+              "content": "-",
+              "competitions": []
+            },
+            "footer": {
+              "type": "html",
+              "content": "-",
+              "competitions": []
+            },
+            "sidebar-right": {
+              "type": "html",
+              "content": "-",
+              "competitions": []
+            },
+            "sidebar-left": {
+              "type": "html",
+              "content": "-",
+              "competitions": []
+            },
+            "sponsor": {
+              "type": "html",
+              "content": "-",
+              "competitions": []
             }
           }
         },
@@ -2336,7 +2407,11 @@
             "0-2-3",
             "0-3-2",
             "3-0-2"
-          ]
+          ],
+          "zoneFactors": {
+            "sixthMan": 0.75,
+            "bench": 0.5
+          }
         },
         "positions": [
           {
@@ -2359,6 +2434,30 @@
           }
         ],
         "idealLineupName": "Dream Team"
+      },
+      {
+        "name": "futsal",
+        "lineups": {
+          "players": 10,
+          "emptySlotPenalty": 4,
+          "types": [
+            "1-4"
+          ],
+          "premiumTypes": []
+        },
+        "positions": [
+          {
+            "id": 1,
+            "name": "Goalkeeper",
+            "abbr": "GK"
+          },
+          {
+            "id": 2,
+            "name": "Player",
+            "abbr": "P"
+          }
+        ],
+        "idealLineupName": "Best Five"
       }
     ],
     "competitions": [
@@ -2684,6 +2783,24 @@
         }
       },
       {
+        "id": 42,
+        "name": "Liga Prime Futsal",
+        "slug": "futsal",
+        "sport": "futsal",
+        "currency": "€",
+        "hidden": true,
+        "scores": [
+          {
+            "id": 1,
+            "name": "Prime Stars",
+            "kind": "Stars"
+          }
+        ],
+        "config": {
+          "customizableLeagueIcon": false
+        }
+      },
+      {
         "id": 59,
         "name": "Copa del Rey",
         "slug": "copa-del-rey",
@@ -2728,52 +2845,52 @@
     ],
     "notifications": [
       {
+        "type": "homeStory",
+        "title": "⚽️",
+        "campaign": "navidad-26-27",
+        "coverImg": "https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/navidad-26-27/iconos-1.jpg",
+        "id": 650476,
+        "body": "<img style=\"max-height: 80vh;\" src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/navidad-26-27/stories-1.jpg\" alt=\"\">",
+        "date": 1798136940,
+        "until": 1798462800
+      },
+      {
+        "type": "homeStory",
+        "title": "🎅",
+        "campaign": "navidad-26-27",
+        "coverImg": "https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/navidad-26-27/iconos-2.jpg",
+        "id": 650477,
+        "body": "<img style=\"max-height: 80vh;\" src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/navidad-26-27/stories-2.jpg\" alt=\"\">",
+        "date": 1798136880,
+        "until": 1798462800
+      },
+      {
+        "type": "homeStory",
+        "title": "🎄",
+        "campaign": "navidad-26-27",
+        "coverImg": "https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/navidad-26-27/iconos-3.jpg",
+        "id": 650478,
+        "body": "<img style=\"max-height: 80vh;\" src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/navidad-26-27/stories-3.jpg\" alt=\"\">",
+        "date": 1798136820,
+        "until": 1798462800
+      },
+      {
+        "type": "homeStory",
+        "title": "🥂",
+        "campaign": "navidad-26-27",
+        "coverImg": "https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/navidad-26-27/iconos-4.jpg",
+        "id": 650479,
+        "body": "<img style=\"max-height: 80vh;\" src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/navidad-26-27/stories-4.jpg\" alt=\"\">",
+        "date": 1798136760,
+        "until": 1798462800
+      },
+      {
         "type": "vignetteCloseButton",
         "title": null,
         "campaign": "copa-del-rey-27",
         "id": 650386,
         "body": "<a href=\"https://biwenger.as.com/join/copa-del-rey?utm_source=itt&amp;utm_medium=app&amp;utm_campaign=copa-del-rey-27\"><img src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/copa-rey-27/itt.jpg\" alt=\"\"></a>",
         "date": 1797944400,
-        "until": 1798200000
-      },
-      {
-        "type": "homeStory",
-        "title": "🏆",
-        "campaign": "copa-del-rey-27",
-        "coverImg": "https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/copa-rey-27/icono-1.jpg",
-        "id": 650388,
-        "body": "<img style=\"max-height: 80vh;\" src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/copa-rey-27/stories-1.jpg\" alt=\"\">",
-        "date": 1797938940,
-        "until": 1798200000
-      },
-      {
-        "type": "homeStory",
-        "title": "🗓",
-        "campaign": "copa-del-rey-27",
-        "coverImg": "https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/copa-rey-27/icono-2.jpg",
-        "id": 650389,
-        "body": "<img style=\"max-height: 80vh;\" src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/copa-rey-27/stories-2.jpg\" alt=\"\">",
-        "date": 1797938880,
-        "until": 1798200000
-      },
-      {
-        "type": "homeStory",
-        "title": "📲",
-        "campaign": "copa-del-rey-27",
-        "coverImg": "https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/copa-rey-27/icono-3.jpg",
-        "id": 650390,
-        "body": "<p><img style=\"max-height: 80vh;\" src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/copa-rey-27/stories-3.jpg\" alt=\"\"></p>\r\n<p style=\"text-align: center; margin-top: -65px;\">[button url=\"https://biwenger.as.com/add/create?competition=59&amp;utm_source=story&amp;utm_medium=app&amp;utm_campaign=crear-copa-del-rey-27\" style=\"background: #ffffff; color: #c90800\" class=\"xl\"]Crear liga[/button]</p>",
-        "date": 1797938820,
-        "until": 1798200000
-      },
-      {
-        "type": "homeStory",
-        "title": "👟",
-        "campaign": "copa-del-rey-27",
-        "coverImg": "https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/copa-rey-27/icono-4.jpg",
-        "id": 650391,
-        "body": "<p><img style=\"max-height: 80vh;\" src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/copa-rey-27/stories-4.jpg\" alt=\"\"></p>\r\n<p style=\"text-align: center; margin-top: -65px;\">[button url=\"https://biwenger.as.com/join/copa-del-rey?utm_source=story&amp;utm_medium=app&amp;utm_campaign=copa-del-rey-27\" style=\"background: #ffffff; color: #c90800\" class=\"xl\"]&iexcl;AP&Uacute;NTATE![/button]</p>",
-        "date": 1797938760,
         "until": 1798200000
       }
     ]
