@@ -1003,8 +1003,8 @@
         "nextGames": []
       }
     },
-    "update": 1798603210,
-    "etag": 3274774314
+    "update": 1798601746,
+    "etag": 3737047317
   },
   "meta": {
     "config": {
@@ -2440,7 +2440,7 @@
           "players": 10,
           "emptySlotPenalty": 4,
           "types": [
-            "1-4"
+            "1-2-1"
           ],
           "premiumTypes": []
         },
@@ -2452,8 +2452,18 @@
           },
           {
             "id": 2,
-            "name": "Player",
-            "abbr": "P"
+            "name": "Defender",
+            "abbr": "DF"
+          },
+          {
+            "id": 3,
+            "name": "Winger",
+            "abbr": "MF"
+          },
+          {
+            "id": 4,
+            "name": "Pivot",
+            "abbr": "FW"
           }
         ],
         "idealLineupName": "Best Five"
@@ -2787,7 +2797,6 @@
         "slug": "futsal",
         "sport": "futsal",
         "currency": "€",
-        "hidden": true,
         "scores": [
           {
             "id": 1,
@@ -2842,6 +2851,56 @@
         "config": {}
       }
     ],
-    "notifications": []
+    "notifications": [
+      {
+        "type": "vignetteCloseButton",
+        "title": null,
+        "campaign": "crear-futsal-26",
+        "id": 650641,
+        "body": "<a href=\"https://biwenger.as.com/add/create?competition=42&amp;utm_source=itt&amp;utm_medium=app&amp;utm_campaign=crear-futsal-26\"><img src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/itt.jpg\" alt=\"\"></a>",
+        "date": 1798551000,
+        "until": 1798808400
+      },
+      {
+        "type": "homeStory",
+        "title": "🏆",
+        "campaign": "crear-futsal-26",
+        "coverImg": "https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/icono-1.jpg",
+        "id": 650638,
+        "body": "<img style=\"max-height: 80vh;\" src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/stories-1.jpg\" alt=\"\">",
+        "date": 1798547340,
+        "until": 1798808400
+      },
+      {
+        "type": "homeStory",
+        "title": "⭐️",
+        "campaign": "crear-futsal-26",
+        "coverImg": "https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/icono-2.jpg",
+        "id": 650637,
+        "body": "<img style=\"max-height: 80vh;\" src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/stories-2.jpg\" alt=\"\">",
+        "date": 1798547280,
+        "until": 1798808400
+      },
+      {
+        "type": "homeStory",
+        "title": "⚽️",
+        "campaign": "crear-futsal-26",
+        "coverImg": "https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/icono-3.jpg",
+        "id": 650639,
+        "body": "<img style=\"max-height: 80vh;\" src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/stories-3.jpg\" alt=\"\">",
+        "date": 1798547220,
+        "until": 1798808400
+      },
+      {
+        "type": "homeStory",
+        "title": "📲",
+        "campaign": "crear-futsal-26",
+        "coverImg": "https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/icono-4.jpg",
+        "id": 650640,
+        "body": "<p><img style=\"max-height: 80vh;\" src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/stories-4.jpg\" alt=\"\"></p>\r\n<p style=\"text-align: center; margin-top: -65px;\">[button url=\"https://biwenger.as.com/add/create?competition=42&amp;utm_source=story&amp;utm_medium=app&amp;utm_campaign=crear-futsal-26\" style=\"background: #ffffff; color: #00303e\" class=\"xl\"]Liga Prime Futsal[/button]</p>",
+        "date": 1798547160,
+        "until": 1798808400
+      }
+    ]
   }
 }

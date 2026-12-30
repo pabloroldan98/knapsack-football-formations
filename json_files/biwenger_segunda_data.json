@@ -5883,9 +5883,8 @@
         "price": 860000,
         "fantasyPrice": 38000000,
         "number": 15,
-        "status": "doubt",
+        "status": "ok",
         "priceIncrement": -20000,
-        "statusInfo": "Muscle injury.",
         "fitness": [
           "injured",
           "injured",
@@ -5898,8 +5897,7 @@
         "playedAway": 5,
         "pointsHome": 8,
         "pointsAway": 10,
-        "pointsLastSeason": 132,
-        "statusChange": 1797865209
+        "pointsLastSeason": 132
       },
       "7986": {
         "id": 7986,
@@ -6649,8 +6647,9 @@
         "price": 440000,
         "fantasyPrice": 32000000,
         "number": 12,
-        "status": "ok",
+        "status": "injured",
         "priceIncrement": 30000,
+        "statusInfo": "Fracture of the fourth metatarsal bone in the right foot.",
         "fitness": [
           2,
           2,
@@ -6663,7 +6662,8 @@
         "playedAway": 6,
         "pointsHome": 19,
         "pointsAway": 22,
-        "pointsLastSeason": -8
+        "pointsLastSeason": -8,
+        "statusChange": 1798567220
       },
       "39786": {
         "id": 39786,
@@ -15660,8 +15660,8 @@
         ]
       }
     },
-    "update": 1798603210,
-    "etag": 3510365664
+    "update": 1798600011,
+    "etag": 387341347
   },
   "meta": {
     "config": {
@@ -17097,7 +17097,7 @@
           "players": 10,
           "emptySlotPenalty": 4,
           "types": [
-            "1-4"
+            "1-2-1"
           ],
           "premiumTypes": []
         },
@@ -17109,8 +17109,18 @@
           },
           {
             "id": 2,
-            "name": "Player",
-            "abbr": "P"
+            "name": "Defender",
+            "abbr": "DF"
+          },
+          {
+            "id": 3,
+            "name": "Winger",
+            "abbr": "MF"
+          },
+          {
+            "id": 4,
+            "name": "Pivot",
+            "abbr": "FW"
           }
         ],
         "idealLineupName": "Best Five"
@@ -17444,7 +17454,6 @@
         "slug": "futsal",
         "sport": "futsal",
         "currency": "€",
-        "hidden": true,
         "scores": [
           {
             "id": 1,
@@ -17482,6 +17491,56 @@
         "config": {}
       }
     ],
-    "notifications": []
+    "notifications": [
+      {
+        "type": "vignetteCloseButton",
+        "title": null,
+        "campaign": "crear-futsal-26",
+        "id": 650641,
+        "body": "<a href=\"https://biwenger.as.com/add/create?competition=42&amp;utm_source=itt&amp;utm_medium=app&amp;utm_campaign=crear-futsal-26\"><img src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/itt.jpg\" alt=\"\"></a>",
+        "date": 1798551000,
+        "until": 1798808400
+      },
+      {
+        "type": "homeStory",
+        "title": "🏆",
+        "campaign": "crear-futsal-26",
+        "coverImg": "https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/icono-1.jpg",
+        "id": 650638,
+        "body": "<img style=\"max-height: 80vh;\" src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/stories-1.jpg\" alt=\"\">",
+        "date": 1798547340,
+        "until": 1798808400
+      },
+      {
+        "type": "homeStory",
+        "title": "⭐️",
+        "campaign": "crear-futsal-26",
+        "coverImg": "https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/icono-2.jpg",
+        "id": 650637,
+        "body": "<img style=\"max-height: 80vh;\" src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/stories-2.jpg\" alt=\"\">",
+        "date": 1798547280,
+        "until": 1798808400
+      },
+      {
+        "type": "homeStory",
+        "title": "⚽️",
+        "campaign": "crear-futsal-26",
+        "coverImg": "https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/icono-3.jpg",
+        "id": 650639,
+        "body": "<img style=\"max-height: 80vh;\" src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/stories-3.jpg\" alt=\"\">",
+        "date": 1798547220,
+        "until": 1798808400
+      },
+      {
+        "type": "homeStory",
+        "title": "📲",
+        "campaign": "crear-futsal-26",
+        "coverImg": "https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/icono-4.jpg",
+        "id": 650640,
+        "body": "<p><img style=\"max-height: 80vh;\" src=\"https://cdn.biwenger.com/cdn-cgi/image/f=avif/campaigns/2026/football/futsal-26-27/stories-4.jpg\" alt=\"\"></p>\r\n<p style=\"text-align: center; margin-top: -65px;\">[button url=\"https://biwenger.as.com/add/create?competition=42&amp;utm_source=story&amp;utm_medium=app&amp;utm_campaign=crear-futsal-26\" style=\"background: #ffffff; color: #00303e\" class=\"xl\"]Liga Prime Futsal[/button]</p>",
+        "date": 1798547160,
+        "until": 1798808400
+      }
+    ]
   }
 }
